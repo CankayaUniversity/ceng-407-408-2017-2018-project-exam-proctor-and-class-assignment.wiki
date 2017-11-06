@@ -1,12 +1,12 @@
-                   **## LITERATURE REVIEW FOR EXAM PROCTOR AND CLASS ASSIGNMENT PROJECT**
+                   ## **LITERATURE REVIEW FOR EXAM PROCTOR AND CLASS ASSIGNMENT PROJECT**
                                      
                                      DENİZ ÇIKIŞ & ELİF KOÇ & BAŞAK ERGİN
                                            Çankaya University, Turkey   
 
-                     ### 1.Abstract 
+                     ### **1.Abstract **
    The scheduling of classes and exams in almost all schools and universities is a key problem. With our project, we aim to develop a system that distributes exams performed at an educational organization to the classes correctly by arranging suitable proctors. The essential goal of this project is to prevent overlaps and conflicts between any exam dates, classrooms and supervisors of the exam. This system does not provide manual intervention so that overlaps and conflicts will not occur. When we decided to make this program we investigated other researches as explained in the below.
 
-                    ### 2.Literature Review
+                    ### **2.Literature Review**
    Several researches have tackled the proctor and class assignment problem [1]-[19]. Vasupongayya et al. [1] focused on the developing an examination management systems, in order to manage the examination both the examination room assignments and the examination proctor assignments in each room. This project is a web-based application. The developed software allows the examination proctors to select their scheduled time online while each subject assigned to each available examination room according to its type and the room capacity. The developed system is evaluated using real data by prospective users of the system. The Greedy algorithm is used with a simple priority function. All subjects are sorted according to the number of the students in the subject from large class size to small class size. The algorithm assigned rooms for each day by separating morning section and afternoon section. At each section of the day, all subjects of that time are sorted according to their class size from large to small size. The accessible rooms of that time are also sorted according to their capacity from large room to small room. The algorithm then maps the large subjects to the large room. However, the whole subject might not fit in one room because some seats must be assigned to other subjects. The algorithm stops when there is no subject left to be assigned or there is no seat available. 
 
    To provide decision-making support to reassign methods and attributes to classes in a class diagram is the aim of the study performed by Browman et al.[2]. Their solution is based on a multi-objective genetic algorithm (MOGA) and uses class coupling and cohesion measurement for defining fitness functions. Their MOGA takes as input a class diagram to be optimized and suggests possible improvements to it.
@@ -34,7 +34,7 @@
 
 [5] Takeshi Koide and Kana Iwata, Member, IAENG (2014, 22-24 October), “Prototype System Development for Examination Proctor Assignment Problem Using Mixed Integer Programing”, Proceedings of the World Congress on Engineering and Computer Science 2014 Vol II WCECS 2014, San Francisco, USA
 
-[6] IBM CPLEX Optimizer, http://www-01.ibm.com/software/commerce/ optimization/cplex-optimizer/
+[6] IBM CPLEX Optimizer, http://www-01.ibm.com/software/commerce/optimization/cplex-optimizer/
 [7]Burke, E., & Rudová, H. (2006), Practice and theory of automated timetabling VI: proceedings of the 6th international conference ...: 30th August - 1st September 2006, Faculty of Informatics, Masaryk University Brno, Czech Republic. Brno: Masaryk University.
 
 [8] Junginger, W.(1986): Timetabling in Germany – a survey. Interfaces 16, 66–74   
