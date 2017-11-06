@@ -3,7 +3,7 @@
                                      DENİZ ÇIKIŞ & ELİF KOÇ & BAŞAK ERGİN
                                            Çankaya University, Turkey   
 
-                     ### **1.Abstract **
+                     ### **1.Abstract ** ###
    The scheduling of classes and exams in almost all schools and universities is a key problem. With our project, we aim to develop a system that distributes exams performed at an educational organization to the classes correctly by arranging suitable proctors. The essential goal of this project is to prevent overlaps and conflicts between any exam dates, classrooms and supervisors of the exam. This system does not provide manual intervention so that overlaps and conflicts will not occur. When we decided to make this program we investigated other researches as explained in the below.
 
                     ### **2.Literature Review**
@@ -35,6 +35,7 @@
 [5] Takeshi Koide and Kana Iwata, Member, IAENG (2014, 22-24 October), “Prototype System Development for Examination Proctor Assignment Problem Using Mixed Integer Programing”, Proceedings of the World Congress on Engineering and Computer Science 2014 Vol II WCECS 2014, San Francisco, USA
 
 [6] IBM CPLEX Optimizer, http://www-01.ibm.com/software/commerce/optimization/cplex-optimizer/
+
 [7]Burke, E., & Rudová, H. (2006), Practice and theory of automated timetabling VI: proceedings of the 6th international conference ...: 30th August - 1st September 2006, Faculty of Informatics, Masaryk University Brno, Czech Republic. Brno: Masaryk University.
 
 [8] Junginger, W.(1986): Timetabling in Germany – a survey. Interfaces 16, 66–74   
