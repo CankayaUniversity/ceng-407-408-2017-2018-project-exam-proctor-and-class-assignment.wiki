@@ -3,7 +3,7 @@
 DENİZ ÇIKIŞ & ELİF KOÇ & BAŞAK ERGİN
 Çankaya University, Turkey   
 
-### **1.Abstract ** 
+### **1.Abstract** 
    The scheduling of classes and exams in almost all schools and universities is a key problem. With our project, we aim to develop a system that distributes exams performed at an educational organization to the classes correctly by arranging suitable proctors. The essential goal of this project is to prevent overlaps and conflicts between any exam dates, classrooms and supervisors of the exam. This system does not provide manual intervention so that overlaps and conflicts will not occur. When we decided to make this program we investigated other researches as explained in the below.
 
 ### **2.Literature Review**
