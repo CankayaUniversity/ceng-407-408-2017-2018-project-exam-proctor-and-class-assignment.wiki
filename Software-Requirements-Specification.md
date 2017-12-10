@@ -47,13 +47,13 @@
 
 	3.1.4. [Communications Interfaces](#314-communications-interfaces)
 
-     3.2. [Functional Requirements](#32-functional-requirements)
+3.2. [Functional Requirements](#32-functional-requirements)
 
-     3.2.1. [Student Use Case](#321-student-use-case)
+3.2.1. [Student Use Case](#321-student-use-case)
 
 		i. [Login to the System](#i-login-to-the-system)
 
-        3.2.1.2. [Set the Personal Information](#3212-set-the-personal-information)
+3.2.1.2. [Set the Personal Information](#3212-set-the-personal-information)
 
 		3.2.1.3. [See the Exam Calendar](#3213-see-the-exam-calendar)
 
