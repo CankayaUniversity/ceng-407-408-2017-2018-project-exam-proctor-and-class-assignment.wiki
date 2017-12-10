@@ -38,9 +38,13 @@ The login page is used as a common page for all users in this system.
 **2.** The user can enter the system with her/his TC no and random password reached her/his telephone number by the system for the first entry.
 
 **3.** The system also sent a random security code to the user for each entry.
+
 **3.1.** The user may enter the security code 3 times wrongly. 
+
 **3.2.** There are 3 minutes to write one security code.
+
 **3.2.1.** If the user does not write the true code, there is an email choice to send the code.
+
 **3.2.2.** If the user does not write the true code 3 times in 3 minutes for each, the user will be in the black list. 
 
 
