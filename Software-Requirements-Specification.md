@@ -84,7 +84,7 @@ LIST OF FIGURES
   
  The purpose of this document is to represent the Exam Proctor and Class Assignment System. This document explains the system's software requirements of the project. The purpose of this system is to develop a system that distributes exams performed at an educational organization to the classes correctly by arranging suitable proctors. The main goal of this project is to prevent overlaps and conflicts between any exam dates, classrooms, and supervisor at the exam. This document includes use case diagrams and initial step by step description. Also, this document explains how users and stakeholders interact with this system detaily.
 
- ## **1.2. Scope of Project**
+ ## **1.2.  Scope of Project**
 
 In exam assignment of many colleges, there are some errors which make overlap and conflict between exam dates, classes and even proctors. It causes waste of time and stress before the exams. To solve this problem, the proctor and class assignment system is necessary to provide efficient systems for collages. The aim of this project is to develop a system that distributes exams, classes, and proctors without conflicts and overlaps which we and many students need in real life. The stakeholder is GES TELEKOM. This project use database of a college which includes tables of users, courses, classes, etc. The table of users has important attribute which shows the type of users because not all users reach the same pages (Not all users have same authority). This system also considers users'(student, teacher, assistant...) security so users will log in the system with their TC but they can only access to their personal page with the password which assigned to their GSM numbers or emails. When users reach to their personal page, they can see exam calendar which courses they are related; lessons are taken by students and given by teachers. Students can only see the information of exams but teachers can also make changes. This project offers to prevent manually assignment mistakes.
 
@@ -101,7 +101,7 @@ In exam assignment of many colleges, there are some errors which make overlap an
 | Rector  | The user who wants to see the whole exams calendar of the university.  |
 
 
- ## **1.4. Overview of Document**
+ ## **1.4.  Overview of Document**
 
 This document has three main parts. The first part, “Introduction” explains purpose, scope and glossary of this project in general. The second part, “Overall Description” shows system environment and functional requirements with use case diagrams. In the last part, “Requirement Specification” there are more detailed explanation of requirements, non-functional requirements with use cases and interfaces.
 
