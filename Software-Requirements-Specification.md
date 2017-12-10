@@ -581,15 +581,69 @@ The main sequential functions of teacher-side of the system are shown in below t
 ### 3.2.3. Assistant Use Case
 The main sequential functions of assistant-side of the system are shown in below tables.
 #### 3.2.3.1. Login to the System
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | Login to the system |
+| Xref: | Section 2.2.3, Assistant Use Case |
+| Trigger: | Click on the Login button |
+| Pre-Condition: | All information come from the Exam Proctor and Class Assignment database about assistants |
+| Basic Path: | Assistant opens the website |
+| Alternative Path: | None |
+| Post-Condition: | Assistant can be able to see exam calendar, announcement, and personal information. It can be able to set the personal information. |
+| Exception Paths: | If the all written information, TC no and password, security code are not true, or click on the Logout button |
+| Other: | Section 2.2.0, General Use Case about Login |
+
 #### 3.2.3.2. Set the Personal Information
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | Set the personal information |
+| Xref: | Section 2.2.3, Assistant Use Case |
+| Trigger: | Click on the Setting button |
+| Pre-Condition: | Access the settings page |
+| Basic Path: | Assistant opens the settings page |
+| Alternative Path: | None |
+| Post-Condition: | Assistant can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself |
+| Exception Paths: | The attempt may be abandoned at any time |
+| Other: | As a default for approval situation is chosen as GSM, and default value of alert attribute is alerting the student 7 days before the exam. |
+
 #### 3.2.3.3. See the Assigned Exam Calendar
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | See the exam calendar |
+| Xref: | Section 2.2.3, Assistant Use Case |
+| Trigger: | Visit main page of the system |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Assistant opens the settings page |
+| Alternative Path: | None |
+| Post-Condition: | Assistant reaches the her/his exams’ information |
+| Exception Paths: | If the exam calendar has not created yet |
+| Other: | Assistant can be able to print out the exam calendar as pdf export, excel export or word export. |
+
 #### 3.2.3.4. See the Announcements
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | See the announcements |
+| Xref: | Section 2.2.3, Assistant Use Case |
+| Trigger: | Visit main page of the system |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Assistant opens the settings page |
+| Alternative Path: | None |
+| Post-Condition: | Assistant can be able to see the announcements about her/his given courses |
+| Exception Paths: | If there is no announcements |
+| Other: | The announcements section will be on the right side of the page |
+
 #### 3.2.3.5. See the Personal Information
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | See the Personal Information |
+| Xref: | Section 2.2.3, Assistant Use Case |
+| Trigger: | Click on the Information button |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Assistant clicks the About button on the main page of the website |
+| Alternative Path: | None |
+| Post-Condition: | Assistant can be able to see her/his personal information |
+| Exception Paths: | None |
+| Other: | None |
 
 ### 3.2.4. Chair of Department, Chair of Faculty, and Rector Use Cases
 The main sequential functions of chair of department, chair of faculty and rector-sides of the system are shown in below tables. These 3 users’ use case tables are nearly same with each other, so the common use case tables are used in this section.
