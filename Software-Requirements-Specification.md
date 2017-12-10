@@ -715,19 +715,95 @@ The main sequential functions of chair of department, chair of faculty and recto
 ### 3.2.5. Main User Use Case
 The main sequential functions of main user-side of the system are shown in below tables.
 #### 3.2.5.1. Login to the System
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | Login to the system |
+| Xref: | Section 2.2.7, Main User Use Case |
+| Trigger: | Click on the Login button |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Main user opens the website |
+| Alternative Path: | None |
+| Post-Condition: | Main user can be able to see the whole exam calendar, announcement, and personal information. It can be able to set the personal information. Main user shall be able to give authorizations to any user s/he wants and starts the Exam Proctor and Class Assignment System |
+| Exception Paths: | If the all written information, TC no and password, security code are not true, or click on the Logout button |
+| Other: | Section 2.2.0, General Use Case about Login |
+
 #### 3.2.5.2. Set the Personal Information
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | Set the personal information |
+| Xref: | Section 2.2.7, Main User Use Case |
+| Trigger: | Click on the Setting button |
+| Pre-Condition: | Access the settings page |
+| Basic Path: | Main user opens the settings page |
+| Alternative Path: | None |
+| Post-Condition: | Main user can be able to change password |
+| Exception Paths: | The attempt may be abandoned at any time |
+| Other: | None |
+
 #### 3.2.5.3. See the Whole Exam Calendar
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | See the exam calendar |
+| Xref: | Section 2.2.7, Main User Use Case |
+| Trigger: | Visit main page of the system |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Main user opens the website |
+| Alternative Path: | None |
+| Post-Condition: | Main user reaches the university’s all exam calendars |
+| Exception Paths: | If the exam calendar has not created yet |
+| Other: | Main user can be able to print out the exam calendar as pdf export, excel export or word export. |
+
 #### 3.2.5.4. See the Announcements
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | See the announcements |
+| Xref: | Section 2.2.7, Main User Use Case |
+| Trigger: | Visit main page of the system |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Main user opens the website |
+| Alternative Path: | None |
+| Post-Condition: | Main user can be able to see the whole announcements |
+| Exception Paths: | If there is no announcements |
+| Other: | The announcements section will be on the right side of the page |
+
 #### 3.2.5.5. See the Personal Information
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | See the Personal Information |
+| Xref: | Section 2.2.7, Main User Use Case |
+| Trigger: | Click on the Information button |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Main user clicks the About button on the main page of the website |
+| Alternative Path: | None |
+| Post-Condition: | Main user can be able to see her/his personal information |
+| Exception Paths: | None |
+| Other: | None |
+
 #### 3.2.5.6. Give Authorizations to Any User
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | Give authorizations to any user |
+| Xref: | Section 2.2.7, Main User Use Case |
+| Trigger: | Click on the Give Authorization button |
+| Pre-Condition: | Enters the random security code which comes to the main user’s phone truly |
+| Basic Path: | Main user clicks the Give authorizations button on main page |
+| Alternative Path: | None |
+| Post-Condition: | Main user can be able to give an authorization to the person whose information is written |
+| Exception Paths: | If main user cannot enter the true random security code 3 times, Give Authorizations button will not be enable for an hour |
+| Other: | None |
+
 #### 3.2.5.7. Start the Exam Proctor and Class Assignment System
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | Start the Exam Proctor and Class Assignment System |
+| Xref: | Section 2.2.7, Main User Use Case |
+| Trigger: | Click on the Create Exam Calendar button |
+| Pre-Condition: | It should be a list of requested exams |
+| Basic Path: | Main user clicks the Exam Requests  button on main page, and  then clicks Create Exam Calendar button |
+| Alternative Path: | None |
+| Post-Condition: | At the end of the each day, the exam calendars are created to be fair |
+| Exception Paths: | If there is no exam requests |
+| Other: | None |
 
 ## 3.3. Non-functional Requirements
 Some significant non-functional requirements for the Exam Proctor and Class Assignment System are listed below.
