@@ -365,11 +365,7 @@ A main user can be able to login to the system, see the whole exam calendar of t
 
 	During the project which is focused on the education sector, the scrum method is chosen to use which is an agile development methodology. The software manager of the stakeholder firm suggested agile methodology for this project because of some reasons. A reason to choosing of agile development methodology with respect to others is that agile works more rapidly with respect to waterfall method and others. Also the circumstances and design of the project can be changed during the project and it makes the project more flexible. Most significant reason to use agile method is that teachers expect to observe the senior project in short terms, by using an agile method the project can be shown in any part of the project. By using the scrum method, new changes can be implemented during the any parts of the project. In consequence of the above reasons, the usage of scrum method is suitable for development of the project.
 
-# **3. REQUIREMENT SPECIFICATION**
 
-## **3.1. External Interface Requirements**
-
-### **3.1.1. User Interfaces**
 
 
 
