@@ -537,7 +537,7 @@ In this part, main functions of Exam Proctor and Class Assignment System is show
 ### 3.2.1. Student Use Case
 The main sequential functions of student-side of the system are shown in below tables.
 
-#### i. Login to the System
+#### 3.2.1.1. Login to the System
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Login to the system |
