@@ -21,7 +21,7 @@
 
 2.2.3. [Assistant Use Case](#223-assistant-use-case)
 
-2.2.4. [Department chair Use Case](#224-department-chair-use-case)
+2.2.4. [Department Chair Use Case](#224-department-chair-use-case)
 
 2.2.5. [Dean Use Case](#225-dean-use-case)
 
@@ -333,7 +333,7 @@ An assistant can be able to login to the system, see the own exam calendar and a
 **11.** In Setting part, if assistant wants to be notified when the teacher assigns an exam for this assistant in a certain day in the system, s/he can choose “I want to be notified” choice to get to be notified in that moment.
 
 
-### **2.2.4. Department Chair**
+### **2.2.4. Department Chair Use Case**
 
 **Use Case:**
 
@@ -373,7 +373,7 @@ A department chair can be able to login to the system, see the whole exam calend
 
 **9.** There are some options under exam calendar to print out the exam calendar of the department.
 
-### **2.2.5. Dean**
+### **2.2.5. Dean Use Case**
 
 **Use Case:**
 
