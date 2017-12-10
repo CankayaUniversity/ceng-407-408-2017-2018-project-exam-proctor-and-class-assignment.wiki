@@ -50,4 +50,4 @@ The login page is used as a common page for all users in this system.
 **3.3.** If all written information is true, the user can enter to the Exam Proctor and Class Assignment System.
 
 
-### **2.2.1. General Use Case about Login **
+### **2.2.1. Student Use Case **
