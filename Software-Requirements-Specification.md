@@ -111,3 +111,43 @@ A student can be able to login to the system, see the own exam calendar and anno
 **Diagram:**
 
 teacher use case eklenecek
+
+**Brief Description: **
+
+A teacher can be able to login to the system, see the own exam calendar and announcements. In addition, the teacher shall be able to set and see the personal information and see the taken courses. Also, the teacher can be able to make an announcement for the courses given by him/her. An exam request can be done by the teacher.
+
+**Initial Step-by-Step Description:**
+
+**1.** The teacher can log in to the system.
+
+**2.** He/she will be able to see the exam schedule and announcements in his / her page.
+
+**3.** In Settings part, teacher can choose the way(by GSM or Email) of receiving messages and how many days before s/he want to be informed about coming exams which s/he give as a course.(Default: GSM, 7 days ago)
+
+**4.** He/she will be able to change the password from the settings section.
+
+**5.** The teacher will be able to choose to take alert how many days in advance. At the same time, he/she can choose to take via email or via. (default: gsm, 7 days in advance)
+
+**6.** He/she will be able to see his/her personal informations in the about section. (Name, surname, department, faculty, title, address, telephone, email and picture)
+
+**7.** He/she will be able to see courses which are given by him/her.
+
+**8.** He/she can see his/her own exam calendar.
+
+**9.** The parts that can be seen in the exam schedule; the code of the course, the name of the course, the date of the exam, the class, the duration of the exam, the time of the examination, approval status, the examiner supervisor in the exam.
+
+**10.** Teacher are able to sort the exams which are in the gridview control according to certain characteristics. (course name, course code, exam date etc.)
+
+**11.** When teacher requests for an exam; the name of the examination, which department’s, which classroom, daytime interval, time interval, supervisor assistant preference, class type, student absence information can be entered.
+
+**12.** After teacher clicks on the request button, a pop-up which includes “You requested XXX exam’s time period in between DD-MM-YYYY and DD-MM-YYYY. Do you confirm your request?”will be opened in the screen.
+
+**13.** When the exam is approved, teacher will receive a confirmation message such as “In DD-MM-YYYY at XX:XX you have XXX’s exam, do you confirm it?” 
+
+**14.** When teacher confirm the confirmation message, the exam is set in the exam calendar. If teacher does not, the teacher should make a new request.
+
+
+
+
+
+
