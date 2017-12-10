@@ -51,3 +51,11 @@ The login page is used as a common page for all users in this system.
 
 
 ### **2.2.1. Student Use Case **
+
+**Use Case:**
+* Login to the system
+* See the exam calendar
+* Set the personal information
+* See the taken courses
+* See the announcements
+* See the personal information
