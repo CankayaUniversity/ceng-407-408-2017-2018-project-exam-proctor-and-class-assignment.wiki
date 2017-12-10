@@ -75,6 +75,8 @@ The login page is used as a common page for all users in this system.
 
 ![Figure 2: Student Use Case](https://image.ibb.co/drfcHw/studentusecase1.jpg)
 
+_**Figure 2:**_ Student Use Case
+
 **Brief Description:** 
 
 A student can be able to login to the system, see the own exam calendar and announcements. In addition, the student shall be able to set and see the personal information and see the taken courses.
