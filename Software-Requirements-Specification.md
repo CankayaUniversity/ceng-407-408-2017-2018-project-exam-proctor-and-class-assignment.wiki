@@ -343,8 +343,7 @@ An assistant can be able to login to the system, see the own exam calendar and a
 * See the announcements
 * See the personal information
 
-**Diagram:**
-![](https://image.ibb.co/mmW1cw/chairofdepartmentusecase.jpg)
+**Diagram:** ![](https://image.ibb.co/mmW1cw/chairofdepartmentusecase.jpg)
 
 _**Figure 5:**_ Chair of Department Use Case
 
