@@ -201,7 +201,7 @@ An assistant can be able to login to the system, see the own exam calendar and a
 * See the personal information
 
 **Diagram:**
-chair of dep use case eklenecek
+![](https://image.ibb.co/mmW1cw/chairofdepartmentusecase.jpg)
 
 **Brief Description:**
 
@@ -239,7 +239,7 @@ A chair of a department can be able to login to the system, see the whole exam c
 
 **Diagram:**
 
-eklecneeeeck
+![](https://image.ibb.co/c9gZxw/chairoffaculty.jpg)
 
 **Brief Description:**
 
@@ -277,7 +277,7 @@ A chair of a department faculty can be able to login to the system, see the whol
 
 **Diagram:**
 
-eklenceeek
+![](https://image.ibb.co/eBOgcw/rectorusecase.jpg)
 
 **Brief Description:**
 
@@ -317,7 +317,7 @@ A rector can be able to login to the system, see the whole exam calendar of the 
 
 **Diagram:**
 
-eklencek
+![](https://image.ibb.co/kpLSHw/adminusecase.jpg)
 
 **Brief Description:**
 
