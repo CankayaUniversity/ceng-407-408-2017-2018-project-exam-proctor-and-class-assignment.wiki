@@ -472,11 +472,8 @@ TABLO
 Some significant non-functional requirements for the Exam Proctor and Class Assignment System are listed below.
 | Non-functional Requirement  | Description |
 | ------------- | ------------- |
-| Security  | 1. When a user logins to the system, a random security code is sent to his/her phone or email address. The user should enter the code truly to enter the website.
- 2. All information of users is kept secret in the database system.
-3. When a main user wants to give an authorization to any user, again a random security code is sent to admin. |
-| Usability  | 1. If the written information on login page is wrong, there will be an error message.
-2. If the necessary information is not written, there will be an error message.  |
+| Security  | 1. When a user logins to the system, a random security code is sent to his/her phone or email address. The user should enter the code truly to enter the website. 2. All information of users is kept secret in the database system. 3. When a main user wants to give an authorization to any user, again a random security code is sent to admin. |
+| Usability  | 1. If the written information on login page is wrong, there will be an error message. 2. If the necessary information is not written, there will be an error message.  |
 | Portability  | Exam Proctor and Class Assignment System is produced by using Visual Studio, C# and ASP.Net. The system can be transport to mobile.  |
 | Content Cell  | Content Cell  |
 
