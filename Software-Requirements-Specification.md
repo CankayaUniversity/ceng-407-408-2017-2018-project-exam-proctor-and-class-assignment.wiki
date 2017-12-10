@@ -159,7 +159,7 @@ A teacher can be able to login to the system, see the own exam calendar and anno
 
 **Diagram:**
 
-asistant use case eklenecek
+![](https://image.ibb.co/nDhJPb/asistantusecase.jpg)
 
 **Brief Description:**
 
