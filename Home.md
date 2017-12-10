@@ -5,5 +5,5 @@ DENİZ ÇIKIŞ & ELİF KOÇ & BAŞAK ERGİN
 
 _Website:
 
-![Figure 1: Use Case Diagram of Main Menu](https://ibb.co/joFKfG)
+![](https://ibb.co/joFKfG)
 
