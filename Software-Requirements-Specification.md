@@ -395,7 +395,7 @@ In this part, main functions of Exam Proctor and Class Assignment System is show
 The main sequential functions of student-side of the system are shown in below tables.
 
 #### 3.2.1.1. Login to the System
-| Command | Description |
+| --- | --- |
 | git status | List all new or modified files |
 | git diff | Show file differences that haven't been staged |
 
