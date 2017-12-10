@@ -47,4 +47,4 @@ The login page is used as a common page for all users in this system.
 
 **3.2.2.** If the user does not write the true code 3 times in 3 minutes for each, the user will be in the black list. 
 
-
+**3.3.** If all written information is true, the user can enter to the Exam Proctor and Class Assignment System.
