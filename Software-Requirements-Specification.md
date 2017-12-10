@@ -1,9 +1,4 @@
 ## TABLE OF CONTENTS
-STATEMENT OF NON PLAGIARISM_
-TABLE OF CONTENTS
-
-LIST OF FIGURES
-
 1. [INTRODUCTION](#1-introduction)
 
      1.1. [Purpose](#11-purpose)
