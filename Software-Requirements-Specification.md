@@ -59,3 +59,7 @@ The login page is used as a common page for all users in this system.
 * See the taken courses
 * See the announcements
 * See the personal information
+
+**Diagram:**
+
+student use case fotosu eklenecek.
