@@ -35,6 +35,6 @@ The login page is used as a common page for all users in this system.
 
 **1.** When a user enters to the system, s/he sees the login page.
 
-2. The user can enter the system with her/his TC no and random password reached her/his telephone number by the system for the first entry.
+**2.** The user can enter the system with her/his TC no and random password reached her/his telephone number by the system for the first entry.
 
-3. The system also sent a random security code to the user for each entry.
+**3.** The system also sent a random security code to the user for each entry.
