@@ -32,6 +32,8 @@ The following part of the project involves the overall description of the Exam P
 
 ![Figure 1: System Environment](https://image.ibb.co/d3Xrcw/generalusecase.jpg)
 
+**Figure 1:** System Environment
+
 ## **2.2. Functional Requirements Specification**
 
 Exam Proctor and Class Assignment System has 8 users which are student, teacher, assistant, chair of department, chair of faculty, rector, school system and a main user.
