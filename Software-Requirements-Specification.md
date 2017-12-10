@@ -62,7 +62,7 @@ The login page is used as a common page for all users in this system.
 
 **Diagram:**
 
-student use case fotosu eklenecek.
+![](https://image.ibb.co/drfcHw/studentusecase1.jpg)
 
 **Brief Description:** 
 
