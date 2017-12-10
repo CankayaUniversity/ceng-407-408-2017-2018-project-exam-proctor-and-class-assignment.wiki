@@ -127,7 +127,7 @@ A student can be able to login to the system, see the own exam calendar and anno
 
 _**Figure 3:**_ Teacher Use Case
 
-**Brief Description: **
+**Brief Description:**
 
 A teacher can be able to login to the system, see the own exam calendar and announcements. In addition, the teacher shall be able to set and see the personal information and see the taken courses. Also, the teacher can be able to make an announcement for the courses given by him/her. An exam request can be done by the teacher.
 
