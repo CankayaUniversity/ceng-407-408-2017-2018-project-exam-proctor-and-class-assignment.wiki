@@ -32,7 +32,7 @@ The following part of the project involves the overall description of the Exam P
 
 ![Figure 1: System Environment](https://image.ibb.co/d3Xrcw/generalusecase.jpg)
 
-**Figure 1: System Environment**
+_**Figure 1:**_ System Environment
 
 ## **2.2. Functional Requirements Specification**
 
