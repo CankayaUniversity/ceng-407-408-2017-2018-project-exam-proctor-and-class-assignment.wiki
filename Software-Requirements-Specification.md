@@ -53,7 +53,7 @@
 
 		i. [Login to the System](#i-login-to-the-system)
 
-		3.2.1.2. [Set the Personal Information](#3212-set-the-personal-information)
+3.2.1.2. [Set the Personal Information](#3212-set-the-personal-information)
 
 		3.2.1.3. [See the Exam Calendar](#3213-see-the-exam-calendar)
 
