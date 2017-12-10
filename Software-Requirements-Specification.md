@@ -6,9 +6,9 @@ TABLE OF CONTENTS
 LIST OF FIGURES
 1. [INTRODUCTION](#1-introduction)
      1.1. [Purpose](#11-purpose)
-     1.2. [Scope of Project](#12-scopeofproject)
+     1.2. [Scope of Project](#12-scope-of-project)
      1.3. [Glossary](#13-glossary)
-     1.4. [Overview of Document](#14-overviewofdocument)
+     1.4. [Overview of Document](#14-overview-of-document)
 2. OVERALL DESCRIPTION
      2.1. System Environment
      2.2. Functional Requirements Specification
