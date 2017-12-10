@@ -9,7 +9,16 @@ In exam assignment of many colleges, there are some errors which make overlap an
 
  ## **1.3. Glossary**
 
-TABLE
+| TERM  | DEFINITION |
+| ------------- | ------------- |
+| Student  | The user who wants to see the own exam calendar.  |
+| Teacher  | The user who wants to create the exams date with a minimum overlap.  |
+| Assistant | The user who wants to learn the assigned exams.  |
+| Admin or Main User| People who start the Exam Proctor and Class Assignment System and give authorizations to any users.  |
+| Chair of Department  | The user who wants to see the whole exams calendar of own department.  |
+| Chair of Faculty  | The user who wants to see the whole exams calendar of own faculty.  |
+| Rector  | The user who wants to see the whole exams calendar of the university.  |
+
 
  ## **1.4. Overview of Document**
 
@@ -359,17 +368,117 @@ A main user can be able to login to the system, see the whole exam calendar of t
 
 ## 2.4. Product Perspective
 
-	Exam Proctor and Class Assignment Project is a project developed by the helping of the firm that is also the stakeholder of this project, GES TELEKOM. This project aims to schedule of the exams in any university with a less conflict, and it also helps the people who arrange the planning of the exams. 
+Exam Proctor and Class Assignment Project is a project developed by the helping of the firm that is also the stakeholder of this project, GES TELEKOM. This project aims to schedule of the exams in any university with a less conflict, and it also helps the people who arrange the planning of the exams. 
 
-	### 2.4.1. Development Methodology
+### 2.4.1. Development Methodology
 
-	During the project which is focused on the education sector, the scrum method is chosen to use which is an agile development methodology. The software manager of the stakeholder firm suggested agile methodology for this project because of some reasons. A reason to choosing of agile development methodology with respect to others is that agile works more rapidly with respect to waterfall method and others. Also the circumstances and design of the project can be changed during the project and it makes the project more flexible. Most significant reason to use agile method is that teachers expect to observe the senior project in short terms, by using an agile method the project can be shown in any part of the project. By using the scrum method, new changes can be implemented during the any parts of the project. In consequence of the above reasons, the usage of scrum method is suitable for development of the project.
+During the project which is focused on the education sector, the scrum method is chosen to use which is an agile development methodology. The software manager of the stakeholder firm suggested agile methodology for this project because of some reasons. A reason to choosing of agile development methodology with respect to others is that agile works more rapidly with respect to waterfall method and others. Also the circumstances and design of the project can be changed during the project and it makes the project more flexible. Most significant reason to use agile method is that teachers expect to observe the senior project in short terms, by using an agile method the project can be shown in any part of the project. By using the scrum method, new changes can be implemented during the any parts of the project. In consequence of the above reasons, the usage of scrum method is suitable for development of the project.
 
+# 3.REQUIREMENT SPECIFICATION
+## 3.1. External Interface Requirements
+### 3.1.1. User Interfaces
+The user interface will be worked on Windows and Web.
 
+### 3.1.2. Hardware Interfaces
+There are no external hardware interface requirements.
 
+### 3.1.3. Software Interfaces
+There are no external software interface requirements.
 
+### 3.1.4. Communications Interfaces
+There are no external communication interface requirements.
 
+## 3.2. Functional Requirements
+In this part, main functions of Exam Proctor and Class Assignment System is shown below.
 
+### 3.2.1. Student Use Case
+The main sequential functions of student-side of the system are shown in below tables.
+
+#### 3.2.1.1. Login to the System
+TABLO
+#### 3.2.1.2. Set the Personal Information
+TABLO
+#### 3.2.1.3. See the Exam Calendar
+TABLO
+#### 3.2.1.4. See the Taken Courses
+TABLO
+#### 3.2.1.5. See the Announcements
+TABLO
+#### 3.2.1.6. See the Personal Information
+TABLO
+
+### 3.2.2. Teacher Use Case
+The main sequential functions of teacher-side of the system are shown in below tables.
+#### 3.2.2.1. Login to the System
+TABLO
+#### 3.2.2.2. Set the Personal Information
+TABLO
+#### 3.2.2.3. See the Exam Calendar
+TABLO
+#### 3.2.2.4. See the Given Courses
+TABLO
+#### 3.2.2.5. See the Announcements
+TABLO
+#### 3.2.2.6. See the Personal Information
+TABLO
+#### 3.2.2.7. Make an Announcement
+TABLO
+#### 3.2.2.8. Request for an Exam
+
+### 3.2.3. Assistant Use Case
+The main sequential functions of assistant-side of the system are shown in below tables.
+#### 3.2.3.1. Login to the System
+TABLO
+#### 3.2.3.2. Set the Personal Information
+TABLO
+#### 3.2.3.3. See the Assigned Exam Calendar
+TABLO
+#### 3.2.3.4. See the Announcements
+TABLO
+#### 3.2.3.5. See the Personal Information
+TABLO
+
+### 3.2.4. Chair of Department, Chair of Faculty, and Rector Use Cases
+The main sequential functions of chair of department, chair of faculty and rector-sides of the system are shown in below tables. These 3 users’ use case tables are nearly same with each other, so the common use case tables are used in this section.
+#### 3.2.4.1 Login to the System
+TABLO
+#### 3.2.4.2. Set the Personal Information
+TABLO
+#### 3.2.4.3. See the Exam Calendar Specifically
+TABLO
+#### 3.2.4.4. See the Announcements
+TABLO
+#### 3.2.4.5. See the Personal Information
+TABLO
+
+### 3.2.5. Main User Use Case
+The main sequential functions of main user-side of the system are shown in below tables.
+#### 3.2.5.1. Login to the System
+TABLO
+#### 3.2.5.2. Set the Personal Information
+TABLO
+#### 3.2.5.3. See the Whole Exam Calendar
+TABLO
+#### 3.2.5.4. See the Announcements
+TABLO
+#### 3.2.5.5. See the Personal Information
+TABLO
+#### 3.2.5.6. Give Authorizations to Any User
+TABLO
+#### 3.2.5.7. Start the Exam Proctor and Class Assignment System
+TABLO
+
+## 3.3. Non-functional Requirements
+Some significant non-functional requirements for the Exam Proctor and Class Assignment System are listed below.
+| Non-functional Requirement  | Description |
+| ------------- | ------------- |
+| Security  | 1. When a user logins to the system, a random security code is sent to his/her phone or email address. The user should enter the code truly to enter the website.
+ 2. All information of users is kept secret in the database system.
+3. When a main user wants to give an authorization to any user, again a random security code is sent to admin. |
+| Usability  | 1. If the written information on login page is wrong, there will be an error message.
+2. If the necessary information is not written, there will be an error message.  |
+| Portability  | Exam Proctor and Class Assignment System is produced by using Visual Studio, C# and ASP.Net. The system can be transport to mobile.  |
+| Content Cell  | Content Cell  |
 
 
 
