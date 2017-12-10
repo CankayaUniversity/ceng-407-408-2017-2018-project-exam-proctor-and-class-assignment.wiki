@@ -21,9 +21,9 @@
 
 2.2.3. [Assistant Use Case](#223-assistant-use-case)
 
-2.2.4. [Chair of Department Use Case](#224-chair-of-department-use-case)
+2.2.4. [Department chair Use Case](#224-department-chair-use-case)
 
-2.2.5. [Chair of Faculty Use Case](#225-chair-of-faculty-use-case)
+2.2.5. [Dean Use Case](#225-dean-use-case)
 
 2.2.6. [Rector Use Case](#226-rector-use-case)
 
@@ -93,7 +93,7 @@
 
 3.2.3.5. [See the Personal Information](#3235-see-the-personal-information)
 
-3.2.4. [Chair of Department, Chair of Faculty, and Rector Use Cases](#324-chair-of-department,-chair-of-faculty,-and-rector-use-cases)
+3.2.4. [Department Chair, Dean, and Rector Use Cases](#324-department-chair,-dean,-and-rector-use-cases)
 
 3.2.4.1. [Login to the System](#3241-login-to-the-system)
 
@@ -127,11 +127,11 @@
 # **1. INTRODUCTION**
  ## **1.1. Purpose**
   
- The purpose of this document is to represent the Exam Proctor and Class Assignment System. This document explains the system's software requirements of the project. The purpose of this system is to develop a system that distributes exams performed at an educational organization to the classes correctly by arranging suitable proctors. The main goal of this project is to prevent overlaps and conflicts between any exam dates, classrooms, and supervisor at the exam. This document includes use case diagrams and initial step by step description. Also, this document explains how users and stakeholders interact with this system detailly.
+ The purpose of this document is to represent the Exam Proctor and Class Assignment System. This document explains the system's software requirements of the project. The purpose of this system is distribute exams performed at an educational organization to the classes correctly by arranging suitable proctors. The main goal of this project is to prevent overlaps and conflicts between any exam dates, classrooms, and supervisor at the exam. This document includes use case diagrams and initial step by step description. Also, this document explains how users and stakeholders interact with this system in detail.
 
  ## **1.2. Scope of Project**
 
-In exam assignment of many colleges, there are some errors which make overlap and conflict between exam dates, classes and even proctors. It causes waste of time and stress before the exams. To solve this problem, the proctor and class assignment system is necessary to provide efficient systems for collages. The aim of this project is to develop a system that distributes exams, classes, and proctors without conflicts and overlaps which we and many students need in real life. The stakeholder is GES TELEKOM. This project use database of a college which includes tables of users, courses, classes, etc. The table of users has important attribute which shows the type of users because not all users reach the same pages (Not all users have same authority). This system also considers users'(student, teacher, assistant...) security so users will log in the system with their TC but they can only access to their personal page with the password which assigned to their GSM numbers or emails. When users reach to their personal page, they can see exam calendar which courses they are related; lessons are taken by students and given by teachers. Students can only see the information of exams but teachers can also make changes. This project offers to prevent manually assignment mistakes.
+In many colleges, in the exam assignment process, some errors may occur like overlaps and conflict between exam dates, classes and even proctors. This causes waste of time and stress before the exams. To solve this problem, the proctor and class assignment system is necessary to provide efficient systems for college. The aim of this project is to develop a system that distributes exams, classes, and proctors without conflicts and overlaps which we and many students need in real life. The stakeholder is GES TELEKOM. This project will use database of a college which includes tables of users, courses, classes, etc. The table of users has important attribute which shows the type of users because not all users reach the same pages. Sytem will ask authorization to reach to certain function. This system also considers users'(student, teacher, assistant...) security so users will log in the system with their TC ID numbers but they can only access to their personal accounts with the password which is assigned to their GSM numbers or emails. When users reach to their personal page, they can see exam calendar which courses they are related; lessons are taken by students and given by teachers. Students can only see the exams but teachers can also make changes about exam date,exam time and exam place. This project aims to prevent exam assignment mistakes when performed manually.
 
  ## **1.3. Glossary**
 
@@ -141,8 +141,8 @@ In exam assignment of many colleges, there are some errors which make overlap an
 | Teacher  | The user who wants to create the exams date with a minimum overlap.  |
 | Assistant | The user who wants to learn the assigned exams.  |
 | Admin or Main User| People who start the Exam Proctor and Class Assignment System and give authorizations to any users.  |
-| Chair of Department  | The user who wants to see the whole exams calendar of own department.  |
-| Chair of Faculty  | The user who wants to see the whole exams calendar of own faculty.  |
+| Department Chair  | The user who wants to see the whole exams calendar of own department.  |
+| Dean  | The user who wants to see the whole exams calendar of own faculty.  |
 | Rector  | The user who wants to see the whole exams calendar of the university.  |
 
 
@@ -152,7 +152,7 @@ This document has three main parts. The first part, “Introduction” explains 
 
 # **2. OVERALL DESCRIPTION**
 
-The following part of the project involves the overall description of the Exam Proctor and Class Assignment Project. Especially, this part elaborates on a system environment of the project as a use case diagram, all functional requirements whose eight users of the project, user characteristics, and product perspective. 
+The following part of the project involves the overall description of the Exam Proctor and Class Assignment Project. It elaborates on a system environment of the project as a use case diagram, all functional requirements of the eight users of the project, user characteristics, and product perspective. 
 
  ## **2.1. System Environment**
 
@@ -162,7 +162,7 @@ _**Figure 1:**_ System Environment
 
 ## **2.2. Functional Requirements Specification**
 
-Exam Proctor and Class Assignment System has 8 users which are the student, teacher, assistant, chair of the department, chair of the faculty, rector, school system and the main user.
+Exam Proctor and Class Assignment System has 8 users which are the student, teacher, assistant, department chair, dean, rector, school system and the main user.
 
 ### **2.2.1. General Use Case about Login**
 
@@ -172,7 +172,7 @@ The login page is used as a common page for all users in this system.
 
 **1.** When a user enters to the system, s/he sees the login page.
 
-**2.** The user can enter the system with her/his TC no and random password reached her/his telephone number by the system for the first entry.
+**2.** The user can enter the system with her/his TC id and random password is sent to her/his telephone number by the system for the first entry.
 
 **3.** The system also sent a random security code to the user for each entry.
 
@@ -180,11 +180,11 @@ The login page is used as a common page for all users in this system.
 
 **3.2.** There are 3 minutes to write one security code.
 
-**3.2.1.** If the user does not write the true code, there is an email choice to send the code.
+**3.2.1.** If the user does not write the correct code, there is an email choice to send the code.
 
-**3.2.2.** If the user does not write the true code 3 times in 3 minutes for each, the user will be on the blacklist. 
+**3.2.2.** If the user does not write the correct code 3 times in 3 minutes for each, the user will be on the blacklist. 
 
-**3.3.** If all written information is true, the user can enter the Exam Proctor and Class Assignment System.
+**3.3.** If all inputted information is true, the user can enter the Exam Proctor and Class Assignment System.
 
 
 ### **2.2.1. Student Use Case**
@@ -205,13 +205,13 @@ _**Figure 2:**_ Student Use Case
 
 **Brief Description:** 
 
-A student can be able to login to the system, see the own exam calendar and announcements. In addition, the student shall be able to set and see the personal information and see the taken courses.
+A student can be able to login to the system, view the his/her exam calendar and announcements. In addition, the student shall be able to set, update and view the personal information and see the taken courses.
 
 **Initial Step-by-Step Description:**
 
 **1.** When a student enters to the system, s/he sees the login page.
 
-**2.** Student can choose the way (by GSM or Email) of s/he gets a random password to use on the login page.(Default: GSM)
+**2.** Student can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
 
 **3.** In Settings part, the student can change her/his password.
 
@@ -219,9 +219,9 @@ A student can be able to login to the system, see the own exam calendar and anno
 
 **5.** In Information part, there are student’s name, surname, school ID, advisor name, faculty, department, class, address, email address, phone number, and picture.
 
-**6.** Student can see exam calendar of the courses which s/he takes in the semester with gridview. 
+**6.** Student can see exam calendar of the courses which s/he takes in the semester in gridview. 
 
-**7.** Student can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+**7.** Student can sort the exams, which are in gridview, by properties such as course code, course name, date of the exam etc.
 
 **8.** In exam calendar, there are course code, course name, exam’s date, class, time, duration, additional notes. For these additional notes, there is alert. When the student clicks the alert link, this course’s notes will be opened as the popup.
 
@@ -231,7 +231,7 @@ A student can be able to login to the system, see the own exam calendar and anno
 
 **11.** The student can see announcements on her/his main page.
 
-**12.** In Setting part, if the student wants to be notified when the teacher assigns an exam in a certain day in the system, s/he can choose “I want to be notified” choice to get to be notified in that moment.
+**12.** In Setting part, student can choose “I want to be notified” choice to get to be notified when teacher assigns an exam in a certain day in the system.
 
 ### **2.2.2. Teacher Use Case**
 
@@ -269,11 +269,11 @@ A teacher can be able to login to the system, see the own exam calendar and anno
 
 **5.** The teacher will be able to choose to take alert how many days in advance. At the same time, he/she can choose to take via email or via. (default: gsm, 7 days in advance)
 
-**6.** He/she will be able to see his/her personal information in the about section. (Name, surname, department, faculty, title, address, telephone, email and picture)
+**6.** He/she will be able to view his/her personal information in the about section. (Name, surname, department, faculty, title, address, telephone, email and picture)
 
-**7.** He/she will be able to see courses which are given by him/her.
+**7.** He/she will be able to view courses which are given by him/her.
 
-**8.** He/she can see his/her own exam calendar.
+**8.** He/she can view his/her own exam calendar.
 
 **9.** The parts that can be seen in the exam schedule; the code of the course, the name of the course, the date of the exam, the class, the duration of the exam, the time of the examination, approval status, the examiner supervisor in the exam.
 
@@ -320,7 +320,7 @@ An assistant can be able to login to the system, see the own exam calendar and a
 
 **5.** In Settings part, the assistant can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
 
-**6.** In Information part, there are chair of department's name, surname, faculty, department, address, email address, phone number, and picture.
+**6.** In Information part, there are department chair's name, surname, faculty, department, address, email address, phone number, and picture.
 
 **7.** The assistant will be able to get his own exam schedule.
 
@@ -333,7 +333,7 @@ An assistant can be able to login to the system, see the own exam calendar and a
 **11.** In Setting part, if assistant wants to be notified when the teacher assigns an exam for this assistant in a certain day in the system, s/he can choose “I want to be notified” choice to get to be notified in that moment.
 
 
-### **2.2.4. Chair of Department**
+### **2.2.4. Department Chair**
 
 **Use Case:**
 
@@ -347,33 +347,33 @@ An assistant can be able to login to the system, see the own exam calendar and a
 
 ![](https://image.ibb.co/mmW1cw/chairofdepartmentusecase.jpg)
 
-_**Figure 5:**_ Chair of Department Use Case
+_**Figure 5:**_ Department Chair Use Case
 
 **Brief Description:**
 
-A chair of a department can be able to login to the system, see the whole exam calendar of his/her department and announcements. In addition, the chair of the department shall be able to set and see the personal information. If s/he also gives courses, s/he has teacher abilities.
+A department chair can be able to login to the system, see the whole exam calendar of his/her department and announcements. In addition, the department chair shall be able to set and see the personal information. If s/he also gives courses, s/he has teacher abilities.
 
 **Initial Step-by-Step Description:**
 
-**1.** Chair of the department can login into the system.
+**1.** Department chair can login into the system.
 
-**2.** Chair of the department can see the calendar of exam and announcements.
+**2.** Department chair can see the calendar of exam and announcements.
 
-**3.** Chair of the department can choose the way (by GSM or Email) of s/he gets a random password to use on the login page.(Default: GSM)
+**3.** Department chair can choose the way (by GSM or Email) of s/he gets a random password to use on the login page.(Default: GSM)
 
-**4.** In Settings part, chair of the department can change her/his password.
+**4.** In Settings part, department chair can change her/his password.
 
-**5.** In Settings part, chair of the department can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
+**5.** In Settings part, department chair can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
 
-**6.** In Information part, there are chair of department’s name, surname, faculty, department, address, email address, phone number, and picture.
+**6.** In Information part, there are department chair’s name, surname, faculty, department, address, email address, phone number, and picture.
 
-**7.** In exam calendar, chair of the department can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
+**7.** In exam calendar, department chair can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
 
-**8.** Chair of the department can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+**8.** Department chair can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
 
 **9.** There are some options under exam calendar to print out the exam calendar of the department.
 
-### **2.2.5. Chair of Faculty**
+### **2.2.5. Dean**
 
 **Use Case:**
 
@@ -387,7 +387,7 @@ A chair of a department can be able to login to the system, see the whole exam c
 
 ![](https://image.ibb.co/c9gZxw/chairoffaculty.jpg)
 
-_**Figure 6:**_ Chair of Faculty Use Case
+_**Figure 6:**_ Dean Use Case
 
 **Brief Description:**
 
@@ -395,21 +395,21 @@ A chair of a department faculty can be able to login to the system, see the whol
 
 **Initial Step-by-Step Description:**
 
-**1.** Chair of faculty can login into the system.
+**1.** Dean can login into the system.
 
-**2.** Chair of faculty can see the calendar of exam and announcements.
+**2.** Dean can see the calendar of exam and announcements.
 
-**3.** Chair of faculty can choose the way (by GSM or Email) of s/he gets a random password to use on the login page.(Default: GSM)
+**3.** Dean can choose the way (by GSM or Email) of s/he gets a random password to use on the login page.(Default: GSM)
 
-**4.** In Settings part, chair of faculty can change her/his password.
+**4.** In Settings part, dean can change her/his password.
 
 **5.** In Settings part, chair of the faculty can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
 
-**6.** In Information part, there are chair of faculty’s name, surname, faculty, department, address, email address, phone number, and picture.
+**6.** In Information part, there are dean’s name, surname, faculty, department, address, email address, phone number, and picture.
 
 **7.** In exam calendar, chair of the faculty can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
 
-**8.** Chair of faculty can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+**8.** Dean can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
 
 **9.** There are some options under exam calendar to print out the exam calendar of the faculty.
 
@@ -511,16 +511,16 @@ The main user can be able to login to the system, see the whole exam calendar of
 
 ## 2.4. Product Perspective
 
-Exam Proctor and Class Assignment Project is a project developed by the helping of the firm that is also the stakeholder of this project, GES TELEKOM. This project aims to the schedule of the exams in any university with a less conflict, and it also helps the people who arrange the planning of the exams. 
+Exam Proctor and Class Assignment Project is a project developed by the support of the firm that is also the stakeholder of this project, GES TELEKOM. This project aims to the schedule the exams in any university with less conflict, and to help the people who arrange the planning of the exams. 
 
 ### 2.4.1. Development Methodology
 
-During the project which is focused on the education sector, the Scrum method is chosen to use which is an agile development methodology. The software manager of the stakeholder firm suggested the agile methodology for this project because of some reasons. A reason for choosing of agile development methodology with respect to others is that agile works more rapidly with respect to waterfall method and others. Also, the circumstances and design of the project can be changed during the project and it makes the project more flexible. Most significant reason to use agile method is that teachers expect to observe the senior project in short terms, by using an agile method the project can be shown in any part of the project. By using the scrum method, new changes can be implemented during any parts of the project. In consequence of the above reasons, the usage of scrum method is suitable for the development of the project.
+During the project which is focused on the education sector, the Scrum method is chosen to be applied which is an agile development methodology. The software manager of the stakeholder firm suggested the agile methodology for this project. A reason for choosing of agile development methodology is agile works more rapidly with respect to waterfall method and others. Also, the circumstances and design of the project can be changed during the project and it makes the project more flexible. By using the scrum method, new changes can be implemented in any parts of the project. In consequence of the above reasons, the usage of scrum method is suitable for the development of the project.
 
 # 3. REQUIREMENT SPECIFICATION
 ## 3.1. External Interface Requirements
 ### 3.1.1. User Interfaces
-The user interface will be worked on Windows and Web.
+The user interface will work on Windows Operating System through a browser.
 
 ### 3.1.2. Hardware Interfaces
 There are no external hardware interface requirements.
@@ -788,15 +788,15 @@ The main sequential functions of assistant-side of the system are shown in below
 | Exception Paths: | None |
 | Other: | None |
 
-### 3.2.4. Chair of Department, Chair of Faculty, and Rector Use Cases
+### 3.2.4. Department Chair, Dean, and Rector Use Cases
 The main sequential functions of the chair of the department, chair of the faculty and rector-sides of the system are shown in below tables. These 3 users’ use case tables are nearly same with each other, so the common use case tables are used in this section.
 #### 3.2.4.1. Login to the System
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Login to the system |
-| Xref: |Section 2.2.4, Chair of Department Use Case , Section 2.2.5, Chair of Faculty Use Case ,Section 2.2.6, Rector Use Case |
+| Xref: |Section 2.2.4, Department Chair Use Case , Section 2.2.5, Dean Use Case ,Section 2.2.6, Rector Use Case |
 | Trigger: | Click on the Login button |
-| Pre-Condition: | All information come from the Exam Proctor and Class Assignment database about the chair of the department, chair of faculty and rector. |
+| Pre-Condition: | All information come from the Exam Proctor and Class Assignment database about the the department chair, dean and rector. |
 | Basic Path: | User opens the website |
 | Alternative Path: | None |
 | Post-Condition: | User can be able to see exam calendar, announcement, and personal information. It can be able to set the personal information |
@@ -807,7 +807,7 @@ The main sequential functions of the chair of the department, chair of the facul
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Set the personal information |
-| Xref: |Section 2.2.4, Chair of Department Use Case , Section 2.2.5, Chair of Faculty Use Case ,Section 2.2.6, Rector Use Case |
+| Xref: |Section 2.2.4, Department Chair Use Case , Section 2.2.5, Dean Use Case ,Section 2.2.6, Rector Use Case |
 | Trigger: | Click on the Setting button |
 | Pre-Condition: | Access the settings page |
 | Basic Path: | User opens the settings page |
@@ -820,12 +820,12 @@ The main sequential functions of the chair of the department, chair of the facul
 | Case | Description |
 | --- | --- |
 | Use Case Name: | See the exam calendar |
-| Xref: |Section 2.2.4, Chair of Department Use Case , Section 2.2.5, Chair of Faculty Use Case ,Section 2.2.6, Rector Use Case |
+| Xref: |Section 2.2.4, Department Chair Use Case , Section 2.2.5, Dean Use Case ,Section 2.2.6, Rector Use Case |
 | Trigger: | Visit the main page of the system |
 | Pre-Condition: | Login to the system |
 | Basic Path: | User opens the website |
 | Alternative Path: | None |
-| Post-Condition: | Chair of department reaches the own department exam calendar. Chair of the faculty reaches the own faculty exam calendar. Rector reaches the whole exam calendar of the university. |
+| Post-Condition: | Department chair reaches the own department exam calendar. Chair of the faculty reaches the own faculty exam calendar. Rector reaches the whole exam calendar of the university. |
 | Exception Paths: | If the exam calendar has not been created yet |
 | Other: | User can be able to print out the exam calendar as pdf export, excel export or word export. |
 
@@ -833,7 +833,7 @@ The main sequential functions of the chair of the department, chair of the facul
 | Case | Description |
 | --- | --- |
 | Use Case Name: | See the announcements |
-| Xref: |Section 2.2.4, Chair of Department Use Case , Section 2.2.5, Chair of Faculty Use Case ,Section 2.2.6, Rector Use Case |
+| Xref: |Section 2.2.4, Department Chair Use Case , Section 2.2.5, Dean Use Case ,Section 2.2.6, Rector Use Case |
 | Trigger: | Visit the main page of the system |
 | Pre-Condition: | Login to the system |
 | Basic Path: | User opens the website |
@@ -846,7 +846,7 @@ The main sequential functions of the chair of the department, chair of the facul
 | Case | Description |
 | --- | --- |
 | Use Case Name: | See the Personal Information |
-| Xref: |Section 2.2.4, Chair of Department Use Case , Section 2.2.5, Chair of Faculty Use Case ,Section 2.2.6, Rector Use Case |
+| Xref: |Section 2.2.4, Department Chair Use Case , Section 2.2.5, Dean Use Case ,Section 2.2.6, Rector Use Case |
 | Trigger: | Click on the Information button |
 | Pre-Condition: | Login to the system |
 | Basic Path: | User clicks the About button on the main page of the website |
