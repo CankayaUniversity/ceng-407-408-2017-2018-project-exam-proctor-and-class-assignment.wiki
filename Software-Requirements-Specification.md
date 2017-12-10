@@ -146,6 +146,50 @@ A teacher can be able to login to the system, see the own exam calendar and anno
 
 **14.** When teacher confirm the confirmation message, the exam is set in the exam calendar. If teacher does not, the teacher should make a new request.
 
+### **2.2.4. Assistant Use Case**
+
+**Use Case:** 
+
+* Login to the system
+* See the exam calendar
+* Set the personal information
+* See the announcements
+* See the personal information
+* See the assigned exams
+
+**Diagram:**
+
+asistant use case eklenecek
+
+**Brief Description:**
+
+An assistant can be able to login to the system, see the own exam calendar and announcements. In addition, the assistant shall be able to set and see the personal information and see the assigned exams.
+
+**Initial Step-by-Step Description:**
+
+**1.** Assistant can login into system.
+
+**2.** Assistant can see calendar of exam and announcements.
+
+**3.** Assistant can choose the way (by GSM or Email) of  s/he get random password to use in login page.(Default: GSM)
+
+**4.** In Settings part, assistant can change her/his password.
+
+**5.** In Settings part, assistant can choose the way(by GSM or Email) of receiving messages and how many days before s/he want to be informed about coming exams.(Default: GSM, 7 days ago)
+
+**6.** In Information part, there are chair of department's name, surname, faculty, department, address, email address, phone number and picture.
+
+**7.** The assistant will be able to get his own exam schedule.
+
+**8.** Sınav takviminde; dersin kodu, dersin adı, tarih, sınıf, süre, saat, gözetmen öğretmen, notları görebilecek.
+
+**9.** Assistant can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+
+**10.** When the exam is approved, the assistant will be informed by the system via Email or GSM. 
+
+**11.** In Setting part, if assistant want to be notified when teacher assigns an exam for this assistant in a certain day in the system, s/he can choose “I want to be notified” choice to get to be notified in that moment.
+
+
 
 
 
