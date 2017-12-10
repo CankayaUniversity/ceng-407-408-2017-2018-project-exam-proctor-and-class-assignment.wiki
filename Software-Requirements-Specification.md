@@ -94,4 +94,20 @@ A student can be able to login to the system, see the own exam calendar and anno
 
 **12.** In Setting part, if student want to be notified when teacher assigns an exam in a certain day in the system, s/he can choose “I want to be notified” choice to get to be notified in that moment.
 
+### **2.2.3. Teacher Use Case**
 
+**Use Case:**
+
+* Login to the system.
+* See the exam calendar
+* Set the personal information
+* See the given courses
+* See the announcements
+* See the personal information
+* Make an announcement
+* Request for an exam
+* Cancel the request for an exam
+
+**Diagram:**
+
+teacher use case eklenecek
