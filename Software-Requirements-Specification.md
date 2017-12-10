@@ -181,13 +181,190 @@ An assistant can be able to login to the system, see the own exam calendar and a
 
 **7.** The assistant will be able to get his own exam schedule.
 
-**8.** Sınav takviminde; dersin kodu, dersin adı, tarih, sınıf, süre, saat, gözetmen öğretmen, notları görebilecek.
+**8.** Course code, course name, exam date, exam class, exam duration, exam hour, exam notes and asistant of the exam can be seen in the exam schedule.
 
 **9.** Assistant can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
 
 **10.** When the exam is approved, the assistant will be informed by the system via Email or GSM. 
 
 **11.** In Setting part, if assistant want to be notified when teacher assigns an exam for this assistant in a certain day in the system, s/he can choose “I want to be notified” choice to get to be notified in that moment.
+
+
+### **2.2.5. Chair of Department**
+
+**Use Case:**
+
+* Login to the system
+* See the exam calendar
+* Set the personal information
+* See the announcements
+* See the personal information
+
+**Diagram:**
+chair of dep use case eklenecek
+
+**Brief Description:**
+
+A chair of a department can be able to login to the system, see the whole exam calendar of his/her department and announcements. In addition, the chair of the department shall be able to set and see the personal information. If s/he also gives courses, s/he has teacher abilities.
+
+**Initial Step-by-Step Description:**
+
+**1.** Chair of department can login into system.
+
+**2.** Chair of department can see calendar of exam and announcements.
+
+**3.** Chair of department can choose the way (by GSM or Email) of  s/he get random password to use in login page.(Default: GSM)
+
+**4.** In Settings part, chair of department can change her/his password.
+
+**5.** In Settings part, chair of department can choose the way(by GSM or Email) of receiving messages and how many days before s/he want to be informed about coming exams.(Default: GSM, 7 days ago)
+
+**6.** In Information part, there are chair of department’s name, surname, faculty, department, address, email address, phone number and picture.
+
+**7.** In exam calendar, chair of department can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
+
+**8.** Chair of department can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+
+**9.** There are some options under exam calendar to print out the exam calendar of the department.
+
+### **2.2.6. Chair of Faculty**
+
+**Use Case:**
+
+* Login to the system
+* See the exam calendar
+* Set the personal information
+* See the announcements
+* See the personal information
+
+**Diagram:**
+
+eklecneeeeck
+
+**Brief Description:**
+
+A chair of a department faculty can be able to login to the system, see the whole exam calendar of his/her faculty and announcements. In addition, the chair of the faculty shall be able to set and see the personal information. If s/he also gives courses, s/he has teacher abilities.
+
+**Initial Step-by-Step Description:**
+
+**1.** Chair of faculty can login into system.
+
+**2.** Chair of faculty can see calendar of exam and announcements.
+
+**3.** Chair of faculty can choose the way (by GSM or Email) of  s/he get random password to use in login page.(Default: GSM)
+
+**4.** In Settings part, chair of faculty can change her/his password.
+
+**5.** In Settings part, chair of faculty can choose the way(by GSM or Email) of receiving messages and how many days before s/he want to be informed about coming exams.(Default: GSM, 7 days ago)
+
+**6.** In Information part, there are chair of faculty’s name, surname, faculty, department, address, email address, phone number and picture.
+
+**7.** In exam calendar, chair of faculty can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
+
+**8.** Chair of faculty can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+
+**9.** There are some options under exam calendar to print out the exam calendar of the faculty.
+
+### **2.2.7. Rector**
+
+**Use Case:**
+
+* Login to the system
+* See the exam calendar
+* Set the personal information
+* See the announcements
+* See the personal information
+
+**Diagram:**
+
+eklenceeek
+
+**Brief Description:**
+
+A rector can be able to login to the system, see the whole exam calendar of the university and announcements. In addition, the rector shall be able to set and see the personal information. If s/he also gives courses, s/he has teacher abilities.
+
+**Initial Step-by-Step Description:**
+
+**1.** Rector can login into system.
+
+**2.** In main page, rector can see calendar of exam and announcements.
+
+**3.** Rector can choose the way (by GSM or Email) of  s/he get random password to use in login page in Setting page.(Default: GSM)
+
+**4.** In Settings part, rector can change her/his password
+
+**5.** In Settings part, chair of department can choose the way(by GSM or Email) of receiving messages and how many days before s/he want to be informed about coming exams.(Default: GSM, 7 days ago)
+
+**6.** In Information part, there are rector’s name, surname, faculty, department, address, email address, phone number and picture.
+
+**7.** In exam calendar, rector can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes.
+
+**8.**  Rector can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+
+**9.** There are some options under exam calendar to print out the exam calendar of the faculty.
+
+### **2.2.8. Admin or Main User**
+
+**Use Case:**
+
+* Login to the system
+* See the exam calendar
+* Set the personal information
+* See the announcements
+* See the personal information
+* Give authorizations to any user
+* Start the Exam Proctor and Class Assignment System
+
+**Diagram:**
+
+eklencek
+
+**Brief Description:**
+
+A main user can be able to login to the system, see the whole exam calendar of the university and announcements. In addition, the main user shall be able to set and see the personal information. Main user starts the system or distribution of exams and can be able to give authorizations to any user s/he wants.
+
+**Initial Step-by-Step Description:**
+
+**1.** Admin can log in to the system.
+
+**2.** Admin can see the exam schedule and announcements.
+
+**3.** In Settings part, admin can change her/his password.
+
+**4.** Admin can see see personal informations in the about part (Name, surname, department, faculty, title, address, telephone, email ve picture)
+
+**5.** There are some options under exam calendar to print out the exam calendar of all exams in college.
+
+**6.** Admin will be able to see course code, name of course, date, class, duration, time, supervisor teacher, notes in the exam schedule.
+
+**7.** Admin can sort the exams, which are in gridview, by some properties such as course name, course code, exam date etc.
+
+**8.** Admin will make start the exam distribution system.
+
+**8.1.** At the end of each day, the admin will create the exam schedule for the exams that were requested on that day.
+
+**9.** The admin will be able to authorize the requested person.
+
+**9.1.** Admin will enter the TC number of the person whom he wants to authorize. When he/she click the give authorization named button, he/she will get through his/her phone a random password and the name of the person he/she wants to authorize.
+
+**9.2.** When the password is entered correctly by the admin, he/she will be given the authority he wants.
+
+**9.3.** When admin enter her/his password incorrectly for 3 times, s/he will be not able to access the authorization part for 1 hour.
+
+
+ ## 2.3. User Characteristics
+
+* Only students, teachers, assistants, chairs of departments and faculties,  rector, main user and school system can use this Exam Proctor and Class Assignment system.
+* All they need is the Internet connection to use this system.
+
+
+
+
+
+
+
+
+
 
 
 
