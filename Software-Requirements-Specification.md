@@ -51,7 +51,7 @@
 
 3.2.1. [Student Use Case](#321-student-use-case)
 
-3.2.1.1. [Login to the System](#i-login-to-the-system)
+3.2.1.1. [Login to the System](#3211-login-to-the-system)
 
 3.2.1.2. [Set the Personal Information](#3212-set-the-personal-information)
 
