@@ -395,20 +395,82 @@ In this part, main functions of Exam Proctor and Class Assignment System is show
 The main sequential functions of student-side of the system are shown in below tables.
 
 #### 3.2.1.1. Login to the System
+| Case | Description |
 | --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| Use Case Name: | Login to the system |
+| Xref: | Section 2.2.1, Student Use Case |
+| Trigger: | Click on the Login button |
+| Pre-Condition: | All information come from the Exam Proctor and Class Assignment database about students |
+| Basic Path: | Student opens the website |
+| Alternative Path: | None |
+| Post-Condition: | Student can be able to see exam calendar, taken courses by him/her, announcement of his/her courses, and personal information. It can be able to set the personal information |
+| Exception Paths: | If the all written information, TC no and password, security code are not true, or click on the Logout button |
+| Other: | Section 2.2.0, General Use Case about Login |
 
 #### 3.2.1.2. Set the Personal Information
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | Set the personal information |
+| Xref: | Section 2.2.1, Student Use Case |
+| Trigger: | Click on the Settings button |
+| Pre-Condition: | Access the settings page |
+| Basic Path: | Student opens the settings page |
+| Alternative Path: | None |
+| Post-Condition: | Student can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself |
+| Exception Paths: | The attempt may be abandoned at any time |
+| Other: | As a default for approval situation is chosen as GSM, and default value of alert attribute is alerting the student 7 days before the exam. |
+
 #### 3.2.1.3. See the Exam Calendar
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | See the exam calendar |
+| Xref: | Section 2.2.1, Student Use Case |
+| Trigger: | Visit main page of the system |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Student opens the website |
+| Alternative Path: | None |
+| Post-Condition: | Student reaches the her/his exams’ information |
+| Exception Paths: | If the exam calendar has not created yet  |
+| Other: | Student can be able to print out the exam calendar as pdf export, excel export or word export. |
+
 #### 3.2.1.4. See the Taken Courses
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | See the taken courses |
+| Xref: | Section 2.2.1, Student Use Case |
+| Trigger: | Click on the My Courses button |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Student clicks to the My Courses button which is in the main page of the website |
+| Alternative Path: | None |
+| Post-Condition: | Student reaches the taken courses information that are course name, course code, course’s teacher name |
+| Exception Paths: | If the student does not take any lessons  |
+| Other: | None |
+
 #### 3.2.1.5. See the Announcements
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | See the announcements |
+| Xref: | Section 2.2.1, Student Use Case |
+| Trigger: | Visit main page of the system |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Student opens the website |
+| Alternative Path: | None |
+| Post-Condition: | Student can be able to see the announcements about her/his taken courses |
+| Exception Paths: | If there is no announcements |
+| Other: | The announcements section will be on the right side of the page |
+
 #### 3.2.1.6. See the Personal Information
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | See the Personal Information |
+| Xref: | Section 2.2.1, Student Use Case |
+| Trigger: | Click on the Information button |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Student clicks the Information button on the main page of the website |
+| Alternative Path: | None |
+| Post-Condition: | Student can be able to see her/his personal information |
+| Exception Paths: | None |
+| Other: | None |
 
 ### 3.2.2. Teacher Use Case
 The main sequential functions of teacher-side of the system are shown in below tables.
