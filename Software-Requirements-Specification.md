@@ -21,7 +21,7 @@ The following part of the project involves the overall description of the Exam P
 
  ## **2.1. System Environment**
 
-foto ekleyeceğim.
+![Figure 1: System Environment](https://image.ibb.co/d3Xrcw/generalusecase.jpg)
 
 ## **2.2. Functional Requirements Specification**
 
