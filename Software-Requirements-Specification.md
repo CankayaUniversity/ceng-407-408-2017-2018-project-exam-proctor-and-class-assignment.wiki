@@ -59,7 +59,7 @@ The login page is used as a common page for all users in this system.
 **3.3.** If all written information is true, the user can enter to the Exam Proctor and Class Assignment System.
 
 
-### **2.2.1. Student Use Case **
+### **2.2.1. Student Use Case**
 
 **Use Case:**
 * Login to the system
@@ -71,7 +71,7 @@ The login page is used as a common page for all users in this system.
 
 **Diagram:**
 
-![](https://image.ibb.co/drfcHw/studentusecase1.jpg)
+![Figure 2: Student Use Case](https://image.ibb.co/drfcHw/studentusecase1.jpg)
 
 **Brief Description:** 
 
