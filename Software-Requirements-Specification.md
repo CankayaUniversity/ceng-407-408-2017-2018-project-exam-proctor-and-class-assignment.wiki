@@ -357,6 +357,30 @@ A main user can be able to login to the system, see the whole exam calendar of t
 * Only students, teachers, assistants, chairs of departments and faculties,  rector, main user and school system can use this Exam Proctor and Class Assignment system.
 * All they need is the Internet connection to use this system.
 
+## 2.4. Product Perspective
+
+	Exam Proctor and Class Assignment Project is a project developed by the helping of the firm that is also the stakeholder of this project, GES TELEKOM. This project aims to schedule of the exams in any university with a less conflict, and it also helps the people who arrange the planning of the exams. 
+
+	### 2.4.1. Development Methodology
+
+	During the project which is focused on the education sector, the scrum method is chosen to use which is an agile development methodology. The software manager of the stakeholder firm suggested agile methodology for this project because of some reasons. A reason to choosing of agile development methodology with respect to others is that agile works more rapidly with respect to waterfall method and others. Also the circumstances and design of the project can be changed during the project and it makes the project more flexible. Most significant reason to use agile method is that teachers expect to observe the senior project in short terms, by using an agile method the project can be shown in any part of the project. By using the scrum method, new changes can be implemented during the any parts of the project. In consequence of the above reasons, the usage of scrum method is suitable for development of the project.
+
+# **3. REQUIREMENT SPECIFICATION**
+
+## **3.1. External Interface Requirements** 
+
+	### **3.1.1. User Interfaces**
+
+		The user interface will be worked on Windows and Web.
+	### **3.1.2. Hardware Interfaces**
+
+		There are no external hardware interface requirements.
+	### **3.1.3. Software Interfaces**
+
+		There are no external software interface requirements.
+         ### **3.1.4. Communications Interfaces**
+
+		There are no external communication interface requirements.
 
 
 
