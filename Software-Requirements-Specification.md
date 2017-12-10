@@ -470,6 +470,7 @@ TABLO
 
 ## 3.3. Non-functional Requirements
 Some significant non-functional requirements for the Exam Proctor and Class Assignment System are listed below.
+
 | Non-functional Requirement  | Description |
 | ------------- | ------------- |
 | Security  | 1. When a user logins to the system, a random security code is sent to his/her phone or email address. The user should enter the code truly to enter the website. 2. All information of users is kept secret in the database system. 3. When a main user wants to give an authorization to any user, again a random security code is sent to admin. |
