@@ -162,7 +162,7 @@ _**Figure 1:**_ System Environment
 
 ## **2.2. Functional Requirements Specification**
 
-Exam Proctor and Class Assignment System has 8 users which are student, teacher, assistant, chair of department, chair of faculty, rector, school system and the main user.
+Exam Proctor and Class Assignment System has 8 users which are the student, teacher, assistant, chair of the department, chair of the faculty, rector, school system and the main user.
 
 ### **2.2.1. General Use Case about Login**
 
@@ -176,15 +176,15 @@ The login page is used as a common page for all users in this system.
 
 **3.** The system also sent a random security code to the user for each entry.
 
-**3.1.** The user may enter the security code 3 times wrongly. 
+**3.1.** The user may enter the security code 3 times wrong. 
 
 **3.2.** There are 3 minutes to write one security code.
 
 **3.2.1.** If the user does not write the true code, there is an email choice to send the code.
 
-**3.2.2.** If the user does not write the true code 3 times in 3 minutes for each, the user will be in the black list. 
+**3.2.2.** If the user does not write the true code 3 times in 3 minutes for each, the user will be on the blacklist. 
 
-**3.3.** If all written information is true, the user can enter to the Exam Proctor and Class Assignment System.
+**3.3.** If all written information is true, the user can enter the Exam Proctor and Class Assignment System.
 
 
 ### **2.2.1. Student Use Case**
@@ -211,13 +211,13 @@ A student can be able to login to the system, see the own exam calendar and anno
 
 **1.** When a student enters to the system, s/he sees the login page.
 
-**2.** Student can choose the way (by GSM or Email) of s/he gets a random password to use in the login page.(Default: GSM)
+**2.** Student can choose the way (by GSM or Email) of s/he gets a random password to use on the login page.(Default: GSM)
 
 **3.** In Settings part, the student can change her/his password.
 
 **4.** In Settings part, the student can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
 
-**5.** In Information part, there are student’s name, surname, school ID, advisor name, faculty, department, class, address, email address, phone number and picture.
+**5.** In Information part, there are student’s name, surname, school ID, advisor name, faculty, department, class, address, email address, phone number, and picture.
 
 **6.** Student can see exam calendar of the courses which s/he takes in the semester with gridview. 
 
@@ -269,7 +269,7 @@ A teacher can be able to login to the system, see the own exam calendar and anno
 
 **5.** The teacher will be able to choose to take alert how many days in advance. At the same time, he/she can choose to take via email or via. (default: gsm, 7 days in advance)
 
-**6.** He/she will be able to see his/her personal informations in the about section. (Name, surname, department, faculty, title, address, telephone, email and picture)
+**6.** He/she will be able to see his/her personal information in the about section. (Name, surname, department, faculty, title, address, telephone, email and picture)
 
 **7.** He/she will be able to see courses which are given by him/her.
 
@@ -285,7 +285,7 @@ A teacher can be able to login to the system, see the own exam calendar and anno
 
 **13.** When the exam is approved, the teacher will receive a confirmation message such as “In DD-MM-YYYY at XX:XX you have XXX’s exam, do you confirm it?” 
 
-**14.** When teacher confirms the confirmation message, the exam is set in the exam calendar. If the teacher does not, the teacher should make a new request.
+**14.** When teacher confirms the confirmation message, the exam is set on the exam calendar. If the teacher does not, the teacher should make a new request.
 
 ### **2.2.3. Assistant Use Case**
 
@@ -302,7 +302,7 @@ A teacher can be able to login to the system, see the own exam calendar and anno
 
 ![](https://image.ibb.co/nDhJPb/asistantusecase.jpg)
 
-_**Figure 4:**_ Asistant Use Case
+_**Figure 4:**_ Assistant Use Case
 
 **Brief Description:**
 
@@ -314,13 +314,13 @@ An assistant can be able to login to the system, see the own exam calendar and a
 
 **2.** Assistant can see the calendar of exam and announcements.
 
-**3.** Assistant can choose the way (by GSM or Email) of s/he gets random password to use in the login page.(Default: GSM)
+**3.** Assistant can choose the way (by GSM or Email) of s/he gets a random password to use on the login page.(Default: GSM)
 
 **4.** In Settings part, the assistant can change her/his password.
 
 **5.** In Settings part, the assistant can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
 
-**6.** In Information part, there are chair of department's name, surname, faculty, department, address, email address, phone number and picture.
+**6.** In Information part, there are chair of department's name, surname, faculty, department, address, email address, phone number, and picture.
 
 **7.** The assistant will be able to get his own exam schedule.
 
@@ -354,21 +354,21 @@ A chair of a department can be able to login to the system, see the whole exam c
 
 **Initial Step-by-Step Description:**
 
-**1.** Chair of department can login into the system.
+**1.** Chair of the department can login into the system.
 
-**2.** Chair of department can see the calendar of exam and announcements.
+**2.** Chair of the department can see the calendar of exam and announcements.
 
-**3.** Chair of department can choose the way (by GSM or Email) of s/he gets random password to use in the login page.(Default: GSM)
+**3.** Chair of the department can choose the way (by GSM or Email) of s/he gets a random password to use on the login page.(Default: GSM)
 
-**4.** In Settings part, chair of department can change her/his password.
+**4.** In Settings part, chair of the department can change her/his password.
 
-**5.** In Settings part, chair of department can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
+**5.** In Settings part, chair of the department can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
 
-**6.** In Information part, there are chair of department’s name, surname, faculty, department, address, email address, phone number and picture.
+**6.** In Information part, there are chair of department’s name, surname, faculty, department, address, email address, phone number, and picture.
 
-**7.** In exam calendar, chair of department can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
+**7.** In exam calendar, chair of the department can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
 
-**8.** Chair of department can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+**8.** Chair of the department can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
 
 **9.** There are some options under exam calendar to print out the exam calendar of the department.
 
@@ -398,15 +398,15 @@ A chair of a department faculty can be able to login to the system, see the whol
 
 **2.** Chair of faculty can see the calendar of exam and announcements.
 
-**3.** Chair of faculty can choose the way (by GSM or Email) of s/he gets random password to use in the login page.(Default: GSM)
+**3.** Chair of faculty can choose the way (by GSM or Email) of s/he gets a random password to use on the login page.(Default: GSM)
 
 **4.** In Settings part, chair of faculty can change her/his password.
 
-**5.** In Settings part, chair of faculty can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
+**5.** In Settings part, chair of the faculty can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
 
-**6.** In Information part, there are chair of faculty’s name, surname, faculty, department, address, email address, phone number and picture.
+**6.** In Information part, there are chair of faculty’s name, surname, faculty, department, address, email address, phone number, and picture.
 
-**7.** In exam calendar, chair of faculty can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
+**7.** In exam calendar, chair of the faculty can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
 
 **8.** Chair of faculty can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
 
@@ -438,13 +438,13 @@ A rector can be able to login to the system, see the whole exam calendar of the 
 
 **2.** In the main page, rector can see the calendar of exam and announcements.
 
-**3.** Rector can choose the way (by GSM or Email) of s/he gets random password to use in login page in Setting page.(Default: GSM)
+**3.** Rector can choose the way (by GSM or Email) of s/he gets a random password to use on login page in Setting page.(Default: GSM)
 
 **4.** In Settings part, rector can change her/his password
 
-**5.** In Settings part, chair of department can choose the way(by GSM or Email) of receiving messages and how many days before s/he want to be informed about coming exams.(Default: GSM, 7 days ago)
+**5.** In Settings part, chair of the department can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
 
-**6.** In Information part, there are rector’s name, surname, faculty, department, address, email address, phone number and picture.
+**6.** In Information part, there are rector’s name, surname, faculty, department, address, email address, phone number, and picture.
 
 **7.** In exam calendar, rector can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes.
 
@@ -482,11 +482,11 @@ The main user can be able to login to the system, see the whole exam calendar of
 
 **3.** In Settings part, admin can change her/his password.
 
-**4.** Admin can see personal informations in the about part (Name, surname, department, faculty, title, address, telephone, email ve picture)
+**4.** Admin can see personal information in the about part (Name, surname, department, faculty, title, address, telephone, email ve picture)
 
 **5.** There are some options under exam calendar to print out the exam calendar of all exams in college.
 
-**6.** Admin will be able to see course code, name of course, date, class, duration, time, supervisor teacher, notes in the exam schedule.
+**6.** Admin will be able to see course code, the name of course, date, class, duration, time, supervisor teacher, notes in the exam schedule.
 
 **7.** Admin can sort the exams, which are in gridview, by some properties such as course name, course code, exam date etc.
 
@@ -514,7 +514,7 @@ Exam Proctor and Class Assignment Project is a project developed by the helping 
 
 ### 2.4.1. Development Methodology
 
-During the project which is focused on the education sector, the scrum method is chosen to use which is an agile development methodology. The software manager of the stakeholder firm suggested agile methodology for this project because of some reasons. A reason for choosing of agile development methodology with respect to others is that agile works more rapidly with respect to waterfall method and others. Also, the circumstances and design of the project can be changed during the project and it makes the project more flexible. Most significant reason to use agile method is that teachers expect to observe the senior project in short terms, by using an agile method the project can be shown in any part of the project. By using the scrum method, new changes can be implemented during any parts of the project. In consequence of the above reasons, the usage of scrum method is suitable for the development of the project.
+During the project which is focused on the education sector, the Scrum method is chosen to use which is an agile development methodology. The software manager of the stakeholder firm suggested the agile methodology for this project because of some reasons. A reason for choosing of agile development methodology with respect to others is that agile works more rapidly with respect to waterfall method and others. Also, the circumstances and design of the project can be changed during the project and it makes the project more flexible. Most significant reason to use agile method is that teachers expect to observe the senior project in short terms, by using an agile method the project can be shown in any part of the project. By using the scrum method, new changes can be implemented during any parts of the project. In consequence of the above reasons, the usage of scrum method is suitable for the development of the project.
 
 # 3. REQUIREMENT SPECIFICATION
 ## 3.1. External Interface Requirements
@@ -542,7 +542,7 @@ The main sequential functions of student-side of the system are shown in below t
 | Use Case Name: | Login to the system |
 | Xref: | Section 2.2.1, Student Use Case |
 | Trigger: | Click on the Login button |
-| Pre-Condition: | All information come from the Exam Proctor and Class Assignment database about students |
+| Pre-Condition: | All information comes from the Exam Proctor and Class Assignment database about students |
 | Basic Path: | Student opens the website |
 | Alternative Path: | None |
 | Post-Condition: | Student can be able to see exam calendar, taken courses by him/her, the announcement of his/her courses, and personal information. It can be able to set the personal information |
@@ -560,7 +560,7 @@ The main sequential functions of student-side of the system are shown in below t
 | Alternative Path: | None |
 | Post-Condition: | Student can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself |
 | Exception Paths: | The attempt may be abandoned at anytime |
-| Other: | As a default for approval situation is chosen as GSM, and default value of alert attribute is alerting the student 7 days before the exam. |
+| Other: | As a default for approval situation is chosen as GSM, and a default value of an alert attribute is alerting the student 7 days before the exam. |
 
 #### 3.2.1.3. See the Exam Calendar
 | Case | Description |
@@ -598,7 +598,7 @@ The main sequential functions of student-side of the system are shown in below t
 | Basic Path: | Student opens the website |
 | Alternative Path: | None |
 | Post-Condition: | Student can be able to see the announcements about her/his taken courses |
-| Exception Paths: | If there is no announcements |
+| Exception Paths: | If there are no announcements |
 | Other: | The announcements section will be on the right side of the page |
 
 #### 3.2.1.6. See the Personal Information
@@ -622,7 +622,7 @@ The main sequential functions of teacher-side of the system are shown in below t
 | Use Case Name: | Login to the system |
 | Xref: | Section 2.2.2, Teacher Use Case |
 | Trigger: | Click on the Login button |
-| Pre-Condition: | All information come from the Exam Proctor and Class Assignment database about teachers |
+| Pre-Condition: | All information comes from the Exam Proctor and Class Assignment database about teachers |
 | Basic Path: | Teacher opens the website |
 | Alternative Path: | None |
 | Post-Condition: | Teacher can be able to see exam calendar, given courses by him/her, the announcement of his/her courses, and personal information. It can be able to set the personal information and make an announcement. Also, a teacher can be able to request for an exam which is given by her/him |
@@ -678,7 +678,7 @@ The main sequential functions of teacher-side of the system are shown in below t
 | Basic Path: | Teacher opens the website |
 | Alternative Path: | None |
 | Post-Condition: | Teacher can be able to see the announcements about her/his given courses |
-| Exception Paths: | If there is no announcements |
+| Exception Paths: | If there are no announcements |
 | Other: | The announcements section will be on the right side of the page |
 
 #### 3.2.2.6. See the Personal Information
@@ -728,7 +728,7 @@ The main sequential functions of assistant-side of the system are shown in below
 | Use Case Name: | Login to the system |
 | Xref: | Section 2.2.3, Assistant Use Case |
 | Trigger: | Click on the Login button |
-| Pre-Condition: | All information come from the Exam Proctor and Class Assignment database about assistants |
+| Pre-Condition: | All information comes from the Exam Proctor and Class Assignment database about assistants |
 | Basic Path: | Assistant opens the website |
 | Alternative Path: | None |
 | Post-Condition: | Assistant can be able to see exam calendar, announcement, and personal information. It can be able to set the personal information. |
@@ -746,7 +746,7 @@ The main sequential functions of assistant-side of the system are shown in below
 | Alternative Path: | None |
 | Post-Condition: | Assistant can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself |
 | Exception Paths: | The attempt may be abandoned at anytime |
-| Other: | As a default for approval situation is chosen as GSM, and default value of alert attribute is alerting the student 7 days before the exam. |
+| Other: | As a default for approval situation is chosen as GSM, and a default value of an alert attribute is alerting the student 7 days before the exam. |
 
 #### 3.2.3.3. See the Assigned Exam Calendar
 | Case | Description |
@@ -766,12 +766,12 @@ The main sequential functions of assistant-side of the system are shown in below
 | --- | --- |
 | Use Case Name: | See the announcements |
 | Xref: | Section 2.2.3, Assistant Use Case |
-| Trigger: | Visit main page of the system |
+| Trigger: | Visit the main page of the system |
 | Pre-Condition: | Login to the system |
 | Basic Path: | Assistant opens the settings page |
 | Alternative Path: | None |
 | Post-Condition: | Assistant can be able to see the announcements about her/his given courses |
-| Exception Paths: | If there is no announcements |
+| Exception Paths: | If there are no announcements |
 | Other: | The announcements section will be on the right side of the page |
 
 #### 3.2.3.5. See the Personal Information
@@ -788,14 +788,14 @@ The main sequential functions of assistant-side of the system are shown in below
 | Other: | None |
 
 ### 3.2.4. Chair of Department, Chair of Faculty, and Rector Use Cases
-The main sequential functions of chair of department, chair of faculty and rector-sides of the system are shown in below tables. These 3 users’ use case tables are nearly same with each other, so the common use case tables are used in this section.
+The main sequential functions of the chair of the department, chair of the faculty and rector-sides of the system are shown in below tables. These 3 users’ use case tables are nearly same with each other, so the common use case tables are used in this section.
 #### 3.2.4.1. Login to the System
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Login to the system |
 | Xref: |Section 2.2.4, Chair of Department Use Case , Section 2.2.5, Chair of Faculty Use Case ,Section 2.2.6, Rector Use Case |
 | Trigger: | Click on the Login button |
-| Pre-Condition: | All information come from the Exam Proctor and Class Assignment database about chair of department, chair of faculty and rector. |
+| Pre-Condition: | All information come from the Exam Proctor and Class Assignment database about the chair of the department, chair of faculty and rector. |
 | Basic Path: | User opens the website |
 | Alternative Path: | None |
 | Post-Condition: | User can be able to see exam calendar, announcement, and personal information. It can be able to set the personal information |
@@ -813,7 +813,7 @@ The main sequential functions of chair of department, chair of faculty and recto
 | Alternative Path: | None |
 | Post-Condition: | User can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself |
 | Exception Paths: | The attempt may be abandoned at anytime |
-| Other: | As a default for approval situation is chosen as GSM, and default value of alert attribute is alerting the student 7 days before the exam. |
+| Other: | As a default for approval situation is chosen as GSM, and a default value of an alert attribute is alerting the student 7 days before the exam. |
 
 #### 3.2.4.3. See the Exam Calendar Specifically
 | Case | Description |
@@ -824,7 +824,7 @@ The main sequential functions of chair of department, chair of faculty and recto
 | Pre-Condition: | Login to the system |
 | Basic Path: | User opens the website |
 | Alternative Path: | None |
-| Post-Condition: | Chair of department reaches the own department exam calendar. Chair of faculty reaches the own faculty exam calendar. Rector reaches the whole exam calendar of the university. |
+| Post-Condition: | Chair of department reaches the own department exam calendar. Chair of the faculty reaches the own faculty exam calendar. Rector reaches the whole exam calendar of the university. |
 | Exception Paths: | If the exam calendar has not been created yet |
 | Other: | User can be able to print out the exam calendar as pdf export, excel export or word export. |
 
@@ -837,8 +837,8 @@ The main sequential functions of chair of department, chair of faculty and recto
 | Pre-Condition: | Login to the system |
 | Basic Path: | User opens the website |
 | Alternative Path: | None |
-| Post-Condition: | Chair of department can be able to see the announcements about own department. Chair of faculty can be able to see the announcements about own faculty. Rector can be able to see the announcements about the whole university.|
-| Exception Paths: | If there is no announcements |
+| Post-Condition: | Chair of the department can be able to see the announcements about own department. Chair of the faculty can be able to see the announcements about own faculty. Rector can be able to see the announcements about the whole university.|
+| Exception Paths: | If there are no announcements |
 | Other: | The announcements section will be on the right side of the page |
 
 #### 3.2.4.5. See the Personal Information
@@ -905,7 +905,7 @@ The main sequential functions of the main user-side of the system are shown in b
 | Basic Path: | Main user opens the website |
 | Alternative Path: | None |
 | Post-Condition: | Main user can be able to see the whole announcements |
-| Exception Paths: | If there is no announcements |
+| Exception Paths: | If there are no announcements |
 | Other: | The announcements section will be on the right side of the page |
 
 #### 3.2.5.5. See the Personal Information
@@ -931,7 +931,7 @@ The main sequential functions of the main user-side of the system are shown in b
 | Basic Path: | Main user clicks the Give authorizations button on the main page |
 | Alternative Path: | None |
 | Post-Condition: | Main user can be able to give an authorization to the person whose information is written |
-| Exception Paths: | If the main user cannot enter the true random security code 3 times, Give Authorizations button will not be enable for an hour |
+| Exception Paths: | If the main user cannot enter the true random security code 3 times, Give Authorizations button will not be enabled for an hour |
 | Other: | None |
 
 #### 3.2.5.7. Start the Exam Proctor and Class Assignment System
@@ -944,7 +944,7 @@ The main sequential functions of the main user-side of the system are shown in b
 | Basic Path: | Main user clicks the Exam Requests button on the main page, and then clicks Create Exam Calendar button |
 | Alternative Path: | None |
 | Post-Condition: | At the end of each day, the exam calendars are created to be fair |
-| Exception Paths: | If there is no exam requests |
+| Exception Paths: | If there are no exam requests |
 | Other: | None |
 
 ## 3.3. Non-functional Requirements
@@ -954,7 +954,7 @@ Some significant non-functional requirements for the Exam Proctor and Class Assi
 | ------------- | ------------- |
 | Security  | 1. When a user login to the system, a random security code is sent to his/her phone or email address. The user should enter the code truly to enter the website. 2. All information of users is kept secret in the database system. 3. When the main user wants to give an authorization to any user, again a random security code is sent to admin. |
 | Usability  | 1. If the written information on the login page is wrong, there will be an error message. 2. If the necessary information is not written, there will be an error message.  |
-| Portability  | Exam Proctor and Class Assignment System is produced by using Visual Studio, C# and ASP.Net. The system can be transported to mobile.  |
+| Portability  | Exam Proctor and Class Assignment System is produced by using Visual Studio, C#, and ASP.Net. The system can be transported to mobile.  |
 
 
 
