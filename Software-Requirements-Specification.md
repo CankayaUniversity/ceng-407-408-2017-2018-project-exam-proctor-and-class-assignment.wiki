@@ -1,127 +1,127 @@
 ## TABLE OF CONTENTS
 1. [INTRODUCTION](#1-introduction)
 
-     1.1. [Purpose](#11-purpose)
+1.1. [Purpose](#11-purpose)
 
-     1.2. [Scope of Project](#12-scope-of-project)
+1.2. [Scope of Project](#12-scope-of-project)
 
-     1.3. [Glossary](#13-glossary)
+1.3. [Glossary](#13-glossary)
 
-     1.4. [Overview of Document](#14-overview-of-document)
+1.4. [Overview of Document](#14-overview-of-document)
 
 2. [OVERALL DESCRIPTION](#2-overall-description)
 
-     2.1. [System Environment](#21-system-environment)
+2.1. [System Environment](#21-system-environment)
 
-     2.2. [Functional Requirements Specification](#22-functional-requirements-specification)
+2.2. [Functional Requirements Specification](#22-functional-requirements-specification)
 
-	2.2.1. [Student Use Case](#221-student-use-case)
+2.2.1. [Student Use Case](#221-student-use-case)
 
-	2.2.2. [Teacher Use Case](#222-teacher-use-case)
+2.2.2. [Teacher Use Case](#222-teacher-use-case)
 
-	2.2.3. [Assistant Use Case](#223-assistant-use-case)
+2.2.3. [Assistant Use Case](#223-assistant-use-case)
 
-	2.2.4. [Chair of Department Use Case](#224-chair-of-department-use-case)
+2.2.4. [Chair of Department Use Case](#224-chair-of-department-use-case)
 
-	2.2.5. [Chair of Faculty Use Case](#225-chair-of-faculty-use-case)
+2.2.5. [Chair of Faculty Use Case](#225-chair-of-faculty-use-case)
 
-	2.2.6. [Rector Use Case](#226-rector-use-case)
+2.2.6. [Rector Use Case](#226-rector-use-case)
 
-	2.2.7. [Admin or Main User Use Case](#227-admin-or-main-user-use-case)
+2.2.7. [Admin or Main User Use Case](#227-admin-or-main-user-use-case)
 
-     2.3. [User Characteristics](#23-user-characteristics)
+2.3. [User Characteristics](#23-user-characteristics)
 
-     2.4. [Product Perspective](#24-product-perspective)
+2.4. [Product Perspective](#24-product-perspective)
 
-	2.4.1. [Development Methodology](#241-development-methodology)
+2.4.1. [Development Methodology](#241-development-methodology)
 
 3. [REQUIREMENT SPECIFICATION](#3-requirement-specification)
 
-      3.1. [External Interface Requirements](#31-external-interface-requirements)
+3.1. [External Interface Requirements](#31-external-interface-requirements)
  
-	3.1.1. [User Interfaces](#311-user-interfaces)
+3.1.1. [User Interfaces](#311-user-interfaces)
 
-        3.1.2. [Hardware Interfaces](#312-hardware-interfaces)
+3.1.2. [Hardware Interfaces](#312-hardware-interfaces)
 
-	3.1.3. [Software Interfaces](#313-software-interfaces)
+3.1.3. [Software Interfaces](#313-software-interfaces)
 
-	3.1.4. [Communications Interfaces](#314-communications-interfaces)
+3.1.4. [Communications Interfaces](#314-communications-interfaces)
 
 3.2. [Functional Requirements](#32-functional-requirements)
 
 3.2.1. [Student Use Case](#321-student-use-case)
 
-		i. [Login to the System](#i-login-to-the-system)
+3.2.1.1. [Login to the System](#i-login-to-the-system)
 
 3.2.1.2. [Set the Personal Information](#3212-set-the-personal-information)
 
-		3.2.1.3. [See the Exam Calendar](#3213-see-the-exam-calendar)
+3.2.1.3. [See the Exam Calendar](#3213-see-the-exam-calendar)
 
-		3.2.1.4. [See the Taken Courses](#3214-see-the-taken-courses)
+3.2.1.4. [See the Taken Courses](#3214-see-the-taken-courses)
 
-		3.2.1.5. [See the Announcements](#3215-see-the-announcements)
+3.2.1.5. [See the Announcements](#3215-see-the-announcements)
 
-		3.2.1.6. [Set the Personal Information](#3216-set-the-personal-information)
+3.2.1.6. [Set the Personal Information](#3216-set-the-personal-information)
 
-	3.2.2. [Teacher Use Case](#322-teacher-use-case)
+3.2.2. [Teacher Use Case](#322-teacher-use-case)
 		
-		3.2.2.1. [Login to the System](#3221-login-to-the-system)
+3.2.2.1. [Login to the System](#3221-login-to-the-system)
 
-		3.2.2.2. [Set the Personal Information](#3222-set-the-personal-information)
+3.2.2.2. [Set the Personal Information](#3222-set-the-personal-information)
 	
-		3.2.2.3. [See the Exam Calendar](#3223-see-the-exam-calendar)	
+3.2.2.3. [See the Exam Calendar](#3223-see-the-exam-calendar)	
 
-		3.2.2.4. [See the Given Courses](#3224-see-the-given-courses)
+3.2.2.4. [See the Given Courses](#3224-see-the-given-courses)
 
-		3.2.2.5. [See the Announcements](#3225-see-the-announcements)
+3.2.2.5. [See the Announcements](#3225-see-the-announcements)
 
-		3.2.2.6. [Set the Personal Information](#3226-set-the-personal-information)
+3.2.2.6. [Set the Personal Information](#3226-set-the-personal-information)
 
-		3.2.2.7. [Make an Announcement](#3227-make-an-announcement)
+3.2.2.7. [Make an Announcement](#3227-make-an-announcement)
 
-		3.2.2.8. [Request for an Exam](#3228-request-for-an-exam)
+3.2.2.8. [Request for an Exam](#3228-request-for-an-exam)
 
-	3.2.3. [Assistant Use Case](#323-assistant-use-case)
+3.2.3. [Assistant Use Case](#323-assistant-use-case)
 
-		3.2.3.1. [Login to the System](#3231-login-to-the-system)
+3.2.3.1. [Login to the System](#3231-login-to-the-system)
 
-		3.2.3.2. [Set the Personal Information](#3232-set-the-personal-information)
+3.2.3.2. [Set the Personal Information](#3232-set-the-personal-information)
 
-		3.2.3.3. [See the Assigned Exam Calendar](#3233-see-the-exam-calendar)
+3.2.3.3. [See the Assigned Exam Calendar](#3233-see-the-exam-calendar)
 
-		3.2.3.4. [See the Announcements](#3234-see-the-announcements)
+3.2.3.4. [See the Announcements](#3234-see-the-announcements)
 
-		3.2.3.5. [See the Personal Information](#3235-see-the-personal-information)
+3.2.3.5. [See the Personal Information](#3235-see-the-personal-information)
 
-	3.2.4. [Chair of Department, Chair of Faculty, and Rector Use Cases](#324-chair-of-department,-chair-of-faculty,-and-rector-use-cases)
+3.2.4. [Chair of Department, Chair of Faculty, and Rector Use Cases](#324-chair-of-department,-chair-of-faculty,-and-rector-use-cases)
 
-		3.2.4.1. [Login to the System](#3241-login-to-the-system)
+3.2.4.1. [Login to the System](#3241-login-to-the-system)
 
-		3.2.4.2. [Set the Personal Information](#3242-set-the-personal-information)
+3.2.4.2. [Set the Personal Information](#3242-set-the-personal-information)
 
-		3.2.4.3. [See the Exam Calendar Specifically](#3243-see-the-exam-calendar-specifically)
+3.2.4.3. [See the Exam Calendar Specifically](#3243-see-the-exam-calendar-specifically)
 
-		3.2.4.4. [See the Announcements](#3244-see-the-announcements)
+3.2.4.4. [See the Announcements](#3244-see-the-announcements)
 
-		3.2.4.5. [See the Personal Information](#3245-see-the-personal-information)
+3.2.4.5. [See the Personal Information](#3245-see-the-personal-information)
 
-	3.2.5. [Main User Use Case](#325-main-user-use-case)
+3.2.5. [Main User Use Case](#325-main-user-use-case)
 
-		3.2.5.1. [Login to the System](#3251-login-to-the-system)
+3.2.5.1. [Login to the System](#3251-login-to-the-system)
 
-		3.2.5.2. [Set the Personal Information](#3252-set-the-personal-information)
+3.2.5.2. [Set the Personal Information](#3252-set-the-personal-information)
 
-		3.2.5.3. [See the Whole Exam Calendar](#3253-see-the-whole-exam-calendar)
+3.2.5.3. [See the Whole Exam Calendar](#3253-see-the-whole-exam-calendar)
 
-		3.2.5.4. [See the Announcements](#3254-see-the-announcements)
+3.2.5.4. [See the Announcements](#3254-see-the-announcements)
 
-		3.2.5.5. [See the Personal Information](#3255-see-the-personal-information)
+3.2.5.5. [See the Personal Information](#3255-see-the-personal-information)
 
-		3.2.5.6. [Give Authorizations to Any User](#3256-give-authorizations-to-any-user)
+3.2.5.6. [Give Authorizations to Any User](#3256-give-authorizations-to-any-user)
 
-		3.2.5.7. [Start the Exam Proctor and Class Assignment System](#3257-start-the-exam-proctor-and-class-assignment-system)
+3.2.5.7. [Start the Exam Proctor and Class Assignment System](#3257-start-the-exam-proctor-and-class-assignment-system)
 
-     3.3. [Non-functional Requirements](#33-non-functional-requirements)
+3.3. [Non-functional Requirements](#33-non-functional-requirements)
 
 
 # **1. INTRODUCTION**
