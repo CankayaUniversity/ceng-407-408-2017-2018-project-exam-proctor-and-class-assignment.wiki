@@ -125,6 +125,8 @@ A student can be able to login to the system, see the own exam calendar and anno
 
 ![](https://image.ibb.co/eAUefG/teacherusecase.jpg)
 
+_**Figure 3:**_ Teacher Use Case
+
 **Brief Description: **
 
 A teacher can be able to login to the system, see the own exam calendar and announcements. In addition, the teacher shall be able to set and see the personal information and see the taken courses. Also, the teacher can be able to make an announcement for the courses given by him/her. An exam request can be done by the teacher.
@@ -174,6 +176,8 @@ A teacher can be able to login to the system, see the own exam calendar and anno
 
 ![](https://image.ibb.co/nDhJPb/asistantusecase.jpg)
 
+_**Figure 4:**_ Asistant Use Case
+
 **Brief Description:**
 
 An assistant can be able to login to the system, see the own exam calendar and announcements. In addition, the assistant shall be able to set and see the personal information and see the assigned exams.
@@ -216,6 +220,8 @@ An assistant can be able to login to the system, see the own exam calendar and a
 **Diagram:**
 ![](https://image.ibb.co/mmW1cw/chairofdepartmentusecase.jpg)
 
+_**Figure 5:**_ Chair of Department Use Case
+
 **Brief Description:**
 
 A chair of a department can be able to login to the system, see the whole exam calendar of his/her department and announcements. In addition, the chair of the department shall be able to set and see the personal information. If s/he also gives courses, s/he has teacher abilities.
@@ -254,6 +260,8 @@ A chair of a department can be able to login to the system, see the whole exam c
 
 ![](https://image.ibb.co/c9gZxw/chairoffaculty.jpg)
 
+_**Figure 6:**_ Chair of Faculty Use Case
+
 **Brief Description:**
 
 A chair of a department faculty can be able to login to the system, see the whole exam calendar of his/her faculty and announcements. In addition, the chair of the faculty shall be able to set and see the personal information. If s/he also gives courses, s/he has teacher abilities.
@@ -291,6 +299,8 @@ A chair of a department faculty can be able to login to the system, see the whol
 **Diagram:**
 
 ![](https://image.ibb.co/eBOgcw/rectorusecase.jpg)
+
+_**Figure 7:**_ Rector Use Case
 
 **Brief Description:**
 
@@ -331,6 +341,8 @@ A rector can be able to login to the system, see the whole exam calendar of the 
 **Diagram:**
 
 ![](https://image.ibb.co/kpLSHw/adminusecase.jpg)
+
+_**Figure 8:**_ Admin Use Case
 
 **Brief Description:**
 
