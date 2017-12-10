@@ -64,13 +64,16 @@ The login page is used as a common page for all users in this system.
 
 student use case fotosu eklenecek.
 
-**Brief Description: **
+**Brief Description:** 
 
 A student can be able to login to the system, see the own exam calendar and announcements. In addition, the student shall be able to set and see the personal information and see the taken courses.
 
 **Initial Step-by-Step Description:**
 
 **1.** When a student enters to the system, s/he sees the login page.
-**2.** Student can choose the way (by GSM or Email) of  s/he get random password to use in login page.(Default: GSM)
+
+**2.** Student can choose the way (by GSM or Email) of s/he get random password to use in login page.(Default: GSM)
+
 **3.** In Settings part, student can change her/his password.
+
 **4.** In Settings part, student can choose the way(by GSM or Email) of receiving messages and how many days before s/he want to be informed about coming exams.(Default: GSM, 7 days ago)
