@@ -77,3 +77,21 @@ A student can be able to login to the system, see the own exam calendar and anno
 **3.** In Settings part, student can change her/his password.
 
 **4.** In Settings part, student can choose the way(by GSM or Email) of receiving messages and how many days before s/he want to be informed about coming exams.(Default: GSM, 7 days ago)
+
+**5.** In Information part, there are student’s name, surname, school ID, advisor name, faculty, department, class, address, email address, phone number and picture.
+
+**6.** Student can see exam calendar of the courses which s/he takes in the semester with gridview. 
+
+**7.** Student can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+
+**8.** In exam calendar, there are course code, course name, exam’s date, class, time, duration, additional notes. For these additional notes, there are alert. When student clicks the alert link, this course’s notes will be opened as popup.
+
+**9.** There are some options under exam calendar to print out the calendar.
+
+**10.** Student can see courses that s/he takes in the semester with course name, course code and lecturer of the course.
+
+**11.** Student can see announcements in her/his main page.
+
+**12.** In Setting part, if student want to be notified when teacher assigns an exam in a certain day in the system, s/he can choose “I want to be notified” choice to get to be notified in that moment.
+
+
