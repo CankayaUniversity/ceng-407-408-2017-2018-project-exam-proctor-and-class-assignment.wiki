@@ -1,10 +1,6 @@
 ## TABLE OF CONTENTS
-===============================
-
 STATEMENT OF NON PLAGIARISM
-
 TABLE OF CONTENTS
-
 LIST OF FIGURES
 
 1. [INTRODUCTION](#1-introduction)
@@ -130,19 +126,6 @@ LIST OF FIGURES
 		3.2.5.7. [Start the Exam Proctor and Class Assignment System](#3257-start-the-exam-proctor-and-class-assignment-system)
 
      3.3. [Non-functional Requirements](#33-nonfunctional-requirements)
-
-4. [ENTITY RELATION MODEL AND DESCRIPTION](#4-entity-relation-model-and-description)
-
-     4.1. [Entity Relation Model Diagram](#41-entity-relation-model-diagram)
-
-     4.2. [Entity Specification](#42-entity-specification)
-
-5. [CONCLUSION](#5-conclusion)
-
-6. [REFERENCES](#6-references)
-
-
-
 
 
 # **1. INTRODUCTION**
