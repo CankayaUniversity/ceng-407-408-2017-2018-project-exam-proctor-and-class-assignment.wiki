@@ -28,8 +28,11 @@ foto ekleyeceğim.
 Exam Proctor and Class Assignment System has 8 users which are student, teacher, assistant, chair of department, chair of faculty, rector, school system and a main user.
 
 ### **2.2.1. General Use Case about Login **
+
 The login page is used as a common page for all users in this system. 
+
 **Initial Step-by-Step Description:**
+
 **1.** When a user enters to the system, s/he sees the login page.
 **2.** The user can enter the system with her/his TC no and random password reached her/his telephone number by the system for the first entry.
 **3.** The system also sent a random security code to the user for each entry.
