@@ -36,7 +36,7 @@ The following part of the project involves the overall description of the Exam P
 
 Exam Proctor and Class Assignment System has 8 users which are student, teacher, assistant, chair of department, chair of faculty, rector, school system and a main user.
 
-### **2.2.1. General Use Case about Login **
+### **2.2.1. General Use Case about Login**
 
 The login page is used as a common page for all users in this system. 
 
