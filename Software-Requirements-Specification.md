@@ -1,3 +1,84 @@
+## TABLE OF CONTENTS
+===============================
+
+STATEMENT OF NON PLAGIARISM
+TABLE OF CONTENTS
+LIST OF FIGURES
+1. [INTRODUCTION](#1-introduction)
+     1.1. [Purpose](#11-purpose)
+     1.2. [Scope of Project](#12-scope of project)
+     1.3. [Glossary](#13-glossary)
+     1.4. [Overview of Document](#14-overview of document)
+2. OVERALL DESCRIPTION
+     2.1. System Environment
+     2.2. Functional Requirements Specification
+	2.2.1. Student Use Case
+	2.2.2. Teacher Use Case
+	2.2.3. Assistant Use Case
+	2.2.4. Chair of Department Use Case
+	2.2.5. Chair of Faculty Use Case
+	2.2.6. Rector Use Case
+	2.2.7. Admin or Main User Use Case
+	2.2.8. School System Use Case
+     2.3. User Characteristics
+     2.4. Product Perspective
+	2.4.1. Development Methodology
+3. REQUIREMENT SPECIFICATION
+      3.1. External Interface Requirements 
+	3.1.1. User Interfaces
+3.1.2. Hardware Interfaces
+	3.1.3. Software Interfaces
+	3.1.4. Communications Interfaces
+     3.2. Functional Requirements
+	3.2.1. Student Use Case
+		3.2.1.1. Login to the System
+		3.2.1.2. Set the Personal Information
+		3.2.1.3. See the Exam Calendar
+		3.2.1.4. See the Taken Courses
+		3.2.1.5. See the Announcements
+		3.2.1.6. Set the Personal Information
+	3.2.2. Teacher Use Case		
+		3.2.2.1. Login to the System
+		3.2.2.2. Set the Personal Information	
+		3.2.2.3. See the Exam Calendar	
+		3.2.2.4. See the Given Courses
+		3.2.2.5. See the Announcements
+		3.2.2.6. Set the Personal Information
+		3.2.2.7. Make an Announcement
+		3.2.2.8. Request for an Exam
+	3.2.3. Assistant Use Case
+		3.2.3.1. Login to the System
+		3.2.3.2. Set the Personal Information
+		3.2.3.3. See the Assigned Exam Calendar	
+		3.2.3.4. See the Announcements
+		3.2.3.5. See the Personal Information
+	3.2.4. Chair of Department, Chair of Faculty, and Rector Use Cases
+		3.2.4.1 Login to the System
+		3.2.4.2. Set the Personal Information
+		3.2.4.3. See the Exam Calendar Specifically
+		3.2.4.4. See the Announcements
+		3.2.4.5. See the Personal Information
+	3.2.5. Main User Use Case
+		3.2.5.1. Login to the System
+		3.2.5.2. Set the Personal Information
+		3.2.5.3. See the Whole Exam Calendar
+		3.2.5.4. See the Announcements
+		3.2.5.5. See the Personal Information
+		3.2.5.6. Give Authorizations to Any User
+		3.2.5.7. Start the Exam Proctor and Class Assignment System
+	3.2.6. School System Use Case
+		3.2.6.1. Login to the System
+		3.2.6.2. Make an Announcement
+     3.3. Non-functional Requirements
+4. ENTITY RELATION MODEL AND DESCRIPTION
+     4.1. Entity Relation Model Diagram
+     4.2. Entity Specification
+5. CONCLUSION
+6. REFERENCES
+
+
+
+
 # **1.INTRODUCTION**
  ## **1.1.Purpose**
   
