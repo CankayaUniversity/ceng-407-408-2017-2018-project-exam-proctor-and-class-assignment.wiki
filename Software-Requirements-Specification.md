@@ -367,9 +367,10 @@ A main user can be able to login to the system, see the whole exam calendar of t
 
 # **3. REQUIREMENT SPECIFICATION**
 
-## **3.1. External Interface Requirements** 
+## **3.1. External Interface Requirements**
 
-	### **3.1.1. User Interfaces**
+### **3.1.1. User Interfaces**
+
 
 
 
