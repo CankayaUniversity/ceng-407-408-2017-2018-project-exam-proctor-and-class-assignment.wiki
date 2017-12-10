@@ -7,4 +7,8 @@ In exam assignment of many colleges, there are some errors which make overlap an
 
  ## **1.3. Glossary**
 
-TABLE GELECEK.
+TABLE
+
+ ## **1.4. Overview of Document**
+
+This document has three main parts. The first part, “Introduction” explains purpose, scope and glossary of this project in general. The second part, “Overall Description” shows system environment and functional requirements with use case diagrams. In the last part, “Requirement Specification” there are more detailed explanation of requirements, non-functional requirements with use cases and interfaces.
