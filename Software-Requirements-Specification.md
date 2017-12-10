@@ -127,7 +127,7 @@ LIST OF FIGURES
 
 		3.2.5.7. [Start the Exam Proctor and Class Assignment System](#3257-start-the-exam-proctor-and-class-assignment-system)
 
-     3.3. [Non-functional Requirements](#33-nonfunctional-requirements)
+     3.3. [Non-functional Requirements](#33-non-functional-requirements)
 
 
 # **1. INTRODUCTION**
