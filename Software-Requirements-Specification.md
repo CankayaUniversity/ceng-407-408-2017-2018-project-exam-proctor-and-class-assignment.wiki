@@ -475,20 +475,108 @@ The main sequential functions of student-side of the system are shown in below t
 ### 3.2.2. Teacher Use Case
 The main sequential functions of teacher-side of the system are shown in below tables.
 #### 3.2.2.1. Login to the System
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | Login to the system |
+| Xref: | Section 2.2.2, Teacher Use Case |
+| Trigger: | Click on the Login button |
+| Pre-Condition: | All information come from the Exam Proctor and Class Assignment database about teachers |
+| Basic Path: | Teacher opens the website |
+| Alternative Path: | None |
+| Post-Condition: | Teacher can be able to see exam calendar, given courses by him/her, announcement of his/her courses, and personal information. It can be able to set the personal information and make an announcement. Also, a teacher can be able to request for an exam which is given by her/him |
+| Exception Paths: | If the all written information, TC no and password, security code are not true, or click on the Logout button |
+| Other: | Section 2.2.0, General Use Case about Login|
+
 #### 3.2.2.2. Set the Personal Information
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | Set the personal information |
+| Xref: | Section 2.2.2, Teacher Use Case |
+| Trigger: | Click on the Settings button |
+| Pre-Condition: | Access the settings page |
+| Basic Path: | Teacher opens the settings page |
+| Alternative Path: | None |
+| Post-Condition: | Teacher can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself |
+| Exception Paths: | The attempt may be abandoned at any time |
+| Other: | As a default for approval situation is chosen as GSM, and default value of alert attribute is alerting the student 7 days before the exam |
+
 #### 3.2.2.3. See the Exam Calendar
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | See the exam calendar |
+| Xref: | Section 2.2.2, Teacher Use Case |
+| Trigger: | Visit main page of the system |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Teacher opens the website |
+| Alternative Path: | None |
+| Post-Condition: | Teacher reaches the her/his exams’ information |
+| Exception Paths: | TIf the exam calendar has not created yet |
+| Other: | Teacher can be able to print out the exam calendar as pdf export, excel export or word export |
+
 #### 3.2.2.4. See the Given Courses
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | See the taken courses |
+| Xref: | Section 2.2.2, Teacher Use Case |
+| Trigger: | Click on the My Courses button |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Teacher clicks to the My Courses button which is in the main page of the website |
+| Alternative Path: | None |
+| Post-Condition: | Teacher reaches the given courses information |
+| Exception Paths: | If the teacher does not give any lessons |
+| Other: | None |
+
 #### 3.2.2.5. See the Announcements
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | See the announcements |
+| Xref: | Section 2.2.2, Teacher Use Case |
+| Trigger: | Visit main page of the system |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Teacher opens the website |
+| Alternative Path: | None |
+| Post-Condition: | Teacher can be able to see the announcements about her/his given courses |
+| Exception Paths: | If there is no announcements |
+| Other: | The announcements section will be on the right side of the page |
+
 #### 3.2.2.6. See the Personal Information
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | See the Personal Information |
+| Xref: | Section 2.2.2, Teacher Use Case |
+| Trigger: | Click on the Information button |
+| Pre-Condition: | Login to the system |
+| Basic Path: | Teacher clicks the Information  button on the main page of the website |
+| Alternative Path: | None |
+| Post-Condition: | Teacher can be able to see her/his personal information |
+| Exception Paths: | None |
+| Other: | None |
+
 #### 3.2.2.7. Make an Announcement
-TABLO
+| Case | Description |
+| --- | --- |
+| Use Case Name: | Make an Announcement |
+| Xref: | Section 2.2.2, Teacher Use Case |
+| Trigger: | Click on the Add Announcement button |
+| Pre-Condition: | Click to the Given Courses section, and fill all necessary information about an announcement |
+| Basic Path: | Teacher clicks to the Given Courses button in the main page, and clicks the add announcement button |
+| Alternative Path: | None |
+| Post-Condition: | Teacher’s announcement can be seen |
+| Exception Paths: | Clicks to the Cancel button |
+| Other: | None |
+
 #### 3.2.2.8. Request for an Exam
+| Case | Description |
+| --- | --- |
+| Use Case Name: | Request for an Exam |
+| Xref: | Section 2.2.2, Teacher Use Case |
+| Trigger: | Click on the Request Exam button |
+| Pre-Condition: | Login to the system, and fill all necessary information about the exam |
+| Basic Path: | Teacher clicks to the Request Exam button in the main page |
+| Alternative Path: | None |
+| Post-Condition: | Teacher has been requested for an exam |
+| Exception Paths: | If the teacher has already been requested for this exam, or clicks to the Cancel button |
+| Other: | None |
 
 ### 3.2.3. Assistant Use Case
 The main sequential functions of assistant-side of the system are shown in below tables.
