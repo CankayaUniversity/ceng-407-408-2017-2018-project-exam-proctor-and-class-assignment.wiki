@@ -110,7 +110,7 @@ A student can be able to login to the system, see the own exam calendar and anno
 
 **Diagram:**
 
-teacher use case eklenecek
+![](https://image.ibb.co/eAUefG/teacherusecase.jpg)
 
 **Brief Description: **
 
