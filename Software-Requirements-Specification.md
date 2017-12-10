@@ -371,16 +371,6 @@ A main user can be able to login to the system, see the whole exam calendar of t
 
 	### **3.1.1. User Interfaces**
 
-		The user interface will be worked on Windows and Web.
-	### **3.1.2. Hardware Interfaces**
-
-		There are no external hardware interface requirements.
-	### **3.1.3. Software Interfaces**
-
-		There are no external software interface requirements.
-         ### **3.1.4. Communications Interfaces**
-
-		There are no external communication interface requirements.
 
 
 
