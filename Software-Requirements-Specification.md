@@ -4,3 +4,7 @@
 
  ## **1.2. Scope of Project**
 In exam assignment of many colleges, there are some errors which make overlap and conflict between exam dates, classes and even proctors. It causes waste of time and stress before the exams. To solve this problem, the proctor and class assignment system is necessary to provide efficient systems for collages. The aim of this project is to develop a system that distributes exams, classes, and proctors without conflicts and overlaps which we and many students need in real life. The stakeholder is GES TELEKOM. This project use database of a college which includes tables of users, courses, classes, etc. The table of users has important attribute which shows the type of users because not all users reach the same pages (Not all users have same authority). This system also considers users'(student, teacher, assistant...) security so users will log in the system with their TC but they can only access to their personal page with the password which assigned to their GSM numbers or emails. When users reach to their personal page, they can see exam calendar which courses they are related; lessons are taken by students and given by teachers. Students can only see the information of exams but teachers can also make changes. This project offers to prevent manually assignment mistakes.
+
+ ## **1.3. Glossary**
+
+TABLE GELECEK.
