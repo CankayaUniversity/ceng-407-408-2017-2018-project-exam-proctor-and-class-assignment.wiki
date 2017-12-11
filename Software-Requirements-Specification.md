@@ -101,9 +101,9 @@
 
 3.2.4.3. [View the Exam Calendar Specifically](#3243-view-the-exam-calendar-specifically)
 
-3.2.4.4. [See the Announcements](#3244-see-the-announcements)
+3.2.4.4. [View the Announcements](#3244-view-the-announcements)
 
-3.2.4.5. [See the Personal Information](#3245-see-the-personal-information)
+3.2.4.5. [View the Personal Information](#3245-view-the-personal-information)
 
 3.2.5. [Main User Use Case](#325-main-user-use-case)
 
@@ -137,13 +137,13 @@ In many colleges, in the exam assignment process, some errors may occur like ove
 
 | TERM  | DEFINITION |
 | ------------- | ------------- |
-| Student  | The user who wants to see the own exam calendar.  |
+| Student  | The user who wants to view the own exam calendar.  |
 | Teacher  | The user who wants to create the exams date with a minimum overlap.  |
 | Assistant | The user who wants to learn the assigned exams.  |
 | Admin or Main User| People who start the Exam Proctor and Class Assignment System and give authorizations to any users.  |
-| Department Chair  | The user who wants to see the whole exams calendar of own department.  |
-| Dean  | The user who wants to see the whole exams calendar of own faculty.  |
-| Rector  | The user who wants to see the whole exams calendar of the university.  |
+| Department Chair  | The user who wants to view the whole exams calendar of own department.  |
+| Dean  | The user who wants to view the whole exams calendar of own faculty.  |
+| Rector  | The user who wants to view the whole exams calendar of the university.  |
 
 
  ## **1.4. Overview of Document**
@@ -205,7 +205,7 @@ _**Figure 2:**_ Student Use Case
 
 **Brief Description:** 
 
-A student can be able to login to the system, view his/her exam calendar and announcements. In addition, the student shall be able to set, update and view the personal information and see the taken courses.
+A student can be able to login to the system, view his/her exam calendar and announcements. In addition, the student shall be able to set, update and view the personal information and view the taken courses.
 
 **Initial Step-by-Step Description:**
 
