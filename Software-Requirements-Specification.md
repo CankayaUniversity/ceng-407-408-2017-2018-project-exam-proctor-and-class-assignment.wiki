@@ -55,11 +55,11 @@
 
 3.2.1.2. [Set the Personal Information](#3212-set-the-personal-information)
 
-3.2.1.3. [See the Exam Calendar](#3213-see-the-exam-calendar)
+3.2.1.3. [View the Exam Calendar](#3213-view-the-exam-calendar)
 
-3.2.1.4. [See the Taken Courses](#3214-see-the-taken-courses)
+3.2.1.4. [View the Taken Courses](#3214-view-the-taken-courses)
 
-3.2.1.5. [See the Announcements](#3215-see-the-announcements)
+3.2.1.5. [View the Announcements](#3215-view-the-announcements)
 
 3.2.1.6. [Set the Personal Information](#3216-set-the-personal-information)
 
@@ -69,11 +69,11 @@
 
 3.2.2.2. [Set the Personal Information](#3222-set-the-personal-information)
 	
-3.2.2.3. [See the Exam Calendar](#3223-see-the-exam-calendar)	
+3.2.2.3. [View the Exam Calendar](#3223-view-the-exam-calendar)	
 
-3.2.2.4. [See the Given Courses](#3224-see-the-given-courses)
+3.2.2.4. [View the Given Courses](#3224-view-the-given-courses)
 
-3.2.2.5. [See the Announcements](#3225-see-the-announcements)
+3.2.2.5. [View the Announcements](#3225-view-the-announcements)
 
 3.2.2.6. [Set the Personal Information](#3226-set-the-personal-information)
 
@@ -87,11 +87,11 @@
 
 3.2.3.2. [Set the Personal Information](#3232-set-the-personal-information)
 
-3.2.3.3. [See the Assigned Exam Calendar](#3233-see-the-exam-calendar)
+3.2.3.3. [View the Assigned Exam Calendar](#3233-view-the-exam-calendar)
 
-3.2.3.4. [See the Announcements](#3234-see-the-announcements)
+3.2.3.4. [View the Announcements](#3234-view-the-announcements)
 
-3.2.3.5. [See the Personal Information](#3235-see-the-personal-information)
+3.2.3.5. [View the Personal Information](#3235-view-the-personal-information)
 
 3.2.4. [Department Chair, Dean, and Rector Use Cases](#324-department-chair,-dean,-and-rector-use-cases)
 
@@ -99,7 +99,7 @@
 
 3.2.4.2. [Set the Personal Information](#3242-set-the-personal-information)
 
-3.2.4.3. [See the Exam Calendar Specifically](#3243-see-the-exam-calendar-specifically)
+3.2.4.3. [View the Exam Calendar Specifically](#3243-view-the-exam-calendar-specifically)
 
 3.2.4.4. [See the Announcements](#3244-see-the-announcements)
 
@@ -111,11 +111,11 @@
 
 3.2.5.2. [Set the Personal Information](#3252-set-the-personal-information)
 
-3.2.5.3. [See the Whole Exam Calendar](#3253-see-the-whole-exam-calendar)
+3.2.5.3. [View the Whole Exam Calendar](#3253-view-the-whole-exam-calendar)
 
-3.2.5.4. [See the Announcements](#3254-see-the-announcements)
+3.2.5.4. [View the Announcements](#3254-view-the-announcements)
 
-3.2.5.5. [See the Personal Information](#3255-see-the-personal-information)
+3.2.5.5. [View the Personal Information](#3255-view-the-personal-information)
 
 3.2.5.6. [Give Authorizations to Any User](#3256-give-authorizations-to-any-user)
 
@@ -131,7 +131,7 @@
 
  ## **1.2. Scope of Project**
 
-In many colleges, in the exam assignment process, some errors may occur like overlaps and conflict between exam dates, classes and even proctors. This causes waste of time and stress before the exams. To solve this problem, the proctor and class assignment system is necessary to provide efficient systems for college. The aim of this project is to develop a system that distributes exams, classes, and proctors without conflicts and overlaps which we and many students need in real life. The stakeholder is GES TELEKOM. This project will use database of a college which includes tables of users, courses, classes, etc. The table of users has important attribute which shows the type of users because not all users reach the same pages. Sytem will ask authorization to reach to certain function. This system also considers users'(student, teacher, assistant...) security so users will log in the system with their TC ID numbers but they can only access to their personal accounts with the password which is assigned to their GSM numbers or emails. When users reach to their personal page, they can see exam calendar which courses they are related; lessons are taken by students and given by teachers. Students can only see the exams but teachers can also make changes about exam date,exam time and exam place. This project aims to prevent exam assignment mistakes when performed manually.
+In many colleges, in the exam assignment process, some errors may occur like overlaps and conflict between exam dates, classes and even proctors. This causes waste of time and stress before the exams. To solve this problem, the proctor and class assignment system is necessary to provide efficient systems for college. The aim of this project is to develop a system that distributes exams, classes, and proctors without conflicts and overlaps which we and many students need in real life. The stakeholder is GES TELEKOM. This project will use database of a college which includes tables of users, courses, classes, etc. The table of users has important attribute which shows the type of users because not all users reach the same pages. Sytem will ask authorization to reach to certain function. This system also considers users'(student, teacher, assistant...) security so users will log in the system with their TC ID numbers but they can only access to their personal accounts with the password which is assigned to their GSM numbers or emails. When users reach to their personal page, they can view exam calendar which courses they are related; lessons are taken by students and given by teachers. Students can only view the exams but teachers can also make changes about exam date,exam time and exam place. This project aims to prevent exam assignment mistakes when performed manually.
 
  ## **1.3. Glossary**
 
