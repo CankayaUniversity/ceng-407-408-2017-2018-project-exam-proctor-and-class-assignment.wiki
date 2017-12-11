@@ -227,7 +227,7 @@ A student can be able to login to the system, view his/her exam calendar and ann
 
 **9.** The student can view courses that s/he takes in the semester with course name, course code and lecturer of the course.
 
-**10.** The student can view announcements on the er/his main page.
+**10.** The student can view announcements on the her/his main page.
 
 **11.** In Setting part, the student can choose “I want to be notified” choice to get to be notified when the teacher assigns an exam in a certain day in the system.
 
