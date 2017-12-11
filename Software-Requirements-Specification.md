@@ -199,7 +199,7 @@ The login page is used as a common page for all users in this system.
 
 **Diagram:**
 
-![Figure 2: Student Use Case](https://image.ibb.co/drfcHw/studentusecase1.jpg)
+![](https://image.ibb.co/fgLehw/student.jpg)
 
 _**Figure 2:**_ Student Use Case
 
@@ -229,7 +229,7 @@ A student can be able to login to the system, view the his/her exam calendar and
 
 **10.** The student can see courses that s/he takes in the semester with course name, course code and lecturer of the course.
 
-**11.** The student can see announcements on her/his main page.
+**11.** The student can see announcements on the er/his main page.
 
 **12.** In Setting part, student can choose “I want to be notified” choice to get to be notified when teacher assigns an exam in a certain day in the system.
 
@@ -249,7 +249,7 @@ A student can be able to login to the system, view the his/her exam calendar and
 
 **Diagram:**
 
-![](https://image.ibb.co/eAUefG/teacherusecase.jpg)
+![](https://image.ibb.co/i3izhw/teacher.jpg)
 
 _**Figure 3:**_ Teacher Use Case
 
