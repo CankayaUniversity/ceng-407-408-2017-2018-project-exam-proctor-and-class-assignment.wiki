@@ -215,7 +215,7 @@ A student can be able to login to the system, view his/her exam calendar and ann
 
 **3.** In Settings part, the student can change her/his password.
 
-**4.** In Settings part, the student can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
+**4.** In Settings part, the student can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
 
 **5.** Student can view exam calendar of the courses which s/he takes in the semester in gridview. 
 
@@ -265,7 +265,7 @@ A teacher can be able to login to the system, view the own exam calendar and ann
 
 **4.** He/she will be able to change the password from the settings section.
 
-**5.** The teacher will be able to choose to take alert how many days in advance. At the same time, he/she can choose to take with Email or via GSM. (default: gsm, 7 days in advance)
+**5.** The teacher will be able to choose to take alert how many days in advance. At the same time, he/she can choose to take with Email or GSM. (default: GSM, 7 days in advance)
 
 **6.** He/she will be able to view his/her personal information in the about section. (Name, surname, department, faculty, title, address, telephone, email and picture)
 
@@ -316,7 +316,7 @@ An assistant can be able to login to the system, view the own exam calendar and 
 
 **4.** In Settings part, the assistant can change her/his password.
 
-**5.** In Settings part, the assistant can how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
+**5.** In Settings part, the assistant can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
 
 **6.** The assistant will be able to get his own exam schedule.
 
@@ -359,7 +359,7 @@ A department chair can be able to login to the system, view the whole exam calen
 
 **4.** In Settings part, department chair can change her/his password.
 
-**5.** In Settings part, department chair can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
+**5.** In Settings part, department chair can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
 
 **6.** In exam calendar, department chair can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
 
@@ -397,7 +397,7 @@ A chair of a department faculty can be able to login to the system, view the who
 
 **4.** In Settings part, dean can change her/his password.
 
-**5.** In Settings part, chair of the faculty can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
+**5.** In Settings part, chair of the faculty can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
 
 **6.** In exam calendar, chair of the faculty can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
 
@@ -435,7 +435,7 @@ A rector can be able to login to the system, view the whole exam calendar of the
 
 **4.** In Settings part, rector can change her/his password
 
-**5.** In Settings part, chair of the department can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
+**5.** In Settings part, chair of the department can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
 
 **6.** In exam calendar, rector can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes.
 
