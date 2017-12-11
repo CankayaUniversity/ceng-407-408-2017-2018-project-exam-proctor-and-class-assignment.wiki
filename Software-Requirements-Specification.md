@@ -231,7 +231,7 @@ A student can be able to login to the system, view the his/her exam calendar and
 
 **11.** The student can see announcements on the er/his main page.
 
-**12.** In Setting part, student can choose “I want to be notified” choice to get to be notified when teacher assigns an exam in a certain day in the system.
+**12.** In Setting part, the student can choose “I want to be notified” choice to get to be notified when the teacher assigns an exam in a certain day in the system.
 
 ### **2.2.2. Teacher Use Case**
 
@@ -249,7 +249,7 @@ A student can be able to login to the system, view the his/her exam calendar and
 
 **Diagram:**
 
-![](https://image.ibb.co/i3izhw/teacher.jpg)
+![](https://image.ibb.co/kFsjzb/teacher.jpg)
 
 _**Figure 3:**_ Teacher Use Case
 
@@ -300,7 +300,7 @@ A teacher can be able to login to the system, see the own exam calendar and anno
 
 **Diagram:**
 
-![](https://image.ibb.co/ntaehw/assistant.jpg)
+![](https://image.ibb.co/erS6Cw/assistant.jpg)
 
 _**Figure 4:**_ Assistant Use Case
 
@@ -345,7 +345,7 @@ An assistant can be able to login to the system, see the own exam calendar and a
 
 **Diagram:** 
 
-![](https://image.ibb.co/cXcEFG/department_chair.jpg)
+![](https://image.ibb.co/emyPzb/department_chair.jpg)
 
 _**Figure 5:**_ Department Chair Use Case
 
@@ -385,7 +385,7 @@ A department chair can be able to login to the system, see the whole exam calend
 
 **Diagram:**
 
-![](https://image.ibb.co/mcybUb/Dean.jpg)
+![](https://image.ibb.co/jvODsw/Dean.jpg)
 
 _**Figure 6:**_ Dean Use Case
 
@@ -425,7 +425,7 @@ A chair of a department faculty can be able to login to the system, see the whol
 
 **Diagram:**
 
-![](https://image.ibb.co/kTngvG/rector.jpg)
+![](https://image.ibb.co/fxyeXw/rector.jpg)
 
 _**Figure 7:**_ Rector Use Case
 
@@ -467,7 +467,7 @@ A rector can be able to login to the system, see the whole exam calendar of the 
 
 **Diagram:**
 
-![](https://image.ibb.co/crVqpb/admin.jpg)
+![](https://image.ibb.co/iybcKb/admin.jpg)
 
 _**Figure 8:**_ Admin Use Case
 
