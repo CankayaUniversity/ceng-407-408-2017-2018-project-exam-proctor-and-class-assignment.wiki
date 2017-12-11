@@ -300,7 +300,7 @@ A teacher can be able to login to the system, see the own exam calendar and anno
 
 **Diagram:**
 
-![](https://image.ibb.co/nDhJPb/asistantusecase.jpg)
+![](https://image.ibb.co/ntaehw/assistant.jpg)
 
 _**Figure 4:**_ Assistant Use Case
 
@@ -345,7 +345,7 @@ An assistant can be able to login to the system, see the own exam calendar and a
 
 **Diagram:** 
 
-![](https://image.ibb.co/mmW1cw/chairofdepartmentusecase.jpg)
+![](https://image.ibb.co/cXcEFG/department_chair.jpg)
 
 _**Figure 5:**_ Department Chair Use Case
 
@@ -385,7 +385,7 @@ A department chair can be able to login to the system, see the whole exam calend
 
 **Diagram:**
 
-![](https://image.ibb.co/c9gZxw/chairoffaculty.jpg)
+![](https://image.ibb.co/mcybUb/Dean.jpg)
 
 _**Figure 6:**_ Dean Use Case
 
@@ -425,7 +425,7 @@ A chair of a department faculty can be able to login to the system, see the whol
 
 **Diagram:**
 
-![](https://image.ibb.co/eBOgcw/rectorusecase.jpg)
+![](https://image.ibb.co/kTngvG/rector.jpg)
 
 _**Figure 7:**_ Rector Use Case
 
@@ -467,7 +467,7 @@ A rector can be able to login to the system, see the whole exam calendar of the 
 
 **Diagram:**
 
-![](https://image.ibb.co/kpLSHw/adminusecase.jpg)
+![](https://image.ibb.co/crVqpb/admin.jpg)
 
 _**Figure 8:**_ Admin Use Case
 
