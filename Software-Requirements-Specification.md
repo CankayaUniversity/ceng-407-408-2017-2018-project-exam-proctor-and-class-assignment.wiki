@@ -217,21 +217,19 @@ A student can be able to login to the system, view his/her exam calendar and ann
 
 **4.** In Settings part, the student can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
 
-**5.** In Information part, there are student’s name, surname, school ID, advisor name, faculty, department, class, address, email address, phone number, and picture.
+**5.** Student can view exam calendar of the courses which s/he takes in the semester in gridview. 
 
-**6.** Student can view exam calendar of the courses which s/he takes in the semester in gridview. 
+**6.** Student can sort the exams, which are in gridview, by properties such as course code, course name, date of the exam etc.
 
-**7.** Student can sort the exams, which are in gridview, by properties such as course code, course name, date of the exam etc.
+**7.** In exam calendar, there are course code, course name, exam’s date, class, time, duration, additional notes. For these additional notes, there is alert. When the student clicks the alert link, this course’s notes will be opened as the popup.
 
-**8.** In exam calendar, there are course code, course name, exam’s date, class, time, duration, additional notes. For these additional notes, there is alert. When the student clicks the alert link, this course’s notes will be opened as the popup.
+**8.** There are some options under exam calendar to print out the calendar.
 
-**9.** There are some options under exam calendar to print out the calendar.
+**9.** The student can view courses that s/he takes in the semester with course name, course code and lecturer of the course.
 
-**10.** The student can view courses that s/he takes in the semester with course name, course code and lecturer of the course.
+**10.** The student can view announcements on the er/his main page.
 
-**11.** The student can view announcements on the er/his main page.
-
-**12.** In Setting part, the student can choose “I want to be notified” choice to get to be notified when the teacher assigns an exam in a certain day in the system.
+**11.** In Setting part, the student can choose “I want to be notified” choice to get to be notified when the teacher assigns an exam in a certain day in the system.
 
 ### **2.2.2. Teacher Use Case**
 
@@ -263,11 +261,11 @@ A teacher can be able to login to the system, view the own exam calendar and ann
 
 **2.** He/she will be able to view the exam schedule and announcements on his / her page.
 
-**3.** In Settings part, the teacher can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams which s/he gives as a course.(Default: GSM, 7 days ago)
+**3.** In Settings part, the teacher can choose how to receive messages and how many days before s/he wants to be informed about coming exams which s/he gives as a course by GSM or Email.(Default: GSM, 7 days ago)
 
 **4.** He/she will be able to change the password from the settings section.
 
-**5.** The teacher will be able to choose to take alert how many days in advance. At the same time, he/she can choose to take via email or via. (default: gsm, 7 days in advance)
+**5.** The teacher will be able to choose to take alert how many days in advance. At the same time, he/she can choose to take with Email or via GSM. (default: gsm, 7 days in advance)
 
 **6.** He/she will be able to view his/her personal information in the about section. (Name, surname, department, faculty, title, address, telephone, email and picture)
 
@@ -314,23 +312,21 @@ An assistant can be able to login to the system, view the own exam calendar and 
 
 **2.** Assistant can view the calendar of exam and announcements.
 
-**3.** Assistant can choose the way (by GSM or Email) of s/he gets a random password to use on the login page.(Default: GSM)
+**3.** Assistant can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
 
 **4.** In Settings part, the assistant can change her/his password.
 
-**5.** In Settings part, the assistant can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
+**5.** In Settings part, the assistant can how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
 
-**6.** In Information part, there are department chair's name, surname, faculty, department, address, email address, phone number, and picture.
+**6.** The assistant will be able to get his own exam schedule.
 
-**7.** The assistant will be able to get his own exam schedule.
+**7.** Course code, course name, exam date, exam class, exam duration, exam hour, exam notes and assistant of the exam can be seen in the exam schedule.
 
-**8.** Course code, course name, exam date, exam class, exam duration, exam hour, exam notes and assistant of the exam can be seen in the exam schedule.
+**8.** Assistant can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
 
-**9.** Assistant can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+**9.** When the exam is approved, the assistant will be informed by the system via Email or GSM. 
 
-**10.** When the exam is approved, the assistant will be informed by the system via Email or GSM. 
-
-**11.** In Setting part, if assistant wants to be notified when the teacher assigns an exam for this assistant in a certain day in the system, s/he can choose “I want to be notified” choice to get to be notified in that moment.
+**10.** In Setting part, if assistant wants to be notified when the teacher assigns an exam for this assistant in a certain day in the system, s/he can choose “I want to be notified” choice to get to be notified in that moment.
 
 
 ### **2.2.4. Department Chair Use Case**
@@ -359,19 +355,17 @@ A department chair can be able to login to the system, view the whole exam calen
 
 **2.** Department chair can view the calendar of exam and announcements.
 
-**3.** Department chair can choose the way (by GSM or Email) of s/he gets a random password to use on the login page.(Default: GSM)
+**3.** Department chair can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
 
 **4.** In Settings part, department chair can change her/his password.
 
 **5.** In Settings part, department chair can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
 
-**6.** In Information part, there are department chair’s name, surname, faculty, department, address, email address, phone number, and picture.
+**6.** In exam calendar, department chair can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
 
-**7.** In exam calendar, department chair can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
+**7.** Department chair can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
 
-**8.** Department chair can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
-
-**9.** There are some options under exam calendar to print out the exam calendar of the department.
+**8.** There are some options under exam calendar to print out the exam calendar of the department.
 
 ### **2.2.5. Dean Use Case**
 
@@ -399,19 +393,17 @@ A chair of a department faculty can be able to login to the system, view the who
 
 **2.** Dean can view the calendar of exam and announcements.
 
-**3.** Dean can choose the way (by GSM or Email) of s/he gets a random password to use on the login page.(Default: GSM)
+**3.** Dean can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
 
 **4.** In Settings part, dean can change her/his password.
 
 **5.** In Settings part, chair of the faculty can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
 
-**6.** In Information part, there are dean’s name, surname, faculty, department, address, email address, phone number, and picture.
+**6.** In exam calendar, chair of the faculty can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
 
-**7.** In exam calendar, chair of the faculty can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
+**7.** Dean can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
 
-**8.** Dean can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
-
-**9.** There are some options under exam calendar to print out the exam calendar of the faculty.
+**8.** There are some options under exam calendar to print out the exam calendar of the faculty.
 
 ### **2.2.6. Rector**
 
@@ -439,19 +431,17 @@ A rector can be able to login to the system, view the whole exam calendar of the
 
 **2.** In the main page, rector can view the calendar of exam and announcements.
 
-**3.** Rector can choose the way (by GSM or Email) of s/he gets a random password to use on login page in Setting page.(Default: GSM)
+**3.** Rector can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
 
 **4.** In Settings part, rector can change her/his password
 
 **5.** In Settings part, chair of the department can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago)
 
-**6.** In Information part, there are rector’s name, surname, faculty, department, address, email address, phone number, and picture.
+**6.** In exam calendar, rector can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes.
 
-**7.** In exam calendar, rector can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes.
+**7.**  Rector can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
 
-**8.**  Rector can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
-
-**9.** There are some options under exam calendar to print out the exam calendar of the faculty.
+**8.** There are some options under exam calendar to print out the exam calendar of the faculty.
 
 ### **2.2.7. Admin or Main User**
 
