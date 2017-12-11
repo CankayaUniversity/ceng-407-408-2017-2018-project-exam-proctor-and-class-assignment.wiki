@@ -199,7 +199,7 @@ The login page is used as a common page for all users in this system.
 
 **Diagram:**
 
-![](https://image.ibb.co/fgLehw/student.jpg)
+![](https://image.ibb.co/fvFJaG/student.jpg)
 
 _**Figure 2:**_ Student Use Case
 
