@@ -53,11 +53,14 @@ Visual Studio, ASP.NET, MSSQL, stored procedures preferred for the design and C#
  ## **1.4. Overview of Document**
 This document has 6 section. First one is that introduction section. That section includes purpose, scope, glossary, the overview of document and motivation of the project. The second one is that deployment diagram. Via this diagram hardware parts of the system can be seen. The third one is that system's architecture. The fourth one is that scrum meeting simulation. The fifth one is that database design. That section includes database tables, tables' attributes, attribute types and their sizes. The last section is that references.
 
- ##**1.5. Motivation**
+ ## **1.5. Motivation**
 In many colleges, in the exam assignment process, some errors may occur like overlaps and conflict between exam dates, classes and even proctors. This causes waste of time and stress before the exams. Also, it takes too much time to plan the exam calendars. We are creating exam proctor and class assignment system. For the teachers or workers who plan the exam calendars, the exam proctor and class assignment system would be helpful. This exam proctor and class assignment system are necessary not only for students but also for teachers to plan the exams with fewer conflicts and workforce. 
 
 Scrum, the agile project management methodology has motivated us to support production and feedback in short cycles. That's why we prefer scrum methodology. When using this methodology, our priority is meeting the expectation of the company. In order to be able to do this, we are holding regular meetings. With feedbacks that we received, we have taken into consideration the satisfaction of the customer by completing the functions and features that must be completed in each sprint.
 The interfaces of the pages that can be accessed by users with different authorities are designed. System’s architecture composed. Deployment diagram is located in this SDD document. Entity relationship diagram is created.
 
+![](https://image.ibb.co/hpCq4m/deployment.png)
+
+_**Figure 1:**_ Deployment Diagram
 
 
