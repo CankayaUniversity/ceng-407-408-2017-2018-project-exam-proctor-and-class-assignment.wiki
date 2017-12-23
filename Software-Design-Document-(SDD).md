@@ -133,7 +133,7 @@ _**Pre-condition:**_ All information comes from the Exam Proctor and Class Assig
 
 _**Post-condition:**_ User can be able to view exam calendar, taken/given/assigned courses by him/her, the announcement of his/her courses, and personal information. It can be able to set the personal information
 
-_**Exception Path: **_ If the all written information, TC no and password, security code is not true, or click on the Logout button
+_**Exception Path:**_ If the all written information, TC no and password, security code is not true, or click on the Logout button
 
 _**Flow of Events:**_ 
 
@@ -165,7 +165,7 @@ _**Pre-condition:**_ Login to the system
 
 _**Post-condition:**_ User can be able to view her/his personal information
 
-_**Exception Path: **_None
+_**Exception Path:**_None
 
 _**Flow of Events:**_ 
 
@@ -193,13 +193,13 @@ _**Flow of Events:**_
 
 ### **3.1.2. Student**
 
-_**Name: **_ View the taken courses()
+_**Name:**_ View the taken courses()
 
 _**Pre-condition:**_ Login to the system
 
-_**Post-condition: **_ Student reaches the taken courses information that are course name, course code, course’s teacher name
+_**Post-condition:**_ Student reaches the taken courses information that are course name, course code, course’s teacher name
 
-_**Exception Path: **_ If the student does not take any lessons
+_**Exception Path:**_ If the student does not take any lessons
 
 _**Flow of Events:**_ 
 
@@ -210,7 +210,7 @@ _**Flow of Events:**_
 
 ### **3.1.3. Teacher**
 
-_**Name: **_ View the given courses()
+_**Name:**_ View the given courses()
 
 _**Pre-condition:**_ Login to the system
 
@@ -233,7 +233,7 @@ _**Pre-condition:**_ Click on the Given Courses section, and fill all necessary 
 
 _**Post-condition:**_ Teacher’s announcement can be seen
 
-_**Exception Path: **_ Clicks to the Cancel button
+_**Exception Path:**_ Clicks to the Cancel button
 
 _**Flow of Events:**_ 
 
@@ -250,7 +250,7 @@ _**Pre-condition:**_ Login to the system, and fill all necessary information abo
 
 _**Post-condition:**_ Teacher has been requested for an exam
 
-_****Exception Path:****_ If the teacher has already been requested for this exam, or clicks to the Cancel button
+_**Exception Path:**_ If the teacher has already been requested for this exam, or clicks to the Cancel button
 
 _**Flow of Events:**_ 
 
