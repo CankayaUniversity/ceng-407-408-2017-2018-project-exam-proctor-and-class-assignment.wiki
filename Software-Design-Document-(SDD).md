@@ -279,6 +279,7 @@ _**Flow of Events:**_
 | announcementStartDate | date  |   |
 | announcementEndDate | date  |   |
 | userCourseReferenceId (FK)  | int  |   |
+
 **TABLE 1: ANNOUNCEMENT**
 
 ### **4.1.2. Class Table**
@@ -289,6 +290,7 @@ _**Flow of Events:**_
 | classCapacity | int  |   |
 | facultyReferenceId (FK) | int  |   |
 | classTypeId (FK)  | int  |   |
+
 **TABLE 2: CLASS**
 
 ### **4.1.3. Class Type Table**
@@ -296,6 +298,7 @@ _**Flow of Events:**_
 | ------------- | ------------- | ------------- |
 | classTypeId (PK)  | int  |   |
 | classTypeName  | nvarchar  | 30 |
+
 **TABLE 3: CLASS TYPE**
 
 ### **4.1.4. Course Table**
@@ -307,6 +310,7 @@ _**Flow of Events:**_
 | courseQuota | int  |   |
 | courseClassDegree (FK)  | int  |   |
 | courseIsActive | bit  |   |
+
 **TABLE 4: COURSE**
 
 ### **4.1.5. Department Table**
@@ -315,6 +319,7 @@ _**Flow of Events:**_
 | departmentId (PK)  | int  |   |
 | departmentName  | nvarchar  | 50 |
 | facultyReferenceId (FK) | int  |   |
+
 **TABLE 5: DEPARTMENT**
 
 ### **4.1.6. Exam Table**
@@ -329,6 +334,7 @@ _**Flow of Events:**_
 | courseReferenceId (FK) | int  |   |
 | isCourseSelected  | bit  |   |
 | examSubject | nvarchar  | 70  |
+
 **TABLE 6: EXAM**
 
 ### **4.1.7. Reference Table**
@@ -337,6 +343,7 @@ _**Flow of Events:**_
 | referenceDoubleIndexId (PK)  | int  |   |
 | departmentId (FK)  | int  |  |
 | userId (FK) | int  |  |
+
 **TABLE 7: REFERENCE**
 
 ### **4.1.8. User Table**
@@ -364,6 +371,7 @@ _**Flow of Events:**_
 | userApprovalDay | int  |  |
 | userApprovalTime | varchar  | 10 |
 | userIsInformedChecked | bit  |  |
+
 **TABLE 8: USER**
 
 ### **4.1.9. User Course Table**
@@ -373,6 +381,7 @@ _**Flow of Events:**_
 | userId (FK)  | int  |  |
 | courseId (FK) | int  |   |
 | userAttedance | int  |   |
+
 **TABLE 9: USERCOURSE**
 
 ### **4.1.10. User Type Table**
@@ -380,6 +389,7 @@ _**Flow of Events:**_
 | ------------- | ------------- | ------------- |
 | userTypeId (PK)  | int  |   |
 | userTypeName  | nvarchar  | 20 |
+
 **TABLE 10: USERTYPE**
 
 ### **4.1.11. Faculty Table**
@@ -387,6 +397,7 @@ _**Flow of Events:**_
 | ------------- | ------------- | ------------- |
 | facultyId (PK)  | int  |   |
 | facultyName  | nvarchar  | 70 |
+
 **TABLE 11: FACULTY**
 
 ### **4.1.12. Is Double Table**
@@ -396,6 +407,7 @@ _**Flow of Events:**_
 | minorMajor  | bit  |  |
 | doubleMajor | bit  |   |
 | noMajor | bit  |   |
+
 **TABLE 12: ISDOUBLE**
 
 ## **4.2. Database Diagram**
