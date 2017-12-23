@@ -1,3 +1,5 @@
+## LIST OF FIGURES
+## LIST OF TABLES
 ## TABLE OF CONTENTS
 1. [INTRODUCTION](#1-introduction)
 
@@ -44,6 +46,8 @@
 4.3. [ER Diagram](#43-er-diagram)
 
 5. [GUI DESIGN](#5-gui-design)
+
+6. [REFERENCES](#6-references)
 
 
 
@@ -234,3 +238,8 @@ _**Figure 3:**_ Database Diagram
 
 _**Figure 4:**_ ER Diagram
 
+
+# **5. GUI DESIGN**
+
+
+# **6. REFERENCES**
