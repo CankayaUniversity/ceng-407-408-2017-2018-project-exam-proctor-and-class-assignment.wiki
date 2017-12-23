@@ -1,7 +1,3 @@
-## LIST OF FIGURES
-## LIST OF TABLES
-1. [Table 1: Announcement Table]
-2. [Table 2: Class Table]
 ## TABLE OF CONTENTS
 1. [INTRODUCTION](#1-introduction)
 
@@ -245,3 +241,10 @@ _**Figure 4:**_ ER Diagram
 
 
 # **6. REFERENCES**
+
+[1] Gaddam, K. (n.d.). Creating a Scrum Team Project in Visual Studio 2012 using Visual Studio Scrum 2.0 process. Retrieved December 23, 2017, from https://www.codeproject.com/Articles/432074/Creating-a-Scrum-Team-Project-in-Visual-Studio
+
+[2] CENG382, Çankaya University - Webonline, Murat SARAN Lecture Notes
+
+[3] SearchWinDevelopment. (n.d). Retrieved December 22, 2017, from http://searchwindevelopment.techtarget.com/
+
