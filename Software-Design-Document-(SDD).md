@@ -41,3 +41,9 @@
 
 6. [GUI DESIGN](#6-gui-design)
 
+
+
+# **1. INTRODUCTION**
+ ## **1.1. Purpose**
+   The purpose of this document is to represent the Exam Proctor and Class Assignment System. A detailed description of software design of the system can be found this document. The purpose of this system is to distribute exams performed at an educational organization to the classes correctly by arranging suitable proctors. The main goal of this project is to prevent overlaps and conflicts between any exam dates, classrooms, and supervisor at the exam. This software design document includes deployment diagram, system architecture, scrum meeting simulation, database design, and motivation of the project. 
+
