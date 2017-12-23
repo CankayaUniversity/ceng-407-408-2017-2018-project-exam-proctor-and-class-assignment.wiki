@@ -66,7 +66,7 @@ Scrum, the agile project management methodology has motivated us to support prod
 The interfaces of the pages that can be accessed by users with different authorities are designed. System’s architecture composed. Deployment diagram is located in this SDD document. Entity relationship diagram is created.
 
 ![](https://image.ibb.co/gGLXH6/SCRUM.png)
-_**Figure 1:**_Scrum System Architecture[1]
+_**Figure 1:**_ Scrum System Architecture[1]
 
 # **2. DEPLOYMENT DIAGRAM**
 
@@ -81,6 +81,25 @@ Client: Has only web browser. Makes a connection between a system and user/main 
 Web server: Has web application. In the web application, Html, JavaScript and CSS codes are used in the project.
 
 Database server: To collects the university information; classes, class types, courses, departments, faculties and user information. MsSQL is used to accumulate all this information. 
+
+ ## **2.1. Client**
+The client sends requests to connect the server to accomplish their operations. After the connection is established, the result can be seen on the web browser.
+
+ ## **2.2. Server**
+The system has 6 different interfaces for ASP.NET users. There are many fundamentals like email forms, SMS forms, database list.
+
+ ## **2.3. MS-SQL**
+Ms – SQL is relational web hosting database that is used to store website information. It is capable to update the data, and delete the records.
+
+ ## **2.4. ASP.NET**
+An open source, server-side web application framework which is a subset of the .NET Framework that focuses specifically on building the web application, websites, and web services.[2] – MURAT SARAN WEB DEVELOPMENT LECTURE NOTES 
+
+ ## **2.5. C#**
+C# is an object-oriented programming language from Microsoft that aims to combine the computing power of C++. [3] 
+
+## **2.5. HTML-CSS-JS**
+HTML is used to design contents. CSS is used to determine style of the ASP.NET page. JavaScript is used for behavior such as timer to provide security. 
+
 
 
 
