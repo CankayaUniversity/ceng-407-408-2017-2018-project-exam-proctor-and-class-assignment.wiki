@@ -65,10 +65,23 @@ In many colleges, in the exam assignment process, some errors may occur like ove
 Scrum, the agile project management methodology has motivated us to support production and feedback in short cycles. That's why we prefer scrum methodology. When using this methodology, our priority is meeting the expectation of the company. In order to be able to do this, we are holding regular meetings. With feedbacks that we received, we have taken into consideration the satisfaction of the customer by completing the functions and features that must be completed in each sprint.
 The interfaces of the pages that can be accessed by users with different authorities are designed. System’s architecture composed. Deployment diagram is located in this SDD document. Entity relationship diagram is created.
 
-# **1. DEPLOYMENT DIAGRAM**
+![](https://image.ibb.co/gGLXH6/SCRUM.png)
+_**Figure 1:**_Scrum System Architecture[1]
+
+# **2. DEPLOYMENT DIAGRAM**
 
 ![](https://image.ibb.co/hpCq4m/deployment.png)
 
-_**Figure 1:**_ Deployment Diagram
+_**Figure 2:**_ Deployment Diagram
+
+The purpose of the deployment diagram which is shown in Figure 2 is that explains the working principles of Exam Proctor and Class Assignment System of the website. The main 3 submodules of the system:
+
+Client: Has only web browser. Makes a connection between a system and user/main user.
+
+Web server: Has web application. In the web application, Html, JavaScript and CSS codes are used in the project.
+
+Database server: To collects the university information; classes, class types, courses, departments, faculties and user information. MsSQL is used to accumulate all this information. 
+
+
 
 
