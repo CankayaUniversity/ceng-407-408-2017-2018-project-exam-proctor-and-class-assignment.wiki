@@ -48,7 +48,13 @@ In system’s requirement specification document of the project, reasons of usag
 Visual Studio, ASP.NET, MSSQL, stored procedures preferred for the design and C# software language will be used for the system’s implementation.
 
  ## **1.3. Glossary**
-
+| TERM  | DEFINITION |
+| ------------- | ------------- |
+| SDD  | Software Design Document  |
+| Sprint  | The time required to complete a specific job and be ready for review is called sprint.  |
+| Database | Location of all users’ information.  |
+| GUI | Graphical User Interface  |
+| Scrum  | Scrum which is a lightweight process framework which is an agile way to manage a project.  |
 
  ## **1.4. Overview of Document**
 This document has 6 section. First one is that introduction section. That section includes purpose, scope, glossary, the overview of document and motivation of the project. The second one is that deployment diagram. Via this diagram hardware parts of the system can be seen. The third one is that system's architecture. The fourth one is that scrum meeting simulation. The fifth one is that database design. That section includes database tables, tables' attributes, attribute types and their sizes. The last section is that references.
