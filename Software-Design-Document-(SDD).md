@@ -27,23 +27,40 @@
 
 3. [SYSTEM ARCHITECTURE](#3-system-architecture)
 
-4. [SCRUM MEETING](#4-scrum-meeting)
+4. [DATABASE DESIGN](#4-database-design)
 
-4.1. [Use Case Realization](#41-use-case-realization)
+4.1. [Tables](#41-tables)
 
-5. [DATABASE DESIGN](#5-database-design)
+4.2. [Database Diagram](#42-database-diagram)
 
-5.1. [Tables](#51-tables)
+4.3. [ER Diagram](#43-er-diagram)
 
-5.2. [Database Diagram](#52-database-diagram)
-
-5.3. [ER Diagram](#53-er-diagram)
-
-6. [GUI DESIGN](#6-gui-design)
+5. [GUI DESIGN](#5-gui-design)
 
 
 
 # **1. INTRODUCTION**
  ## **1.1. Purpose**
-   The purpose of this document is to represent the Exam Proctor and Class Assignment System. A detailed description of software design of the system can be found this document. The purpose of this system is to distribute exams performed at an educational organization to the classes correctly by arranging suitable proctors. The main goal of this project is to prevent overlaps and conflicts between any exam dates, classrooms, and supervisor at the exam. This software design document includes deployment diagram, system architecture, scrum meeting simulation, database design, and motivation of the project. 
+The purpose of this document is to represent the Exam Proctor and Class Assignment System. A detailed description of software design of the system can be found this document. The purpose of this system is to distribute exams performed at an educational organization to the classes correctly by arranging suitable proctors. The main goal of this project is to prevent overlaps and conflicts between any exam dates, classrooms, and supervisor at the exam. This software design document includes deployment diagram, system architecture, scrum meeting simulation, database design, and motivation of the project. 
+
+ ## **1.2. Scope of Project**
+In system’s requirement specification document of the project, reasons of usage of the system were explained in detail. To solve the exam conflict problem, the proctor and class assignment system is necessary to provide efficient systems for college. The aim of this project is to develop a system that distributes exams, classes, and proctors without conflicts and overlaps which we and many students need in real life. This project will use the database of a college which includes all necessary information such as tables of users, courses, classes, etc. This database tables and diagrams are shown in this document. The system will ask authorization to reach the certain function. This system also considers users’ security so users will log in the system with their TC ID numbers but they can only access to their personal accounts with the password which is assigned to their GSM numbers or emails. When users reach to their personal page, they can view exam calendar which courses they are related; lessons are taken by students and given by teachers. Students can only view the exams but teachers can also make changes to the exam date, exam time and exam place. This project aims to prevent exam assignment mistakes when performed manually.
+Visual Studio, ASP.NET, MSSQL, stored procedures preferred for the design and C# software language will be used for the system’s implementation.
+
+ ## **1.3. Glossary**
+
+
+ ## **1.4. Overview of Document**
+This document has 6 section. First one is that introduction section. That section includes purpose, scope, glossary, the overview of document and motivation of the project. The second one is that deployment diagram. Via this diagram hardware parts of the system can be seen. The third one is that system's architecture. The fourth one is that scrum meeting simulation. The fifth one is that database design. That section includes database tables, tables' attributes, attribute types and their sizes. The last section is that references.
+
+ ##**1.5. Motivation**
+In many colleges, in the exam assignment process, some errors may occur like overlaps and conflict between exam dates, classes and even proctors. This causes waste of time and stress before the exams. Also, it takes too much time to plan the exam calendars. We are creating exam proctor and class assignment system. For the teachers or workers who plan the exam calendars, the exam proctor and class assignment system would be helpful. This exam proctor and class assignment system are necessary not only for students but also for teachers to plan the exams with fewer conflicts and workforce. 
+
+Scrum, the agile project management methodology has motivated us to support production and feedback in short cycles. That's why we prefer scrum methodology. When using this methodology, our priority is meeting the expectation of the company. In order to be able to do this, we are holding regular meetings. With feedbacks that we received, we have taken into consideration the satisfaction of the customer by completing the functions and features that must be completed in each sprint.
+The interfaces of the pages that can be accessed by users with different authorities are designed. System’s architecture composed. Deployment diagram is located in this SDD document. Entity relationship diagram is created.
+
+
+
+
+
 
