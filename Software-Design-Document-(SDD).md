@@ -1,5 +1,7 @@
 ## LIST OF FIGURES
 ## LIST OF TABLES
+1. [Table 1: Announcement Table]
+2. [Table 2: Class Table]
 ## TABLE OF CONTENTS
 1. [INTRODUCTION](#1-introduction)
 
