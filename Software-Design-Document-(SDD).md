@@ -103,7 +103,7 @@ The system has 6 different interfaces for ASP.NET users. There are many fundamen
 Ms – SQL is relational web hosting database that is used to store website information. It is capable to update the data, and delete the records.
 
  ## **2.4. ASP.NET**
-An open source, server-side web application framework which is a subset of the .NET Framework that focuses specifically on building the web application, websites, and web services.[2] – MURAT SARAN WEB DEVELOPMENT LECTURE NOTES 
+An open source, server-side web application framework which is a subset of the .NET Framework that focuses specifically on building the web application, websites, and web services.[2] 
 
  ## **2.5. C#**
 C# is an object-oriented programming language from Microsoft that aims to combine the computing power of C++. [3] 
@@ -272,29 +272,119 @@ _**Flow of Events:**_
 ## **4.1. Tables**
 
 ### **4.1.1. Announcement Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| announcementId (PK)  | int  |   |
+| announcementTitle  | nvarchar  | 50 |
+| announcementStartDate | date  |   |
+| announcementEndDate | date  |   |
+| userCourseReferenceId (FK)  | int  |   |
 
 ### **4.1.2. Class Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| classId (PK)  | int  |   |
+| className  | nvarchar  | 10 |
+| classCapacity | int  |   |
+| facultyReferenceId (FK) | int  |   |
+| classTypeId (FK)  | int  |   |
 
 ### **4.1.3. Class Type Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| classTypeId (PK)  | int  |   |
+| classTypeName  | nvarchar  | 30 |
 
 ### **4.1.4. Course Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| courseId (PK)  | int  |   |
+| courseName  | nvarchar  | 50 |
+| courseNoteLink | nvarchar  | 100 |
+| courseQuota | int  |   |
+| courseClassDegree (FK)  | int  |   |
+| courseIsActive | bit  |   |
 
 ### **4.1.5. Department Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| departmentId (PK)  | int  |   |
+| departmentName  | nvarchar  | 50 |
+| facultyReferenceId (FK) | int  |   |
 
 ### **4.1.6. Exam Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| examId (PK)  | int  |   |
+| examDuration  | int  |  |
+| examDate | date  |  |
+| examStartingTime | time  | 7  |
+| userReferenceId (FK)  | int  |   |
+| classReferenceId (FK) | int  |   |
+| courseReferenceId (FK) | int  |   |
+| isCourseSelected  | bit  |   |
+| examSubject | nvarchar  | 70  |
 
 ### **4.1.7. Reference Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| referenceDoubleIndexId (PK)  | int  |   |
+| departmentId (FK)  | int  |  |
+| userId (FK) | int  |  |
 
 ### **4.1.8. User Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| userId (PK)  | int  |   |
+| userName  | nvarchar  | 30 |
+| userSurname | nvarchar  | 30 |
+| userTcID | varchar  | 11  |
+| userStudentNo  | int  |   |
+| userEmail  | nvarchar  |  30 |
+| userPassword  | varchar  | 50  |
+| userDepartmentId (FK)  | int  |   |
+| userFacultyId (FK) | int  |  |
+| userIsActive | bit  |  |
+| userTypeId (FK) | int  |  |
+| userTitle | nvarchar  | 30 |
+| userIsDouble | int  |  |
+| userClassDegree | int  |  |
+| userRemainingCourseHour | int  |  |
+| userPhoneNumber | varchar  | 15 |
+| userPhoneNumber2 | varchar  | 15 |
+| userEmail2 | nvarchar  | 30 |
+| userApprovalPlatform | varchar  | 10 |
+| userApprovalDay | int  |  |
+| userApprovalTime | varchar  | 10 |
+| userIsInformedChecked | bit  |  |
 
 ### **4.1.9. User Course Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| userCourseId (PK)  | int  |   |
+| userId (FK)  | int  |  |
+| courseId (FK) | int  |   |
+| userAttedance | int  |   |
 
 ### **4.1.10. User Type Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| userTypeId (PK)  | int  |   |
+| userTypeName  | nvarchar  | 20 |
 
 ### **4.1.11. Faculty Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| facultyId (PK)  | int  |   |
+| facultyName  | nvarchar  | 70 |
 
 ### **4.1.12. Is Double Table**
-
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| isDoubleId (PK)  | int  |   |
+| minorMajor  | bit  |  |
+| doubleMajor | bit  |   |
+| noMajor | bit  |   |
 
 ## **4.2. Database Diagram**
 
