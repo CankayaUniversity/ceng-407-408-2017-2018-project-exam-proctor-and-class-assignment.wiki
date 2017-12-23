@@ -123,7 +123,7 @@ _**Type:**_ Web Page
 
 _**Description:**_ User should login to the system to reach the personal home page. The user can enter the system with her/his TC id and random password sent her/his telephone number by the system for the first entry. The system also sends a random security code to the user for each entry. The user can view announcements on her/his main page. In the main page, user’s personal information is seen in the middle of the screen. At top of the main page, there is a header navigation that includes Settings and Exam Calendar buttons. When the user clicks Settings button, settings page is divided into 3 parts; contact information settings, notification settings, and password settings. After clicking Contact Information Settings button, the user can add or delete a new GSM or e-mail address. There is a Save button which saves the chosen information to the database. After clicking Notification Settings button, the user can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago). After clicking Password Settings button, the user can change his/her own password. When user wants to change the password, a confirmation code is sent and popup screen is opened on the website. By approving the confirmation code truly, the password is changed successfully. When clicking Exam Calendar button, an exam calendar can be seen. Below the calendar, there are 2 buttons which are export in pdf, and export in the word. 
 
-_**Operations: **_
+_**Operations:**_ 
 
 These 4 operations which are Login(), Set personal information(), view personal information(), view announcement() are common for other user types.
 
@@ -133,17 +133,17 @@ _**Pre-condition:**_ All information comes from the Exam Proctor and Class Assig
 
 _**Post-condition:**_ User can be able to view exam calendar, taken/given/assigned courses by him/her, the announcement of his/her courses, and personal information. It can be able to set the personal information
 
-_**Exception Path: **_If the all written information, TC no and password, security code is not true, or click on the Logout button
+_**Exception Path: **_ If the all written information, TC no and password, security code is not true, or click on the Logout button
 
-_**Flow of Events:**_
+_**Flow of Events:**_ 
 
-**1.**The user opens Exam Proctor and Class Assignment System website.
+**1.** The user opens Exam Proctor and Class Assignment System website.
 
-**2.**User clicks the Login button.
+**2.** User clicks the Login button.
 
-**3.**The system displays textboxes for login. The user enters his/her TC id and password which is given by university for the first time and clicks Login buttons.
+**3.** The system displays textboxes for login. The user enters his/her TC id and password which is given by university for the first time and clicks Login buttons.
 
-**4.**A random confirmation code is sent to the user’s phone/e-mail address. If the user correctly enters this code, s/he can access the personal home page. If the user does not enter the code 6 times truly, s/he will be on the blacklist of the system.
+**4.** A random confirmation code is sent to the user’s phone/e-mail address. If the user correctly enters this code, s/he can access the personal home page. If the user does not enter the code 6 times truly, s/he will be on the blacklist of the system.
 
 
 _**Name:**_ View Announcements()
@@ -155,7 +155,7 @@ _**Post-condition:**_ User can be able to view the announcements about her/his t
 _**Exception Path:**_ If there are no announcements
 
 
-_**Flow of Events:**_
+_**Flow of Events:**_ 
 When the user enters to the main page of the system, he/she can view announcements which are located on the right side of the website.
 
 
@@ -167,7 +167,7 @@ _**Post-condition:**_ User can be able to view her/his personal information
 
 _**Exception Path: **_None
 
-_**Flow of Events:**_
+_**Flow of Events:**_ 
 
 When user logins to the system, her/his personal information can be seen in the middle of the website.
 
@@ -180,37 +180,37 @@ _**Post-condition:**_ User can be able to change the approval situation about th
 
 _**Exception Path:**_ The attempt may be abandoned at anytime
 
-_**Flow of Events:**_
+_**Flow of Events:**_ 
 
 **1.** When the user clicks Settings button which is on the menu, he/she can change the personal information.
 
 **2.** After clicking Contact Information Settings button, the user can add or delete a new GSM or e-mail address. There is a Save button which saves the chosen information to the database. 
 
-**3.**  After clicking Notification Settings button, the user can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago). 
+**3.** After clicking Notification Settings button, the user can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago). 
 
 **4.** After clicking Password Settings button, the user can change his/her own password. When user wants to change the password, a confirmation code is sent and popup screen is opened on the website. By approving the confirmation code truly, the password is changed successfully.
 
 
 ### **3.1.2. Student**
 
-_**Name: **_View the taken courses()
+_**Name: **_ View the taken courses()
 
 _**Pre-condition:**_ Login to the system
 
-_**Post-condition: **_Student reaches the taken courses information that are course name, course code, course’s teacher name
+_**Post-condition: **_ Student reaches the taken courses information that are course name, course code, course’s teacher name
 
-_**Exception Path: **_If the student does not take any lessons
+_**Exception Path: **_ If the student does not take any lessons
 
-_**Flow of Events:**_
+_**Flow of Events:**_ 
 
 **1.** In the student’s menu, there is a button whose name is View taken courses. 
 
-**2. **When the student clicks this button, he/she can view taken courses.
+**2.** When the student clicks this button, he/she can view taken courses.
 
 
 ### **3.1.3. Teacher**
 
-_**Name: **_View the given courses()
+_**Name: **_ View the given courses()
 
 _**Pre-condition:**_ Login to the system
 
@@ -218,12 +218,12 @@ _**Post-condition:**_ Teacher reaches the given courses information
 
 _**Exception Path:**_ If the teacher does not give any lessons
 
-_**Flow of Events:**_
+_**Flow of Events:**_ 
 
 
 **1.** In the teacher’s menu, there is a button whose name is View given courses. 
 
-**2. **When teacher clicks this button, he/she can view given courses.
+**2.** When teacher clicks this button, he/she can view given courses.
 
 
 
@@ -233,9 +233,9 @@ _**Pre-condition:**_ Click on the Given Courses section, and fill all necessary 
 
 _**Post-condition:**_ Teacher’s announcement can be seen
 
-_**Exception Path: **_Clicks to the Cancel button
+_**Exception Path: **_ Clicks to the Cancel button
 
-_**Flow of Events:**_
+_**Flow of Events:**_ 
 
 **1.** In the teacher’s menu, there is a button whose name is Add an announcement.
 
@@ -252,11 +252,11 @@ _**Post-condition:**_ Teacher has been requested for an exam
 
 _****Exception Path:****_ If the teacher has already been requested for this exam, or clicks to the Cancel button
 
-_**Flow of Events:**_
+_**Flow of Events:**_ 
 
-**1. **In the teacher’s menu, there is a button whose name is Request for an exam.
+**1.** In the teacher’s menu, there is a button whose name is Request for an exam.
 
-**2. **When teacher clicks this button, he/she can request an exam.
+**2.** When teacher clicks this button, he/she can request an exam.
 
 **3.** An exam has the class capacity, type, exam duration, assigned assistant, exam subject, exam starting time.
 
