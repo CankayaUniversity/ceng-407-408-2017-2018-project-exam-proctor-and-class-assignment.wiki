@@ -127,6 +127,7 @@ _**Operations:**_
 
 These 4 operations which are Login(), Set personal information(), view personal information(), view announcement() are common for other user types.
 
+
 _**Name:**_ Login()
 
 _**Pre-condition:**_ All information comes from the Exam Proctor and Class Assignment database about users
@@ -146,6 +147,7 @@ _**Flow of Events:**_
 **4.** A random confirmation code is sent to the user’s phone/e-mail address. If the user correctly enters this code, s/he can access the personal home page. If the user does not enter the code 6 times truly, s/he will be on the blacklist of the system.
 
 
+
 _**Name:**_ View Announcements()
 
 _**Pre-condition:**_ Login to the system
@@ -154,9 +156,9 @@ _**Post-condition:**_ User can be able to view the announcements about her/his t
 
 _**Exception Path:**_ If there are no announcements
 
-
 _**Flow of Events:**_ 
 When the user enters to the main page of the system, he/she can view announcements which are located on the right side of the website.
+
 
 
 _**Name:**_ View the personal Information()
@@ -165,11 +167,12 @@ _**Pre-condition:**_ Login to the system
 
 _**Post-condition:**_ User can be able to view her/his personal information
 
-_**Exception Path:**_None
+_**Exception Path:**_ None
 
 _**Flow of Events:**_ 
 
 When user logins to the system, her/his personal information can be seen in the middle of the website.
+
 
 
 _**Name:**_ Set the personal information()
@@ -189,6 +192,7 @@ _**Flow of Events:**_
 **3.** After clicking Notification Settings button, the user can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago). 
 
 **4.** After clicking Password Settings button, the user can change his/her own password. When user wants to change the password, a confirmation code is sent and popup screen is opened on the website. By approving the confirmation code truly, the password is changed successfully.
+
 
 
 ### **3.1.2. Student**
@@ -244,6 +248,7 @@ _**Flow of Events:**_
 **3.** An announcement has announcement name, start and end date, title.
 
 
+
 _**Name:**_ Request for an exam()
 
 _**Pre-condition:**_ Login to the system, and fill all necessary information about the exam
@@ -259,6 +264,7 @@ _**Flow of Events:**_
 **2.** When teacher clicks this button, he/she can request an exam.
 
 **3.** An exam has the class capacity, type, exam duration, assigned assistant, exam subject, exam starting time.
+
 
 
 # **4. DATABASE DESIGN**
@@ -289,11 +295,13 @@ _**Flow of Events:**_
 
 ### **4.1.12. Is Double Table**
 
+
 ## **4.2. Database Diagram**
 
 ![](https://image.ibb.co/kHhtqR/db.png)
 
 _**Figure 3:**_ Database Diagram
+
 
 ## **4.3. ER Diagram**
 
