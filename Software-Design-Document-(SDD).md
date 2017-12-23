@@ -61,14 +61,3 @@ The interfaces of the pages that can be accessed by users with different authori
 
 
 
-
-
-| Attribute Name  | Attribute Type | Attribute Type |
-| ------------- | ------------- | ------------- |
-| announcementId (PK)  | int  |   |
-| announcementTitle  | nvarchar  | 50 |
-| announcementStartDate | date  |   |
-| announcementEndDate | date  |   |
-| userCourseReferenceId (FK)  | int  |   |
-
-
