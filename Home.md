@@ -9,7 +9,7 @@ DENİZ ÇIKIŞ & ELİF KOÇ & BAŞAK ERGİN
 
 **This wiki page includes:**
 * Literature Review
-* Software Requirements Document
+* Software Requirements Specification
 * Software Design Document
 
 
