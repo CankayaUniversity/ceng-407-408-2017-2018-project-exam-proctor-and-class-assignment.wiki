@@ -433,15 +433,25 @@ ER diagram shows the database tables in the system and the relationships between
 _**Figure 5:**_ UML CLASS Diagram
 
 **-Login():** User can login into the system.
+
 **-Logout():** User can logout from the system.
+
 **-ViewAnnouncements():** User can view announcements.
-**-ViewTakenCourses():** User can view courses which are taken by his or her
+
+**-ViewTakenCourses():** User can view courses which are taken by his or her.
+
 **-ViewExamCalendar():** User can view her/his exam calendar.
+
 **-ViewPersonalInformation():** User can view her/his personal information.
+
 **-SetPersonalInformation():** User can update her/his personal information.
+
 **-MakeAnnouncement():** User can make an announcement.
+
 **-MakeExamRequest():** User can request for an exam.
+
 **-ViewGivenCourses():** User can view courses which are given by his or her.
+
 **-ViewAssignedCourses():** User can view courses which are assigned to him or her.
 
 
