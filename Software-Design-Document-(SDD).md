@@ -423,6 +423,7 @@ The database diagram is required to specify the primary and foreign keys in the 
 ![](http://image.ibb.co/cNomjw/diagram_3.png)
 
 _**Figure 4:**_ ER Diagram
+
 ER diagram shows the database tables in the system and the relationships between them. There are twelve tables in the system. These are announcement, class, class type, course, department, exam, reference, user, user-course, user type, faculty and isdouble. Attributes of the tables can be seen in the diagram. The types of relationships between tables are shown in the diagram
 
 ## **4.4. UML Class Diagram**
