@@ -13,3 +13,139 @@
 1.1. [Problem Statements](#11-problem-statements)
 
 1.2. [Solution Statements](#12-solution-statements)
+
+2. [LITERATURE SEARCH](#2-literature-search)
+
+2.1. [Literature Review](#21-literature-review)
+
+3. [SOLUTIONS](#3-solutions)
+
+3.1. [Technologies Will Be Used](#31-technologies-will-be-used)
+
+4. [SOFTWARE REQUIREMENTS SPECIFICATION](#4-software-requirements-specification)
+
+4.1. [INTRODUCTION](#41-introduction)
+
+4.1.1. [Purpose](#411-purpose)
+
+4.1.2. [Scope of Project](#412-scope-of-project)
+
+4.1.3. [Glossary](#413-glossary)
+
+4.1.4. [Overview of Document](#414-overview-of-document)
+
+4.2. [OVERALL DESCRIPTION](#42-overall-description)
+
+4.2.1. [System Environment](#421-system-environment)
+
+4.2.2. [Functional Requirements Specification](#422-functional-requirements-specification)
+
+4.2.2.0 [General Use Case About Login](#4220-general-use-case-about-login)
+
+4.2.2.1. [Student Use Case](#4221-student-use-case)
+
+4.2.2.2. [Teacher Use Case](#4222-teacher-use-case)
+
+4.2.2.3. [Assistant Use Case](#4223-assistant-use-case)
+
+4.2.2.4. [Department Chair Use Case](#4224-department-chair-use-case)
+
+4.2.2.5. [Dean Use Case](#4225-dean-use-case)
+
+4.2.2.6. [Rector Use Case](#4226-rector-use-case)
+
+4.2.2.7. [Admin or Main User Use Case](#4227-admin-or-main-user-use-case)
+
+4.2.3. [User Characteristics](#423-user-characteristics)
+
+4.2.4. [Product Perspective](#424-product-perspective)
+
+4.2.4.1. [Development Methodology](#4241-development-methodology)
+
+4.3. [REQUIREMENT SPECIFICATION](#43-requirement-specification)
+
+4.3.1. [External Interface Requirements](#431-external-interface-requirements)
+ 
+4.3.1.1. [User Interfaces](#4311-user-interfaces)
+
+4.3.1.2. [Hardware Interfaces](#4312-hardware-interfaces)
+
+4.3.1.3. [Software Interfaces](#4313-software-interfaces)
+
+4.3.1.4. [Communications Interfaces](#4314-communications-interfaces)
+
+4.3.2. [Functional Requirements](#432-functional-requirements)
+
+4.3.2.1. [Student Use Case](#4321-student-use-case)
+
+4.3.2.1.1. [Login to the System](#43211-login-to-the-system)
+
+4.3.2.1.2. [Set the Personal Information](#43212-set-the-personal-information)
+
+4.3.2.1.3. [View the Exam Calendar](#43213-view-the-exam-calendar)
+
+4.3.2.1.4. [View the Taken Courses](#43214-view-the-taken-courses)
+
+4.3.2.1.5. [View the Announcements](#43215-view-the-announcements)
+
+4.3.2.1.6. [View the Personal Information](#43216-view-the-personal-information)
+
+4.3.2.2. [Teacher Use Case](#4322-teacher-use-case)
+		
+4.3.2.2.1. [Login to the System](#43221-login-to-the-system)
+
+4.3.2.2.2. [Set the Personal Information](#43222-set-the-personal-information)
+	
+4.3.2.2.3. [View the Exam Calendar](#43223-view-the-exam-calendar)	
+
+4.3.2.2.4. [View the Given Courses](#43224-view-the-given-courses)
+
+4.3.2.2.5. [View the Announcements](#43225-view-the-announcements)
+
+4.3.2.2.6. [View the Personal Information](#43226-view-the-personal-information)
+
+4.3.2.2.7. [Make an Announcement](#43227-make-an-announcement)
+
+4.3.2.2.8. [Request for an Exam](#43228-request-for-an-exam)
+
+4.3.2.3. [Assistant Use Case](#4323-assistant-use-case)
+
+4.3.2.3.1. [Login to the System](#43231-login-to-the-system)
+
+4.3.2.3.2. [Set the Personal Information](#43232-set-the-personal-information)
+
+4.3.2.3.3. [View the Assigned Exam Calendar](#43233-view-the-exam-calendar)
+
+4.3.2.3.4. [View the Announcements](#43234-view-the-announcements)
+
+4.3.2.3.5. [View the Personal Information](#43235-view-the-personal-information)
+
+4.3.2.4. [Department Chair, Dean, and Rector Use Cases](#4324-department-chair,-dean,-and-rector-use-cases)
+
+4.3.2.4.1. [Login to the System](#43241-login-to-the-system)
+
+4.3.2.4.2. [Set the Personal Information](#43242-set-the-personal-information)
+
+4.3.2.4.3. [View the Exam Calendar Specifically](#43243-view-the-exam-calendar-specifically)
+
+4.3.2.4.4. [View the Announcements](#43244-view-the-announcements)
+
+4.3.2.4.5. [View the Personal Information](#43245-view-the-personal-information)
+
+4.3.2.5. [Main User Use Case](#4325-main-user-use-case)
+
+4.3.2.5.1. [Login to the System](#43251-login-to-the-system)
+
+4.3.2.5.2. [Set the Personal Information](#43252-set-the-personal-information)
+
+4.3.2.5.3. [View the Whole Exam Calendar](#43253-view-the-whole-exam-calendar)
+
+4.3.2.5.4. [View the Announcements](#43254-view-the-announcements)
+
+4.3.2.5.5. [View the Personal Information](#43255-view-the-personal-information)
+
+4.3.2.5.6. [Give Authorizations to Any User](#43256-give-authorizations-to-any-user)
+
+4.3.2.5.7. [Start the Exam Proctor and Class Assignment System](#43257-start-the-exam-proctor-and-class-assignment-system)
+
+4.3.3. [Non-functional Requirements](#33-non-functional-requirements)
