@@ -24,7 +24,7 @@
 
 4. [SOFTWARE REQUIREMENTS SPECIFICATION](#4-software-requirements-specification)
 
-4.1. [INTRODUCTION](#41-introduction)
+4.1. [Introduction](#41-introduction)
 
 4.1.1. [Purpose](#411-purpose)
 
@@ -34,7 +34,7 @@
 
 4.1.4. [Overview of Document](#414-overview-of-document)
 
-4.2. [OVERALL DESCRIPTION](#42-overall-description)
+4.2. [Overall Description](#42-overall-description)
 
 4.2.1. [System Environment](#421-system-environment)
 
@@ -62,7 +62,7 @@
 
 4.2.4.1. [Development Methodology](#4241-development-methodology)
 
-4.3. [REQUIREMENT SPECIFICATION](#43-requirement-specification)
+4.3. [Requirement Specification](#43-requirement-specification)
 
 4.3.1. [External Interface Requirements](#431-external-interface-requirements)
  
@@ -149,3 +149,59 @@
 4.3.2.5.7. [Start the Exam Proctor and Class Assignment System](#43257-start-the-exam-proctor-and-class-assignment-system)
 
 4.3.3. [Non-functional Requirements](#33-non-functional-requirements)
+
+5.[SOFTWARE DESIGN DESCRIPTION](#5-software-design-description)
+
+5.1. [Introduction](#51-introduction)
+
+5.1.1. [Purpose](#511-purpose)
+
+5.1.2. [Scope of Project](#512-scope-of-project)
+
+5.1.3. [Glossary](#513-glossary)
+
+5.1.4. [Overview of Document](#514-overview-of-document)
+
+5.1.5. [Motivation](#515-motivation)
+
+5.2. [Deployment Diagram](2#-deployment-diagram)
+
+5.2.1. [Client](#521-client)
+
+5.2.2. [Server](#522-server)
+
+5.2.3. [MsSQL](#523-mssql)
+
+5.2.4. [ASP.NET](#524-Asp.net)
+
+5.2.5. [C#](#525-c#)
+
+5.2.6. [HTML CSS JS](#526-html-css-js)
+
+5.3. [System Architecture](#53-system-architecture)
+
+5.3.1. [Architectural Design](#531-architectural-design)
+
+5.3.1.1. [User](#5311-user)
+
+5.3.1.2. [Student](#5312-student)
+
+5.3.1.3. [Teacher](#5313-teacher)
+
+5.4. [Database Design](#54-database-design)
+
+5.4.1. [Tables](#541-tables)
+
+5.4.2. [Database Diagram](#542-database-diagram)
+
+5.4.3. [ER Diagram](#543-er-diagram)
+
+5.4.4. [UML Class Diagram](#544-uml-class-diagram)
+
+5.5. [Interface Design](#55-interface-design)
+
+6. [CONCLUSION](#6-conclusion)
+
+7. [ACKNOWLEDGEMENT](#7-acknowledgement)
+
+8. [REFERENCES](#8-references)
