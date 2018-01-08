@@ -278,3 +278,16 @@ In summary, there are many researches and projects about usable timetable schedu
 
 * SQL (Standard Query Language): The query language which is used for retrieving data in tables.
 
+# **4. SOFTWARE REQUIREMENTS SPECIFICATION**
+
+## **4.1. Introduction**
+
+### **4.1.1. Purpose**
+
+The purpose of this document is to represent the Exam Proctor and Class Assignment System. This document explains the system's software requirements of the project. The purpose of this system is distributing exams performed at an educational organization to the classes correctly by arranging suitable proctors. The main goal of this project is to prevent overlaps and conflicts between any exam dates, classrooms, and supervisor at the exam. This document includes use case diagrams and initial step by step description. Also, this document explains how users and stakeholders interact with this system in detail.
+
+### **4.1.2. Scope of Project**
+
+In many colleges, in the exam assignment process, some errors may occur like overlaps and conflict between exam dates, classes and even proctors. This causes waste of time and stress before the exams. To solve this problem, the proctor and class assignment system is necessary to provide efficient systems for college. The aim of this project is to develop a system that distributes exams, classes, and proctors without conflicts and overlaps which we and many students need in real life. The stakeholder is GES TELEKOM. This project will use a database of a college which includes tables of users, courses, classes, etc. The table of users has an important attribute which shows the type of users because not all users reach the same pages. The system will ask authorization to reach the certain function. This system also considers users'(student, teacher, assistant...) security so users will log in the system with their TC ID numbers but they can only access to their personal accounts with the password which is assigned to their GSM numbers or emails. When users reach to their personal page, they can view exam calendar which courses they are related; lessons are taken by students and given by teachers. Students can only view the exams but teachers can also make changes to the exam date, exam time and exam place. This project aims to prevent exam assignment mistakes when performed manually.
+
+
