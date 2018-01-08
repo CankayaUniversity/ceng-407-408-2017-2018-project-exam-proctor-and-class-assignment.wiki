@@ -290,4 +290,55 @@ The purpose of this document is to represent the Exam Proctor and Class Assignme
 
 In many colleges, in the exam assignment process, some errors may occur like overlaps and conflict between exam dates, classes and even proctors. This causes waste of time and stress before the exams. To solve this problem, the proctor and class assignment system is necessary to provide efficient systems for college. The aim of this project is to develop a system that distributes exams, classes, and proctors without conflicts and overlaps which we and many students need in real life. The stakeholder is GES TELEKOM. This project will use a database of a college which includes tables of users, courses, classes, etc. The table of users has an important attribute which shows the type of users because not all users reach the same pages. The system will ask authorization to reach the certain function. This system also considers users'(student, teacher, assistant...) security so users will log in the system with their TC ID numbers but they can only access to their personal accounts with the password which is assigned to their GSM numbers or emails. When users reach to their personal page, they can view exam calendar which courses they are related; lessons are taken by students and given by teachers. Students can only view the exams but teachers can also make changes to the exam date, exam time and exam place. This project aims to prevent exam assignment mistakes when performed manually.
 
+### **4.1.3. Glossary**
+
+| TERM  | DEFINITION |
+| ------------- | ------------- |
+| Student  | The user who wants to view the own exam calendar.  |
+| Teacher  | The user who wants to create the exams date with a minimum overlap.  |
+| Assistant | The user who wants to learn the assigned exams.  |
+| Admin or Main User| People who start the Exam Proctor and Class Assignment System and give authorizations to any users.  |
+| Department Chair  | The user who wants to view the whole exams calendar of own department.  |
+| Dean  | The user who wants to view the whole exams calendar of own faculty.  |
+| Rector  | The user who wants to view the whole exams calendar of the university.  |
+
+### **4.1.4. Overview of Document**
+
+This document has three main parts. The first part, “Introduction” explains purpose, scope, and glossary of this project in general. The second part, “Overall Description” shows system environment and functional requirements with use case diagrams. In the last part, “Requirement Specification” there is the more detailed explanation of requirements, non-functional requirements with use cases and interfaces.
+
+## **4.2. Overall Description**
+
+The following part of the project involves the overall description of the Exam Proctor and Class Assignment Project. It elaborates on a system environment of the project as a use case diagram, all functional requirements of the eight users of the project, user characteristics, and product perspective.
+
+### **4.2.1. System Environment**
+
+![](https://ibb.co/ePwA96)
+
+_**Figure 1:**_ System Environment
+
+### **4.2.2. Functional Requirements Specification**
+
+Exam Proctor and Class Assignment System has 7 users which are the student, teacher, assistant, department chair, dean, rector and the main user.
+
+#### **4.2.2.0. General Use Case about Login**
+
+The login page is used as a common page for all users in this system. 
+
+**Initial Step-by-Step Description:**
+
+**1.** When a user enters to the system, s/he sees the login page.
+
+**2.** The user can enter the system with her/his TC id and random password is sent to her/his telephone number by the system for the first entry.
+
+**3.** The system also sent a random security code to the user for each entry.
+
+**3.1.** The user may enter the security code 3 times wrong. 
+
+**3.2.** There are 3 minutes to write one security code.
+
+**3.2.1.** If the user does not write the correct code, there is an email choice to send the code.
+
+**3.2.2.** If the user does not write the correct code 3 times in 3 minutes for each, the user will be on the blacklist. 
+
+**3.3.** If all inputted information is true, the user can enter the Exam Proctor and Class Assignment System.
 
