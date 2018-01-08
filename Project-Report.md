@@ -256,4 +256,25 @@ Problems are handled by examination timetabling and course timetabling procedure
 
 In summary, there are many researches and projects about usable timetable scheduling with using complex algorithms and programming. Our researched focused on the most understandable and adaptable programs to achieve our goals and desired outcomes.  
 
+# **3. SOLUTIONS**
+
+## **3.1. Technologies Will Be Used**
+
+* Microsoft Visual Studio: The IDE which is developed by Microsoft, it will be used for the web environment.
+
+* C# Programming Language: The programming language that will be used for implementing codes.
+
+* JavaScript: The programming language that will be using for implementing actions such as a timer in the popup.
+
+* AJAX (Asynchronous JavaScript and XML):  Non- synchronously, it allows web pages to be updated by exchanging data with a web server. 
+
+* .NET Framework: A platform for programming that will be used with C# for the web platform. 
+
+* HTML (Hyper Text Markup Language): A markup language which is used for designing of web pages. 
+
+* CSS (Cascading Style Sheets): A language describes how HTML elements will be displayed on the screen.
+
+* MS SQL Management Studio: The database management tool which is an integrated environment for conducting any SQL infrastructure.
+
+* SQL (Standard Query Language): The query language which is used for retrieving data in tables.
 
