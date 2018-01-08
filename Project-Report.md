@@ -150,7 +150,7 @@
 
 4.3.3. [Non-functional Requirements](#33-non-functional-requirements)
 
-5.[SOFTWARE DESIGN DESCRIPTION](#5-software-design-description)
+5. [SOFTWARE DESIGN DESCRIPTION](#5-software-design-description)
 
 5.1. [Introduction](#51-introduction)
 
@@ -205,3 +205,12 @@
 7. [ACKNOWLEDGEMENT](#7-acknowledgement)
 
 8. [REFERENCES](#8-references)
+
+**Abstract**
+
+The key problem of all schools and universities is scheduling of classes and exams. Many lecturers face problems when they try to arrange their exam schedule. Also, students may have overlaps in exam dates or exam time. With this project; we aim to develop a system which can distribute exams performed at an educational organization to the classes by arranging suitable proctors. Preventing overlaps and conflicts between any exam dates, classrooms and proctors of the exam is the main goal of this project. The system does not provide manual intervention so that overlaps and conflicts will not occur.
+
+_**Keywords**_
+
+Exam, School, Proctor, Exam Assignment, Class Assignment, Proctor Assignment, School System, University
+
