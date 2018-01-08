@@ -206,6 +206,7 @@
 
 8. [REFERENCES](#8-references)
 
+
 **Abstract**
 
 The key problem of all schools and universities is scheduling of classes and exams. Many lecturers face problems when they try to arrange their exam schedule. Also, students may have overlaps in exam dates or exam time. With this project; we aim to develop a system which can distribute exams performed at an educational organization to the classes by arranging suitable proctors. Preventing overlaps and conflicts between any exam dates, classrooms and proctors of the exam is the main goal of this project. The system does not provide manual intervention so that overlaps and conflicts will not occur.
@@ -213,4 +214,24 @@ The key problem of all schools and universities is scheduling of classes and exa
 _**Keywords**_
 
 Exam, School, Proctor, Exam Assignment, Class Assignment, Proctor Assignment, School System, University
+
+**Özet**
+
+Okullarda ve üniversitelerde, sınıfları ve sınavları programlamak başlıca problemlerden biridir. Pekçok öğretmen sınav programlarını ayarlamaya çalışırken problemlerle karşılaşıyor. Aynı zamanda öğrenciler sınav tarihleri ve sınav zamanlarının çakışmasıyla karşılaşabilirler. Bu proje ile biz eğitim kurumlarında sınavları sınıflara uygun öğretmenlere göre dağıtan bir sistem geliştirmeyi amaçladık.Bu projenin asıl amacı sınav günlerindeki, sınav yerlerindeki ve sınava atanan gözetmenler arasındaki çakışmayı önlemektir. Bu sistem manüel bir müdahele gerektirmediği için çakışmalar meydana gelmeyecektir.
+
+_**Anahtar Kelimeler**_
+
+Sınav, Okul, Sınav Gözetmeni, Sınav Dağıtımı, Sınıf Dağıtımı, Gözetmen Dağıtımı, Okul Sistemi, Üniversite 
+
+# **1. INTRODUCTION**
+
+Nowadays, a procedure of distributing exams and proctors by time or class is done manually. However, this method takes more time than needed and it can cause conflicts in terms of exam dates and classes. People who organize the exam dates and time need to make the exam calendar again and it causes waste of time. Also, students, especially double-major students, face with the conflicts of exam places and time. There are several web applications to solve this problem but they are still not enough to handle all conflicts. This leads to making chaos in exam weeks so it decreases motivation of students and proctors.
+
+ ## **1.1. Problem Statements**
+
+There are few systems which can make basic exam tables but they do not let lecturers choose the exam day, start time and assistant. In addition, existing systems do not make enough interaction with lecturers and have not system security. Also, even students get the exam calendar; there can occur some changes like exam place or time. This situation negatively affects the productivity of lecturers and students.
+
+## **1.2. Solution Statements**
+
+As a solution to problems that we mentioned, Exam Proctor and Class Assignment System aim to make people show less effort but much more productivity. The system interacts with lecturers who request an exam and have high-security such as in every important step, the system asks for a confirmation code.
 
