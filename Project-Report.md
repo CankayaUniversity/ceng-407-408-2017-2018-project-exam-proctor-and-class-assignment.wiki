@@ -560,7 +560,7 @@ A chair of a department faculty can be able to login to the system, view the who
 
 **8.** There are some options under exam calendar to print out the exam calendar of the faculty.
 
-#### **4.2.2.6. Rector**
+#### **4.2.2.6. Rector Use Case**
 
 **Use Case:**
 
@@ -598,7 +598,7 @@ A rector can be able to login to the system, view the whole exam calendar of the
 
 **8.** There are some options under exam calendar to print out the exam calendar of the faculty.
 
-#### **4.2.2.7. Admin or Main User**
+#### **4.2.2.7. Admin or Main User Use Case**
 
 **Use Case:**
 
