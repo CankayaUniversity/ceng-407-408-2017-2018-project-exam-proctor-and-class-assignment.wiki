@@ -342,3 +342,308 @@ The login page is used as a common page for all users in this system.
 
 **3.3.** If all inputted information is true, the user can enter the Exam Proctor and Class Assignment System.
 
+#### **4.2.2.1. Student Use Case**
+
+**Use Case:**
+* Login to the system
+* View the exam calendar
+* Set the personal information
+* View the taken courses
+* View the announcements
+* View the personal information
+
+**Diagram:**
+
+![](https://image.ibb.co/fvFJaG/student.jpg)
+
+_**Figure 2:**_ Student Use Case
+
+**Brief Description:** 
+
+A student can be able to login to the system, view his/her exam calendar and announcements. In addition, the student shall be able to set, update and view the personal information and view the taken courses.
+
+**Initial Step-by-Step Description:**
+
+**1.** When a student enters to the system, s/he views the login page.
+
+**2.** Student can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
+
+**3.** In Settings part, the student can change her/his password.
+
+**4.** In Settings part, the student can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
+
+**5.** Student can view exam calendar of the courses which s/he takes in the semester in gridview. 
+
+**6.** Student can sort the exams, which are in gridview, by properties such as course code, course name, date of the exam etc.
+
+**7.** In exam calendar, there are course code, course name, exam’s date, class, time, duration, additional notes. For these additional notes, there is alert. When the student clicks the alert link, this course’s notes will be opened as the popup.
+
+**8.** There are some options under exam calendar to print out the calendar.
+
+**9.** The student can view courses that s/he takes in the semester with course name, course code and lecturer of the course.
+
+**10.** The student can view announcements on her/his main page.
+
+**11.** In Setting part, the student can choose “I want to be notified” choice to get to be notified when the teacher assigns an exam on a certain day in the system.
+
+#### **4.2.2.2. Teacher Use Case**
+
+**Use Case:**
+
+* Login to the system.
+* View the exam calendar
+* Set the personal information
+* View the given courses
+* View the announcements
+* View the personal information
+* Make an announcement
+* Request for an exam
+* Cancel the request for an exam
+
+**Diagram:**
+
+![](https://image.ibb.co/kFsjzb/teacher.jpg)
+
+_**Figure 3:**_ Teacher Use Case
+
+**Brief Description:**
+
+A teacher can be able to login to the system, view the own exam calendar and announcements. In addition, the teacher shall be able to set and view the personal information and view the taken courses. Also, the teacher can be able to make an announcement for the courses given by him/her. An exam request can be done by the teacher.
+
+**Initial Step-by-Step Description:**
+
+**1.** The teacher can log in to the system.
+
+**2.** He/she will be able to view the exam schedule and announcements on his / her page.
+
+**3.** In Settings part, the teacher can choose how to receive messages and how many days before s/he wants to be informed about coming exams which s/he gives as a course by GSM or Email.(Default: GSM, 7 days ago)
+
+**4.** He/she will be able to change the password from the settings section.
+
+**5.** The teacher will be able to choose to take alert how many days in advance. At the same time, he/she can choose to take with Email or GSM. (default: GSM, 7 days in advance)
+
+**6.** He/she will be able to view his/her personal information in the about section. (Name, surname, department, faculty, title, address, telephone, email and picture)
+
+**7.** He/she will be able to view courses which are given by him/her.
+
+**8.** He/she can view his/her own exam calendar.
+
+**9.** The parts that can be seen in the exam schedule; the code of the course, the name of the course, the date of the exam, the class, the duration of the exam, the time of the examination, approval status, the examiner supervisor in the exam.
+
+**10.** The teacher is able to sort the exams which are in the gridview control according to certain characteristics. (course name, course code, exam date etc.)
+
+**11.** When teacher requests for an exam; the name of the examination, which department’s, which classroom, daytime interval, time interval, supervisor assistant preference, class type, student absence information can be entered.
+
+**12.** After teacher clicks on the request button, a pop-up which includes “You requested XXX exam’s time period in between DD-MM-YYYY and DD-MM-YYYY. Do you confirm your request?” will be opened on the screen.
+
+**13.** When the exam is approved, the teacher will receive a confirmation message such as “In DD-MM-YYYY at XX:XX you have XXX’s exam, do you confirm it?” 
+
+**14.** When teacher confirms the confirmation message, the exam is set on the exam calendar. If the teacher does not, the teacher should make a new request.
+
+#### **4.2.2.3. Assistant Use Case**
+
+**Use Case:** 
+
+* Login to the system
+* View the exam calendar
+* Set the personal information
+* View the announcements
+* View the personal information
+* View the assigned exams
+
+**Diagram:**
+
+![](https://image.ibb.co/erS6Cw/assistant.jpg)
+
+_**Figure 4:**_ Assistant Use Case
+
+**Brief Description:**
+
+An assistant can be able to login to the system, view the own exam calendar and announcements. In addition, the assistant shall be able to set and view the personal information and view the assigned exams.
+
+**Initial Step-by-Step Description:**
+
+**1.** Assistant can login into the system.
+
+**2.** Assistant can view the calendar for exam and announcements.
+
+**3.** Assistant can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
+
+**4.** In Settings part, the assistant can change her/his password.
+
+**5.** In Settings part, the assistant can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
+
+**6.** The assistant will be able to get his own exam schedule.
+
+**7.** Course code, course name, exam date, exam class, exam duration, exam hour, exam notes and assistant of the exam can be seen in the exam schedule.
+
+**8.** Assistant can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+
+**9.** When the exam is approved, the assistant will be informed by the system via Email or GSM. 
+
+**10.** In Setting part, if assistant wants to be notified when the teacher assigns an exam for this assistant in a certain day in the system, s/he can choose “I want to be notified” choice to get to be notified in that moment.
+
+
+#### **4.2.2.4. Department Chair Use Case**
+
+**Use Case:**
+
+* Login to the system
+* View the exam calendar
+* Set the personal information
+* View the announcements
+* View the personal information
+
+**Diagram:** 
+
+![](https://image.ibb.co/emyPzb/department_chair.jpg)
+
+_**Figure 5:**_ Department Chair Use Case
+
+**Brief Description:**
+
+A department chair can be able to login to the system, view the whole exam calendar of his/her department and announcements. In addition, the department chair shall be able to set and view the personal information. If s/he also gives courses, s/he has teacher abilities.
+
+**Initial Step-by-Step Description:**
+
+**1.** Department chair can login into the system.
+
+**2.** Department chair can view the calendar for exam and announcements.
+
+**3.** Department chair can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
+
+**4.** In Settings part, department chair can change her/his password.
+
+**5.** In Settings part, department chair can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
+
+**6.** In exam calendar, department chair can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
+
+**7.** Department chair can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+
+**8.** There are some options under exam calendar to print out the exam calendar of the department.
+
+#### **4.2.2.5. Dean Use Case**
+
+**Use Case:**
+
+* Login to the system
+* View the exam calendar
+* Set the personal information
+* View the announcements
+* View the personal information
+
+**Diagram:**
+
+![](https://image.ibb.co/jvODsw/Dean.jpg)
+
+_**Figure 6:**_ Dean Use Case
+
+**Brief Description:**
+
+A chair of a department faculty can be able to login to the system, view the whole exam calendar of his/her faculty and announcements. In addition, the chair of the faculty shall be able to set and view the personal information. If s/he also gives courses, s/he has teacher abilities.
+
+**Initial Step-by-Step Description:**
+
+**1.** Dean can login into the system.
+
+**2.** Dean can view the calendar for exam and announcements.
+
+**3.** Dean can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
+
+**4.** In Settings part, the dean can change her/his password.
+
+**5.** In Settings part, chair of the faculty can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
+
+**6.** In exam calendar, chair of the faculty can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
+
+**7.** Dean can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+
+**8.** There are some options under exam calendar to print out the exam calendar of the faculty.
+
+#### **4.2.2.6. Rector**
+
+**Use Case:**
+
+* Login to the system
+* View the exam calendar
+* Set the personal information
+* View the announcements
+* View the personal information
+
+**Diagram:**
+
+![](https://image.ibb.co/fxyeXw/rector.jpg)
+
+_**Figure 7:**_ Rector Use Case
+
+**Brief Description:**
+
+A rector can be able to login to the system, view the whole exam calendar of the university and announcements. In addition, the rector shall be able to set and view the personal information. If s/he also gives courses, s/he has teacher abilities.
+
+**Initial Step-by-Step Description:**
+
+**1.** Rector can login into the system.
+
+**2.** In the main page, rector can view the calendar of exam and announcements.
+
+**3.** Rector can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
+
+**4.** In Settings part, rector can change her/his password
+
+**5.** In Settings part, chair of the department can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
+
+**6.** In exam calendar, rector can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes.
+
+**7.**  Rector can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+
+**8.** There are some options under exam calendar to print out the exam calendar of the faculty.
+
+#### **4.2.2.7. Admin or Main User**
+
+**Use Case:**
+
+* Login to the system
+* View the exam calendar
+* Set the personal information
+* View the announcements
+* View the personal information
+* Give authorizations to any user
+* Start the Exam Proctor and Class Assignment System
+
+**Diagram:**
+
+![](https://image.ibb.co/iybcKb/admin.jpg)
+
+_**Figure 8:**_ Admin Use Case
+
+**Brief Description:**
+
+The main user can be able to login to the system, view the whole exam calendar of the university and announcements. In addition, the main user shall be able to set and view the personal information. The main user starts the system or distribution of exams and can be able to give authorizations to any user s/he wants.
+
+**Initial Step-by-Step Description:**
+
+**1.** Admin can log in to the system.
+
+**2.** Admin can view the exam schedule and announcements.
+
+**3.** In Settings part, admin can change her/his password.
+
+**4.** Admin can view personal information in the about part (Name, surname, department, faculty, title, address, telephone, email ve picture)
+
+**5.** There are some options under exam calendar to print out the exam calendar of all exams in college.
+
+**6.** Admin will be able to view course code, the name of course, date, class, duration, time, supervisor teacher, notes in the exam schedule.
+
+**7.** Admin can sort the exams, which are in gridview, by some properties such as course name, course code, exam date etc.
+
+**8.** Admin will make start the exam distribution system.
+
+**8.1.** At the end of each day, the admin will create the exam schedule for the exams that were requested on that day.
+
+**9.** The admin will be able to authorize the requested person.
+
+**9.1.** Admin will enter the TC number of the person whom he wants to authorize. When he/she click the give authorization named button, he/she will get through his/her phone a random password and the name of the person he/she wants to authorize.
+
+**9.2.** When the password is entered correctly by the admin, he/she will be given the authority he wants.
+
+**9.3.** When admin enters her/his password incorrectly for 3 times, s/he will be not able to access the authorization part for 1 hour.
