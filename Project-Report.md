@@ -312,7 +312,7 @@ The following part of the project involves the overall description of the Exam P
 
 ### **4.2.1. System Environment**
 
-![](https://ibb.co/ePwA96)
+![](https://image.ibb.co/d1R9mm/general_use_case.jpg)
 
 _**Figure 1:**_ System Environment
 
@@ -354,7 +354,7 @@ The login page is used as a common page for all users in this system.
 
 **Diagram:**
 
-![](https://image.ibb.co/fvFJaG/student.jpg)
+![]https://image.ibb.co/fih5cR/student.jpg)
 
 _**Figure 2:**_ Student Use Case
 
