@@ -229,7 +229,7 @@ Nowadays, a process of distributing exams and proctors by time or class is perfo
 
  ## **1.1. Problem Statements**
 
-There are few systems which can make basic exam tables but they do not let lecturers choose the exam day, start time and assistant. In addition, existing systems do not make enough interaction with lecturers and have not system security. Also, even students get the exam calendar; there can occur some changes like exam place or time. This situation negatively affects the productivity of lecturers and students.
+There are few systems which can make basic exam tables but they do not let lecturers choose the exam day, start time and assistant. In addition, existing systems do not make enough interaction with lecturers and have not system security. Also when  students get the exam calendar; there can occur some changes about exam place or time. This situation negatively affects the productivity of lecturers and students.
 
 ## **1.2. Solution Statements**
 
@@ -1125,6 +1125,7 @@ Some significant non-functional requirements for the Exam Proctor and Class Assi
 
 
 ### **5.1.1. Purpose**
+
 
 The purpose of this document is to represent the design of Exam Proctor and Class Assignment System. The detailed description of software design of the system is explained with diagrammatic representations. The purpose of this system is to distribute exams performed at an educational organization to the classes correctly by arranging suitable proctors. The main goal of this project is to prevent overlaps and conflicts between any exam dates, classrooms, and proctor at the exam. This software design document includes deployment diagram, system architecture, scrum meeting simulation, database design, and motivation of the project. 
 
