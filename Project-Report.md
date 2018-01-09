@@ -354,7 +354,7 @@ The login page is used as a common page for all users in this system.
 
 **Diagram:**
 
-![]https://image.ibb.co/fih5cR/student.jpg)
+![](https://image.ibb.co/fih5cR/student.jpg)
 
 _**Figure 2:**_ Student Use Case
 
@@ -1120,7 +1120,9 @@ Some significant non-functional requirements for the Exam Proctor and Class Assi
 
 # **5.SOFTWARE DESIGN DESCRIPTION**
 
+
 ## **5.1. Introduction**
+
 
 ### **5.1.1. Purpose**
 
