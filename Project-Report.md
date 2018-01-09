@@ -1117,15 +1117,11 @@ Some significant non-functional requirements for the Exam Proctor and Class Assi
 | Usability  | 1. If the written information on the login page is wrong, there will be an error message. 2. If the necessary information is not written, there will be an error message.  |
 | Portability  | Exam Proctor and Class Assignment System is produced by using Visual Studio, C#, and ASP.Net. The system can be transported to mobile.  |
 
-
 # **5.SOFTWARE DESIGN DESCRIPTION**
-
 
 ## **5.1. Introduction**
 
-
 ### **5.1.1. Purpose**
-
 
 The purpose of this document is to represent the design of Exam Proctor and Class Assignment System. The detailed description of software design of the system is explained with diagrammatic representations. The purpose of this system is to distribute exams performed at an educational organization to the classes correctly by arranging suitable proctors. The main goal of this project is to prevent overlaps and conflicts between any exam dates, classrooms, and proctor at the exam. This software design document includes deployment diagram, system architecture, scrum meeting simulation, database design, and motivation of the project. 
 
