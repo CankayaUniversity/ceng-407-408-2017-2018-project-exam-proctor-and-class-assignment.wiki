@@ -225,7 +225,7 @@ Sınav, Okul, Sınav Gözetmeni, Sınav Dağıtımı, Sınıf Dağıtımı, Göz
 
 # **1. INTRODUCTION**
 
-Nowadays, a procedure of distributing exams and proctors by time or class is done manually. However, this method takes more time than needed and it can cause conflicts in terms of exam dates and classes. People who organize the exam dates and time need to make the exam calendar again and it causes waste of time. Also, students, especially double-major students, face with the conflicts of exam places and time. There are several web applications to solve this problem but they are still not enough to handle all conflicts. This leads to making chaos in exam weeks so it decreases motivation of students and proctors.
+Nowadays, a process of distributing exams and proctors by time or class is performed manually. However, this method takes more time than needed and it can cause many conflicts in terms of exam dates and classes. People who organize the exam dates and time need to make the exam calendar again and it causes waste of time. Also, students, especially double-major students, face with the conflicts of exam places and time. There are several web applications to solve this problem but they are still not enough to handle all conflicts. This leads to create a chaos in exam weeks so it decreases motivation of students and proctors.
 
  ## **1.1. Problem Statements**
 
@@ -233,7 +233,7 @@ There are few systems which can make basic exam tables but they do not let lectu
 
 ## **1.2. Solution Statements**
 
-As a solution to problems that we mentioned, Exam Proctor and Class Assignment System aim to make people show less effort but much more productivity. The system interacts with lecturers who request an exam and have high-security such as in every important step, the system asks for a confirmation code.
+As a solution to the problems that we mentioned, Exam Proctor and Class Assignment System aims to make people put less effort and increase their productivity. The system interacts with lecturers who request an exam and have high-security as in every important step, it asks for a confirmation code.
 
 # **2. LITERATURE SEARCH**
 
