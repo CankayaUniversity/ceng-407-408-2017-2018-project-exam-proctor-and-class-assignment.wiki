@@ -16,6 +16,8 @@ DENİZ ÇIKIŞ & ELİF KOÇ & BAŞAK ERGİN
 * Literature Review
 * Software Requirements Specification
 * Software Design Document
+* Project Report
+* Project Presentation
 
 
 
