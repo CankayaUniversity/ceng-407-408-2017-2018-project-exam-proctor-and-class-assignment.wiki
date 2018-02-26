@@ -19,7 +19,7 @@ DENİZ ÇIKIŞ & ELİF KOÇ & BAŞAK ERGİN
 * Project Report
 * Project Presentation
 
-* [Project Work Plan](https://docs.google.com/spreadsheets/d/1AXLIsNlMdzF3A6RqvDj5gYVP-bfYFJsbuHC-L9amPmA/edit#gid=1903372578)
+* [Project Work Plan](https://drive.google.com/open?id=1O4ST-BKkkG0C0aULi1pyThu3b1MLH2rGE3yeXXIXBDk)
 
 
 
