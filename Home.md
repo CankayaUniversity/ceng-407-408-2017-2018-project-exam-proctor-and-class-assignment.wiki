@@ -18,6 +18,7 @@ DENİZ ÇIKIŞ & ELİF KOÇ & BAŞAK ERGİN
 * Software Design Document
 * Project Report
 * Project Presentation
+[Project Work Plan](https://docs.google.com/spreadsheets/d/1AXLIsNlMdzF3A6RqvDj5gYVP-bfYFJsbuHC-L9amPmA/edit#gid=1903372578)
 
 
 
