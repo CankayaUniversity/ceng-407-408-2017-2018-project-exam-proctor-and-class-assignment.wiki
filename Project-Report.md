@@ -312,7 +312,7 @@ The following part of the project involves the overall description of the Exam P
 
 ### **4.2.1. System Environment**
 
-![](https://image.ibb.co/d1R9mm/general_use_case.jpg)
+![](https://image.ibb.co/dXmp2n/newsystemusecase.jpg)
 
 _**Figure 1:**_ System Environment
 
