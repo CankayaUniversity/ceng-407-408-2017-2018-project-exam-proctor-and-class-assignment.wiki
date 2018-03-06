@@ -37,11 +37,11 @@
 
 4. [DATABASE DESIGN](#4-database-design)
 
-4.1.[Exam Database 1](#41-exam-database-1)
+4.1. [Exam Database 1](#41-exam-database-1)
 
 4.1.1. [Tables](#411-tables)
 
-4.2.[Exam Database 2](#42-exam-database-2)
+4.2. [Exam Database 2](#42-exam-database-2)
 
 4.2.1. [Tables](#412-tables)
 
@@ -275,7 +275,7 @@ _**Flow of Events:**_
 
 # **4. DATABASE DESIGN**
 
-## **4.1. Exam Database 1 **
+## **4.1. Exam Database 1**
 
 ### **4.1.1. Tables**
 
@@ -429,7 +429,7 @@ _**Flow of Events:**_
 
 **TABLE 13: CALENDAR**
 
-## **4.2. Exam Database 2 **
+## **4.2. Exam Database 2**
 
 ### **4.2.1. Tables**
 
