@@ -37,13 +37,19 @@
 
 4. [DATABASE DESIGN](#4-database-design)
 
-4.1. [Tables](#41-tables)
+4.1.[Exam Database 1](#41-exam-database-1)
 
-4.2. [Database Diagram](#42-database-diagram)
+4.1.1. [Tables](#411-tables)
 
-4.3. [ER Diagram](#43-er-diagram)
+4.2.[Exam Database 2](#42-exam-database-2)
 
-4.4. [UML Class Diagram](#44-uml-class-diagram)
+4.2.1. [Tables](#412-tables)
+
+4.3. [Database Diagram](#43-database-diagram)
+
+4.4. [ER Diagram](#44-er-diagram)
+
+4.5. [UML Class Diagram](#45-uml-class-diagram)
 
 5. [INTERFACE DESIGN](#5-interface-design)
 
@@ -269,9 +275,11 @@ _**Flow of Events:**_
 
 # **4. DATABASE DESIGN**
 
-## **4.1. Tables**
+## **4.1. Exam Database 1 **
 
-### **4.1.1. Announcement Table**
+### **4.1.1. Tables**
+
+#### **4.1.1.1. Announcement Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
 | announcementId (PK)  | int  |   |
@@ -282,7 +290,7 @@ _**Flow of Events:**_
 
 **TABLE 1: ANNOUNCEMENT**
 
-### **4.1.2. Class Table**
+### **4.1.1.2. Class Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
 | classId (PK)  | int  |   |
@@ -293,7 +301,7 @@ _**Flow of Events:**_
 
 **TABLE 2: CLASS**
 
-### **4.1.3. Class Type Table**
+### **4.1.1.3. Class Type Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
 | classTypeId (PK)  | int  |   |
@@ -301,7 +309,7 @@ _**Flow of Events:**_
 
 **TABLE 3: CLASS TYPE**
 
-### **4.1.4. Course Table**
+### **4.1.1.4. Course Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
 | courseId (PK)  | int  |   |
@@ -314,7 +322,7 @@ _**Flow of Events:**_
 
 **TABLE 4: COURSE**
 
-### **4.1.5. Department Table**
+### **4.1.1.5. Department Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
 | departmentId (PK)  | int  |   |
@@ -323,7 +331,7 @@ _**Flow of Events:**_
 
 **TABLE 5: DEPARTMENT**
 
-### **4.1.6. Exam Table**
+### **4.1.1.6. Exam Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
 | examId (PK)  | int  |   |
@@ -337,7 +345,7 @@ _**Flow of Events:**_
 
 **TABLE 6: EXAM**
 
-### **4.1.7. Reference Table**
+### **4.1.1.7. Reference Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
 | referenceDoubleIndexId (PK)  | int  |   |
@@ -346,7 +354,7 @@ _**Flow of Events:**_
 
 **TABLE 7: REFERENCE**
 
-### **4.1.8. User Table**
+### **4.1.1.8. User Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
 | userId (PK)  | int  |   |
@@ -371,10 +379,11 @@ _**Flow of Events:**_
 | userApprovalDay | int  |  |
 | userApprovalTime | varchar  | 10 |
 | userIsInformedChecked | bit  |  |
+| usernewPassword | nvarchar | 7 |
 
 **TABLE 8: USER**
 
-### **4.1.9. User Course Table**
+### **4.1.1.9. User Course Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
 | userCourseId (PK)  | int  |   |
@@ -384,7 +393,7 @@ _**Flow of Events:**_
 
 **TABLE 9: USERCOURSE**
 
-### **4.1.10. User Type Table**
+### **4.1.1.10. User Type Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
 | userTypeId (PK)  | int  |   |
@@ -392,7 +401,7 @@ _**Flow of Events:**_
 
 **TABLE 10: USERTYPE**
 
-### **4.1.11. Faculty Table**
+### **4.1.1.11. Faculty Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
 | facultyId (PK)  | int  |   |
@@ -400,7 +409,7 @@ _**Flow of Events:**_
 
 **TABLE 11: FACULTY**
 
-### **4.1.12. Is Double Table**
+### **4.1.1.12. Is Double Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
 | isDoubleId (PK)  | int  |   |
@@ -410,7 +419,32 @@ _**Flow of Events:**_
 
 **TABLE 12: ISDOUBLE**
 
-## **4.2. Database Diagram**
+### **4.1.1.13. Calendar Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| calendarId(PK)  | int  |   |
+| calendarName | nvarchar | 150 |
+| calendarStart | datetime |   |
+| calendarEnd | datetime|   |
+
+**TABLE 13: CALENDAR**
+
+## **4.2. Exam Database 2 **
+
+### **4.2.1. Tables**
+
+#### **4.2.1.1. Image Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| Id (PK)  | int  |   |
+| userPhoto  | nvarchar  | 500 |
+| userPhotoSize | int |   |
+| userImageData | varbinary | MAX  |
+| userForeignId (FK)  | nvarchar | 11 |
+
+**TABLE 1: IMAGE**
+
+## **4.3. Database Diagram**
 
 ![](https://image.ibb.co/kHhtqR/db.png)
 
@@ -418,7 +452,7 @@ _**Figure 3:**_ Database Diagram
 The database diagram is required to specify the primary and foreign keys in the database tables.
 
 
-## **4.3. ER Diagram**
+## **4.4. ER Diagram**
 
 ![](http://image.ibb.co/cNomjw/diagram_3.png)
 
@@ -426,7 +460,7 @@ _**Figure 4:**_ ER Diagram
 
 ER diagram shows the database tables in the system and the relationships between them. There are twelve tables in the system. These are announcement, class, class type, course, department, exam, reference, user, user-course, user type, faculty and isdouble. Attributes of the tables can be seen in the diagram. The types of relationships between tables are shown in the diagram
 
-## **4.4. UML Class Diagram**
+## **4.5. UML Class Diagram**
 
 ![](http://image.ibb.co/mov2Uw/Exam_4.png)
 
