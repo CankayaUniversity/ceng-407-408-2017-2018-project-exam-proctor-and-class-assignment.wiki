@@ -35,6 +35,8 @@
 
 3.1.3. [Teacher](#313-teacher)
 
+3.2. [Work Plan](#32-work-plan)
+
 4. [DATABASE DESIGN](#4-database-design)
 
 4.1. [Exam Database 1](#41-exam-database-1)
@@ -271,7 +273,9 @@ _**Flow of Events:**_
 
 **3.** An exam has the class capacity, type, exam duration, assigned assistant, exam subject, exam starting time.
 
+## **3.2. Work Plan**
 
+![](https://image.ibb.co/msrHtS/1_vert.jpg)
 
 # **4. DATABASE DESIGN**
 
