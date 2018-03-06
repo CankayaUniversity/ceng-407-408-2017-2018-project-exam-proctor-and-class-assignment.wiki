@@ -426,6 +426,7 @@ _**Flow of Events:**_
 | calendarName | nvarchar | 150 |
 | calendarStart | datetime |   |
 | calendarEnd | datetime|   |
+| userId(FK) | nvarchar | 11  |
 
 **TABLE 13: CALENDAR**
 
