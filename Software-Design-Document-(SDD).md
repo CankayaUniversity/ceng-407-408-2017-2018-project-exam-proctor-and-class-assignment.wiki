@@ -277,6 +277,10 @@ _**Flow of Events:**_
 
 ![](https://image.ibb.co/msrHtS/1_vert.jpg)
 
+_**Figure 3:**_  Work Plan
+
+The workload schedule of the project can be seen in gantt chart in figure 3. In each day of the month, it be able to seem that the workload will be done by who. Workload description's detailed explanation also can be found. There are times worked together on the task. The time periods in which different tasks are performed are the majority.
+
 # **4. DATABASE DESIGN**
 
 ## **4.1. Exam Database 1**
