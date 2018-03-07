@@ -73,7 +73,7 @@ In system’s requirement specification document, how system would behave and it
 | Sprint  | The time required to complete a specific job and be ready for review is called sprint.  |
 | Database | Location of all users’ information.  |
 | GUI | Graphical User Interface  |
-| Iterative development  | Iterative development is an approach in which overall life cycle of the software formed of several iterations to building software.  |
+| Iterative Development  | Iterative development is an approach in which overall life cycle of the software formed of several iterations to building software.  |
 
  ## **1.4. Overview of Document**
 This document has 6 sections. First one is introduction section which includes purpose, scope, glossary, overview of document and motivation of the project. The second one is deployment diagram. By using this diagram hardware parts of the system can be seen. The third one is that system's architecture. The fourth section is that scrum meeting simulation. The fifth section is database design which includes database tables, tables' attributes, attribute types and their sizes. The last section is references.
