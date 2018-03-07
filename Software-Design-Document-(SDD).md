@@ -467,7 +467,7 @@ _**Figure 4:**_ ER Diagram of Exam Database 1
 
 _**Figure 5:**_ ER Diagram of Exam Database 2
 
-ER diagram shows the database tables in the system and the relationships between them. There are twelve tables in the system. These are announcement, class, class type, course, department, exam, reference, user, user-course, user type, faculty and isdouble. Attributes of the tables can be seen in the diagram. The types of relationships between tables are shown in the diagram
+ER diagrams show the database tables in the system and the relationships between them. There are tables in the system. These are announcement, class, class type, course, calendar, department, exam, reference, user, user-course, user type, faculty, isdouble and also image . Attributes of the tables can be seen in the diagrams. The types of relationships between tables are shown in the diagram
 
 ## **4.5. UML Class Diagram**
 
