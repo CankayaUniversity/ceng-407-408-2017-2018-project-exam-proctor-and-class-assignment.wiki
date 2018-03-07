@@ -87,7 +87,7 @@ The interfaces of the pages that can be accessed by users with different authori
 
 ![](https://image.ibb.co/gv2ucn/iterate_UP.gif)
 
-_**Figure 1:**_ Scrum System Architecture[1]
+_**Figure 1:**_ Iterative Development System Architecture[1]
 
 # **2. DEPLOYMENT DIAGRAM**
 The purpose of the deployment diagram is to explain the working principles of Exam Proctor and Class Assignment System of the website. The main 3 submodules of the system:
@@ -543,7 +543,7 @@ _**Figure 13:**_ Password Settings Page - Second Part
 
 # **6. REFERENCES**
 
-[1] Gaddam, K. (n.d.). Creating a Scrum Team Project in Visual Studio 2012 using Visual Studio Scrum 2.0 process. Retrieved December 23, 2017, from https://www.codeproject.com/Articles/432074/Creating-a-Scrum-Team-Project-in-Visual-Studio
+[1] (n.d.). Retrieved March 07, 2018, from http://www.upedu.org/references/bestprac/im_bp1.htm
 
 [2] CENG382, Çankaya University - Webonline, Murat SARAN Lecture Notes
 
