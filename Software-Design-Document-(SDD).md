@@ -85,7 +85,7 @@ Scrum, the agile project management methodology has motivated us to support prod
 
 The interfaces of the pages that can be accessed by users with different authorities are designed. System’s architecture is composed. Deployment diagram and Entity relationship diagram are illustrated in this SDD document.
 
-![](https://image.ibb.co/gGLXH6/SCRUM.png)
+![](https://image.ibb.co/gv2ucn/iterate_UP.gif)
 
 _**Figure 1:**_ Scrum System Architecture[1]
 
