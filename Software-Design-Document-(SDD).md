@@ -441,11 +441,11 @@ _**Flow of Events:**_
 #### **4.2.1.1. Image Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| Id (PK)  | int  |   |
-| userPhoto  | nvarchar  | 500 |
+| imageId (PK)  | int  |   |
+| userPhoto  | nvarchar  | 400 |
 | userPhotoSize | int |   |
 | userImageData | varbinary | MAX  |
-| userForeignId (FK)  | nvarchar | 11 |
+| userReferenceId (FK)  | varchar | 11 |
 
 **TABLE 1: IMAGE**
 
@@ -459,9 +459,13 @@ The database diagram is required to specify the primary and foreign keys in the 
 
 ## **4.4. ER Diagram**
 
-![](http://image.ibb.co/cNomjw/diagram_3.png)
+![](https://image.ibb.co/kuKFyS/mydiagram.jpg)
 
-_**Figure 4:**_ ER Diagram
+_**Figure 4:**_ ER Diagram of Exam Database 1
+
+![](https://image.ibb.co/npaKsn/database2_7.png)
+
+_**Figure 5:**_ ER Diagram of Exam Database 2
 
 ER diagram shows the database tables in the system and the relationships between them. There are twelve tables in the system. These are announcement, class, class type, course, department, exam, reference, user, user-course, user type, faculty and isdouble. Attributes of the tables can be seen in the diagram. The types of relationships between tables are shown in the diagram
 
@@ -469,7 +473,7 @@ ER diagram shows the database tables in the system and the relationships between
 
 ![](http://image.ibb.co/mov2Uw/Exam_4.png)
 
-_**Figure 5:**_ UML CLASS Diagram
+_**Figure 6:**_ UML CLASS Diagram
 
 **-Login():** User can login into the system.
 
@@ -500,41 +504,41 @@ In this section, forms pages that user will use in the system are given in modul
 
 ![](http://image.ibb.co/gMoacG/loginpage.jpg)
 
-_**Figure 6:**_ Login Page
+_**Figure 7:**_ Login Page
 
 After login page, user has to enter confirmation code correct in Login Access page to access his or her home page. Confirmation code is sent to user’s GSM by system.
 
 ![](http://image.ibb.co/gWpRjw/page2.jpg)
 
-_**Figure 7:**_ Login Access Page - First Part
+_**Figure 8:**_ Login Access Page - First Part
 
 ![](http://image.ibb.co/jpwTxG/page3.jpg)
 
-_**Figure 8:**_ Login Access Page - Second Part
+_**Figure 9:**_ Login Access Page - Second Part
 
 After login into system and access to homepage, user can change his or her contact information in Contact Information Settings.
 
 ![](http://image.ibb.co/cnx1HG/page4.jpg)
 
-_**Figure 9:**_ Contact Information Page
+_**Figure 10:**_ Contact Information Page
 
 User can change his or her exam notification settings in Notification Settings. 
 
 ![](http://image.ibb.co/c043Wb/page5.jpg)
 
-_**Figure 10:**_ Notification Settings Page
+_**Figure 11:**_ Notification Settings Page
 
 User can change his or her password in Password Settings.
 
 ![](http://image.ibb.co/bY4gHG/page6.jpg)
 
-_**Figure 11:**_ Password Settings Page
+_**Figure 12:**_ Password Settings Page
 
 User has to enter confirmation code correct in popup box to change his or her password.
 
 ![](http://image.ibb.co/gpE3Wb/sonsayfa.jpg)
 
-_**Figure 12:**_ Password Settings Page - Second Part
+_**Figure 13:**_ Password Settings Page - Second Part
 
 
 # **6. REFERENCES**
