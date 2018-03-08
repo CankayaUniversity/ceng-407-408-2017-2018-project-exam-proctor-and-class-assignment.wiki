@@ -513,11 +513,11 @@ _**Figure 7:**_ Login Page
 
 After login page, user has to enter confirmation code correct in Login Access page to access his or her home page. Confirmation code is sent to user’s GSM by system.
 
-![](http://image.ibb.co/gWpRjw/page2.jpg)
+![](https://image.ibb.co/nzkonn/sendmsg.jpg)
 
 _**Figure 8:**_ Login Access Page - First Part
 
-![](http://image.ibb.co/jpwTxG/page3.jpg)
+![](https://preview.ibb.co/ceJ8nn/sendmsg2.jpg)
 
 _**Figure 9:**_ Login Access Page - Second Part
 
