@@ -11,7 +11,7 @@
 
 1.5. [Motivation](#15-motivation)
 
-2. [DEPLOYMENT DIAGRAM](2#-deployment-diagram)
+2. [DEPLOYMENT DIAGRAM](#2-deployment-diagram)
 
 2.1. [Client](#21-client)
 
