@@ -507,7 +507,7 @@ _**Figure 6:**_ UML CLASS Diagram
 
 In this section, forms pages that user will use in the system are given in modules and objects basically to show main functionality of pages. Design of form pages will be developed in next stages of the project.
 
-![](http://image.ibb.co/gMoacG/loginpage.jpg)
+![](https://preview.ibb.co/e8rdnn/login.jpg)
 
 _**Figure 7:**_ Login Page
 
