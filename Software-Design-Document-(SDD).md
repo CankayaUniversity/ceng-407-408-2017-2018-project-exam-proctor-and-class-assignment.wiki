@@ -543,7 +543,7 @@ User has to enter confirmation code correct in popup box to change his or her pa
 
 ![](https://preview.ibb.co/i4FtL7/changephoto.png)
 
-_**Figure 13:**_ Password Settings Page - Second Part
+_**Figure 13:**_ Change Photo Page 
 
 
 # **6. REFERENCES**
