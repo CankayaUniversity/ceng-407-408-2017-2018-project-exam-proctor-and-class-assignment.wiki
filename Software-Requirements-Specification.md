@@ -549,7 +549,7 @@ The main sequential functions of student-side of the system are shown in below t
 | Pre-Condition: | Access the settings page |
 | Basic Path: | Student opens the settings page |
 | Alternative Path: | None |
-| Post-Condition: | Student can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself |
+| Post-Condition: | Student can be able to change the approval situation about the platform where the random security code comes, password, alert attribute of the system and photo for herself/himself |
 | Exception Paths: | The attempt may be abandoned at anytime |
 | Other: | As a default for approval situation is chosen as GSM, and a default value of an alert attribute is alerting the student 7 days before the exam. |
 
@@ -597,9 +597,9 @@ The main sequential functions of student-side of the system are shown in below t
 | --- | --- |
 | Use Case Name: | View the Personal Information |
 | Xref: | Section 2.2.1, Student Use Case |
-| Trigger: | Click on the Information button |
+| Trigger: | Visit the home page |
 | Pre-Condition: | Login to the system |
-| Basic Path: | Student clicks the Information button on the main page of the website |
+| Basic Path: | Student can view at the left side of home page of the website |
 | Alternative Path: | None |
 | Post-Condition: | Student can be able to view her/his personal information |
 | Exception Paths: | None |
@@ -629,7 +629,7 @@ The main sequential functions of teacher-side of the system are shown in below t
 | Pre-Condition: | Access the settings page |
 | Basic Path: | Teacher opens the settings page |
 | Alternative Path: | None |
-| Post-Condition: | Teacher can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself |
+| Post-Condition: | Teacher can be able to change the approval situation about the platform where the random security code comes, password, alert attribute of the system and photo for herself/himself |
 | Exception Paths: | The attempt may be abandoned at anytime |
 | Other: | As a default for approval situation is chosen as GSM, and default value of alert attribute is alerting the student 7 days before the exam |
 
@@ -677,9 +677,9 @@ The main sequential functions of teacher-side of the system are shown in below t
 | --- | --- |
 | Use Case Name: | View the Personal Information |
 | Xref: | Section 2.2.2, Teacher Use Case |
-| Trigger: | Click on the Information button |
+| Trigger: | Visit the home page |
 | Pre-Condition: | Login to the system |
-| Basic Path: | Teacher clicks the Information button on the main page of the website |
+| Basic Path: | Teacher can view at the left side of home page of the website |
 | Alternative Path: | None |
 | Post-Condition: | Teacher can be able to view her/his personal information |
 | Exception Paths: | None |
@@ -735,7 +735,7 @@ The main sequential functions of assistant-side of the system are shown in below
 | Pre-Condition: | Access the settings page |
 | Basic Path: | Assistant opens the settings page |
 | Alternative Path: | None |
-| Post-Condition: | Assistant can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself |
+| Post-Condition: | Assistant can be able to change the approval situation about the platform where the random security code comes, password, alert attribute of the system and photo for herself/himself |
 | Exception Paths: | The attempt may be abandoned at anytime |
 | Other: | As a default for approval situation is chosen as GSM, and a default value of an alert attribute is alerting the student 7 days before the exam. |
 
@@ -770,9 +770,9 @@ The main sequential functions of assistant-side of the system are shown in below
 | --- | --- |
 | Use Case Name: | View the Personal Information |
 | Xref: | Section 2.2.3, Assistant Use Case |
-| Trigger: | Click on the Information button |
+| Trigger: | Visit the home page |
 | Pre-Condition: | Login to the system |
-| Basic Path: | Assistant clicks the About button on the main page of the website |
+| Basic Path: | Assistant can view at the left side of home page of the website |
 | Alternative Path: | None |
 | Post-Condition: | Assistant can be able to view her/his personal information |
 | Exception Paths: | None |
@@ -802,7 +802,7 @@ The main sequential functions of the chair of the department, chair of the facul
 | Pre-Condition: | Access the settings page |
 | Basic Path: | User opens the settings page |
 | Alternative Path: | None |
-| Post-Condition: | User can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself |
+| Post-Condition: | User can be able to change the approval situation about the platform where the random security code comes, password, alert attribute of the system and for herself/himself |
 | Exception Paths: | The attempt may be abandoned at anytime |
 | Other: | As a default for approval situation is chosen as GSM, and a default value of an alert attribute is alerting the student 7 days before the exam. |
 
@@ -837,9 +837,9 @@ The main sequential functions of the chair of the department, chair of the facul
 | --- | --- |
 | Use Case Name: | View the Personal Information |
 | Xref: |Section 2.2.4, Department Chair Use Case , Section 2.2.5, Dean Use Case ,Section 2.2.6, Rector Use Case |
-| Trigger: | Click on the Information button |
+| Trigger: | Visit the home page  |
 | Pre-Condition: | Login to the system |
-| Basic Path: | User clicks the About button on the main page of the website |
+| Basic Path: | User can view at the left side of home page of the website |
 | Alternative Path: | None |
 | Post-Condition: | User can be able to view her/his personal information|
 | Exception Paths: | None |
@@ -869,7 +869,7 @@ The main sequential functions of the main user-side of the system are shown in b
 | Pre-Condition: | Access the settings page |
 | Basic Path: | Main user opens the settings page |
 | Alternative Path: | None |
-| Post-Condition: | Main user can be able to change password |
+| Post-Condition: | Main user can be able to change password and photo |
 | Exception Paths: | The attempt may be abandoned at anytime |
 | Other: | None |
 
@@ -904,9 +904,9 @@ The main sequential functions of the main user-side of the system are shown in b
 | --- | --- |
 | Use Case Name: | View the Personal Information |
 | Xref: | Section 2.2.7, Main User Use Case |
-| Trigger: | Click on the Information button |
+| Trigger: | Visit the home page |
 | Pre-Condition: | Login to the system |
-| Basic Path: | Main user clicks the About button on the main page of the website |
+| Basic Path: | Main user can view at the left side of home page of the website |
 | Alternative Path: | None |
 | Post-Condition: | Main user can be able to view her/his personal information |
 | Exception Paths: | None |
