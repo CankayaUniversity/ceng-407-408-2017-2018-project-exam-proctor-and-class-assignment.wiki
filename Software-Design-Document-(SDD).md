@@ -187,7 +187,7 @@ _**Name:**_ Set the personal information()
 
 _**Pre-condition:**_ Access the settings page
 
-_**Post-condition:**_ User can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself
+_**Post-condition:**_ User can be able to change the approval situation about the platform where the random security code comes, password, alert attribute of the system and photo for herself/himself
 
 _**Exception Path:**_ The attempt may be abandoned at anytime
 
@@ -201,6 +201,7 @@ _**Flow of Events:**_
 
 **4.** After clicking Password Settings button, the user can change his/her own password. When user wants to change the password, a confirmation code is sent and popup screen is opened on the website. By approving the confirmation code truly, the password is changed successfully.
 
+**5.** After clicking Change Photo button, the user can change his/her own photo. If format of the photo is available, user can save the photo.
 
 
 ### **3.1.2. Student**
@@ -368,7 +369,7 @@ The workload schedule of the project can be seen in gantt chart in Figure 3. In 
 | userId (PK)  | int  |   |
 | userName  | nvarchar  | 30 |
 | userSurname | nvarchar  | 30 |
-| userTcID | varchar  | 11  |
+| userTcID | bigint |  |
 | userStudentNo  | int  |   |
 | userEmail  | nvarchar  |  30 |
 | userPassword  | varchar  | 50  |
