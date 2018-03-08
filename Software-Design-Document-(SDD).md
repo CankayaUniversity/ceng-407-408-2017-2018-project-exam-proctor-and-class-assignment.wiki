@@ -523,25 +523,25 @@ _**Figure 9:**_ Login Access Page - Second Part
 
 After login into system and access to homepage, user can change his or her contact information in Contact Information Settings.
 
-![](http://image.ibb.co/cnx1HG/page4.jpg)
+![](https://image.ibb.co/inM007/contactinfo.png)
 
 _**Figure 10:**_ Contact Information Page
 
 User can change his or her exam notification settings in Notification Settings. 
 
-![](http://image.ibb.co/c043Wb/page5.jpg)
+![](https://preview.ibb.co/cwjnf7/notification.png)
 
 _**Figure 11:**_ Notification Settings Page
 
 User can change his or her password in Password Settings.
 
-![](http://image.ibb.co/bY4gHG/page6.jpg)
+![](https://image.ibb.co/f3O2DS/change_Password.png)
 
 _**Figure 12:**_ Password Settings Page
 
 User has to enter confirmation code correct in popup box to change his or her password.
 
-![](http://image.ibb.co/gpE3Wb/sonsayfa.jpg)
+![](https://preview.ibb.co/i4FtL7/changephoto.png)
 
 _**Figure 13:**_ Password Settings Page - Second Part
 
