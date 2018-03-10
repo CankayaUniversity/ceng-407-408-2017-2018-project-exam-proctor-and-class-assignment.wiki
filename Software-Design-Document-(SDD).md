@@ -129,7 +129,7 @@ _**Name:**_ All Users: Student, Teacher, Assistant, Department Chair, Dean, Rect
 
 _**Type:**_ Web Page
 
-_**Description:**_ User should login to the system to reach the personal home page. The user can enter the system with her/his TC id and random password sent her/his telephone number by the system for the first entry. The system also sends a random security code to the user for each entry. The user can view announcements on her/his main page. In the main page, user’s personal information is seen in the middle of the screen. At top of the main page, there is a header navigation that includes Settings and Exam Calendar buttons. When the user clicks Settings button, settings page is divided into 3 parts; contact information settings, notification settings, and password settings. After clicking Contact Information Settings button, the user can add or delete a new GSM or e-mail address. There is a Save button which saves the chosen information to the database. After clicking Notification Settings button, the user can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago). After clicking Password Settings button, the user can change his/her own password. When user wants to change the password, a confirmation code is sent and popup screen is opened on the website. By approving the confirmation code truly, the password is changed successfully. When clicking Exam Calendar button, an exam calendar can be seen. Below the calendar, there are 2 buttons which are export in pdf, and export in the word. 
+_**Description:**_ User should login to the system to reach the personal home page. The user can enter the system with her/his TC id and random password sent her/his telephone number by the system for the first entry. The system also sends a random security code to the user for each entry. The user can view announcements on her/his main page. In the main page, user’s personal information is seen in the middle of the screen. At top of the main page, there is a header navigation that includes Settings and Exam Calendar buttons. When the user clicks Settings button, settings page is divided into 4 parts; contact information settings, notification settings, password settings and change photo. After clicking Contact Information Settings button, the user can add or delete a new GSM or e-mail address. There is a Save button which saves the chosen information to the database. After clicking Notification Settings button, the user can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago). After clicking Password Settings button, the user can change his/her own password. When user wants to change the password, a confirmation code is sent and popup screen is opened on the website. By approving the confirmation code truly, the password is changed successfully. After clicking Change Photo buttons, user can change the photo if the photo format is correct (.jpg, .png etc.)When clicking Exam Calendar button, an exam calendar can be seen. Below the calendar, there are 2 buttons which are export in pdf, and export in the word. 
 
 _**Operations:**_ 
 
@@ -179,7 +179,7 @@ _**Exception Path:**_ None
 
 _**Flow of Events:**_ 
 
-When user logins to the system, her/his personal information can be seen in the middle of the website.
+When user logins to the system, her/his personal information can be seen at the left side of the website.
 
 
 
