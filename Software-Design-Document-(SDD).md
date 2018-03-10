@@ -455,7 +455,7 @@ The workload schedule of the project can be seen in gantt chart in Figure 3. In 
 
 ## **4.3. Database Diagram**
 
-![](https://preview.ibb.co/jP85iS/dbDesign.png)
+![](https://image.ibb.co/hXkCiS/dbDesign.png)
 
 _**Figure 3:**_ Database Diagram
 The database diagram is required to specify the primary and foreign keys in the database tables.
@@ -475,7 +475,7 @@ ER diagrams show the database tables in the system and the relationships between
 
 ## **4.5. UML Class Diagram**
 
-![](http://image.ibb.co/mov2Uw/Exam_4.png)
+![](https://preview.ibb.co/c2Q1cn/UML_Diagram.png)
 
 _**Figure 6:**_ UML CLASS Diagram
 
