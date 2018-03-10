@@ -70,7 +70,6 @@ In system’s requirement specification document, how system would behave and it
 | TERM  | DEFINITION |
 | ------------- | ------------- |
 | SDD  | Software Design Document  |
-| Sprint  | The time required to complete a specific job and be ready for review is called sprint.  |
 | Database | Location of all users’ information.  |
 | GUI | Graphical User Interface  |
 | Iterative Development  | Iterative development is an approach in which overall life cycle of the software formed of several iterations to building software.  |
