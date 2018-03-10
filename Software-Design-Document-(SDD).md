@@ -435,7 +435,7 @@ The workload schedule of the project can be seen in gantt chart in Figure 3. In 
 | calendarName | nvarchar | 150 |
 | calendarStart | datetime |   |
 | calendarEnd | datetime|   |
-| userId(FK) | nvarchar | 11  |
+| userId(FK) | bigint |   |
 
 **TABLE 13: CALENDAR**
 
@@ -450,7 +450,7 @@ The workload schedule of the project can be seen in gantt chart in Figure 3. In 
 | userPhoto  | nvarchar  | 400 |
 | userPhotoSize | int |   |
 | userImageData | varbinary | MAX  |
-| userReferenceId (FK)  | varchar | 11 |
+| userReferenceId (FK)  | bigint |   |
 
 **TABLE 1: IMAGE**
 
