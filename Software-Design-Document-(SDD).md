@@ -452,7 +452,7 @@ The workload schedule of the project can be seen in gantt chart in Figure 3. In 
 | userImageData | varbinary | MAX  |
 | userReferenceId (FK)  | bigint |   |
 
-**TABLE 1: IMAGE**
+**TABLE 14: IMAGE**
 
 ## **4.3. Database Diagram**
 
