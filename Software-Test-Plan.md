@@ -12,7 +12,7 @@
 
 2. [FEATURES TO BE TESTED](#2-features-to-be-tested)
 
-2.1. [Graphical User Interface (GUI)](#21-graphical-user-interface-`gui`)
+2.1. [Graphical User Interface (GUI)](#21-graphical-user-interface-(gui))
 
 3. [ITEM PASS/FAIL CRITERIA](#3-item-pass/fail-criteria)
 
@@ -37,6 +37,12 @@
 7.1.1.1. [Login Button(GUI.LOGIN_BTN)](#7111-login-button(gui.login_btn))
 
 
+
+8. [TEST CASES](#8-test-cases)
+
+9. [DETAILED TEST CASES](#9-detailed-test-cases)
+
+9.1. [GUI.LOGIN_BTN](#91-gui.login_btn)
 
 
 # **1. INTRODUCTION**
@@ -176,7 +182,7 @@ Admin or main user can start the system by selecting “Start System” button.
 #### **7.1.3.2. Create Exam Calendar Button(GUI.CREEX _BTN)**
 Admin can make an exam calendar (by teachers’ chosen properties) for all users by selecting “Create Exam Calendar” button.
 
-# **8.TEST CASES**
+# **8. TEST CASES**
 ![](https://image.ibb.co/iH9eYS/2.jpg)
 ![](https://image.ibb.co/jDhzYS/3.jpg)
 ![](https://image.ibb.co/g8CYtS/4.jpg)
@@ -190,7 +196,7 @@ Admin can make an exam calendar (by teachers’ chosen properties) for all users
 ![](https://preview.ibb.co/jNeUYS/12.jpg)
 ![](https://preview.ibb.co/mBDZ07/13.jpg)
 
-# **9.DETAILED TEST CASES**
+# **9. DETAILED TEST CASES**
 ## **9.1. GUI.LOGIN_BTN**
 ![](https://image.ibb.co/j5gySn/14.jpg)
 
