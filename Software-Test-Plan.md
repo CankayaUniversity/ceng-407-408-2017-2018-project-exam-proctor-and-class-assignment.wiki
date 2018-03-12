@@ -12,7 +12,7 @@
 
 2. [FEATURES TO BE TESTED](#2-features-to-be-tested)
 
-2.1. [Graphical User Interface (GUI)](#21-graphical-user-interface-(gui))
+2.1. [Graphical User Interface](#21-graphical-user-interface)
 
 3. [ITEM PASS/FAIL CRITERIA](#3-item-pass/fail-criteria)
 
@@ -63,7 +63,7 @@
 # **2. FEATURES TO BE TESTED**
 This section contains a list and brief explanations of all main features to be tested.  At the end of this document, there will be a Test Design Specification added for each main feature.
 
-## **2.1. Graphical User Interface (GUI)**
+## **2.1. Graphical User Interface**
 In GUI part of the project, users will view same type of pages with different authorization by their user type. Test of functions of GUI components which are used in the project like textboxes, buttons, dropdown lists and etc. are included in GUI part.
 
 # **3. ITEM PASS/FAIL CRITERIA**
