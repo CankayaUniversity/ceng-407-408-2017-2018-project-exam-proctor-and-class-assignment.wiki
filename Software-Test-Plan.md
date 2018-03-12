@@ -12,7 +12,7 @@
 
 2. [FEATURES TO BE TESTED](#2-features-to-be-tested)
 
-2.1. [Graphical User Interface(GUI)](#21-graphical-user-interface(GUI))
+2.1. [Graphical User Interface (GUI)](#21-graphical-user-interface-(gui))
 
 3. [ITEM PASS/FAIL CRITERIA](#3-item-pass/fail-criteria)
 
@@ -32,9 +32,9 @@
 
 7.1. [Graphical User Interface](#71-graphical-user-interface)
 
-7.1.1. [Sub Features To Be Tested For All User Types](#711-sub-features-to-be-tested-for-all-user-types)
+7.1.1. [Subfeatures to be tested for all user types](#711-subfeatures-to-be-tested-for-all-user-types)
 
-7.1.1.1. [Login Button (GUI.LOGIN_BTN)](#7111-login-button-(gui.login_btn))
+7.1.1.1. [Login Button(GUI.LOGIN_BTN)](#7111-login-button(gui.login_btn))
 
 
 
@@ -82,15 +82,15 @@ In GUI part of the project, users will view same type of pages with different au
 | SCOPE: Scope is defined in our documentation | Medium | Medium | For review all over the project duration makes an ordered list. |
 | Delayed Test Depending on New Issues | Medium | Medium | If new defects are discovered, the defect management procedure is in place to provide a resolution |
 
-# **5.TEST APPROACH**
+# **5. TEST APPROACH**
 Iterative development methodology is used in the system so at the end of each iteration, the requirements which are analyzed will be delivered to team members and will be tested. We get iterations of software product so tests for scheduled functionality will be composed.
 
-# **6.REFERENCES**
+# **6. REFERENCES**
 **[1]** Exam Proctor and Class Assignment System SRS, Available:” https://github.com/CankayaUniversity/ceng-407-408-project-exam-proctor-and-class-assignment/wiki/Software-Requirements-Specification(SRS)”
 
 **[2]** Exam Proctor and Class Assignment System SDD, Available:” https://github.com/CankayaUniversity/ceng-407-408-project-exam-proctor-and-class-assignment/wiki/Software-Design-Document-(SDD)”
 
-# **7.TEST DESIGN SPECIFICATION**
+# **7. TEST DESIGN SPECIFICATION**
 ## **7.1. Graphical User Interface**
 ### **7.1.1. Subfeatures to be tested for all user types**
 #### **7.1.1.1. Login Button(GUI.LOGIN_BTN)**
