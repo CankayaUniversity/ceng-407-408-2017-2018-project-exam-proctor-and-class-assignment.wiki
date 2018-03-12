@@ -141,7 +141,7 @@ Admin can make an exam calendar (by teachers’ chosen properties) for all users
 
 # **9.DETAILED TEST CASES**
 ## **9.1. GUI.LOGIN_BTN**
-
+![](https://image.ibb.co/iH9eYS/2.jpg)
 ## **9.2. GUI.PSENDCODE_BTN**
 
 ## **9.3. GUI.ACT_BTN**
