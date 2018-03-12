@@ -32,6 +32,9 @@
 
 7.1. [Graphical User Interface](#71-graphical-user-interface)
 
+7.1.1. [Sub Features To Be Tested For All User Types](#711-sub-features-to-be-tested-for-all-user-types)
+
+7.1.1.1. [Login Button (GUI.LOGIN_BTN)](#7111-login-button-(gui.login_btn))
 
 
 
