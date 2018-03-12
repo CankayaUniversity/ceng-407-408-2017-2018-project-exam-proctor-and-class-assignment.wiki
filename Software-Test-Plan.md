@@ -12,7 +12,7 @@
 
 2. [FEATURES TO BE TESTED](#2-features-to-be-tested)
 
-2.1. [Graphical User Interface (GUI)](#21-graphical-user-interface-(gui))
+2.1. [Graphical User Interface (GUI)](#21-graphical-user-interface-`gui`)
 
 3. [ITEM PASS/FAIL CRITERIA](#3-item-pass/fail-criteria)
 
