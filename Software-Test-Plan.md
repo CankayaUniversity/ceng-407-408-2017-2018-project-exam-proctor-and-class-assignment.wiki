@@ -142,6 +142,14 @@ Admin can make an exam calendar (by teachers’ chosen properties) for all users
 ![](https://image.ibb.co/jDhzYS/3.jpg)
 ![](https://image.ibb.co/g8CYtS/4.jpg)
 ![](https://preview.ibb.co/kntOtS/5.jpg)
+![](https://image.ibb.co/nr757n/6.jpg)
+![](https://preview.ibb.co/b0ydSn/7.jpg)
+![](https://preview.ibb.co/mziZ07/8.jpg)
+![](https://preview.ibb.co/nMNu07/9.jpg)
+![](https://preview.ibb.co/d87SL7/10.jpg)
+![](https://preview.ibb.co/bEwbDS/11.jpg)
+![](https://preview.ibb.co/jNeUYS/12.jpg)
+![](https://preview.ibb.co/mBDZ07/13.jpg)
 
 # **9.DETAILED TEST CASES**
 ## **9.1. GUI.LOGIN_BTN**
