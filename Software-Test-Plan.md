@@ -153,55 +153,82 @@ Admin can make an exam calendar (by teachers’ chosen properties) for all users
 
 # **9.DETAILED TEST CASES**
 ## **9.1. GUI.LOGIN_BTN**
+![](https://image.ibb.co/j5gySn/14.jpg)
 
 ## **9.2. GUI.PSENDCODE_BTN**
+![](https://preview.ibb.co/cnQKYS/15.jpg)
 
 ## **9.3. GUI.ACT_BTN**
+![](https://preview.ibb.co/ihaKYS/16.jpg)
 
 ## **9.4. GUI.ESENDCODE_BTN**
+![](https://preview.ibb.co/nyXzYS/17.jpg)
 
 ## **9.5. GUI.DAY_BTN**
+![](https://preview.ibb.co/mtxoSn/18.jpg)
 
 ## **9.6. GUI.WEEK_BTN**
+![](https://preview.ibb.co/k6xNnn/19.jpg)
 
 ## **9.7. GUI.MONTH_BTN**
+![](https://preview.ibb.co/iOdHL7/20.jpg)
 
 ## **9.8. GUI.PDF_BTN**
+![](https://preview.ibb.co/k62zYS/21.jpg)
 
 ## **9.9. GUI.EXCEL_BTN**
+![](https://preview.ibb.co/nj6F7n/22.jpg)
 
 ## **9.10. GUI.FPDELETE_BTN**
+![](https://preview.ibb.co/dRerf7/23.jpg)
 
 ## **9.11. GUI.SPDELETE_BTN**
+![](https://preview.ibb.co/faA8Sn/24.jpg)
 
 ## **9.12. GUI.FEDELETE_BTN**
+![](https://preview.ibb.co/faKP07/25.jpg)
 
 ## **9.13. GUI.SEDELETE_BTN**
+![](https://preview.ibb.co/kUUP07/26.jpg)
 
 ## **9.14. GUI.CISAVE_BTN**
+![](https://preview.ibb.co/iJcNnn/27.jpg)
 
 ## **9.15. GUI.NSSAVE_BTN**
+![](https://preview.ibb.co/iR7cL7/28.jpg)
 
 ## **9.16. GUI.PCONTROL_BTN**
+![](https://preview.ibb.co/gdzeYS/29.jpg)
 
 ## **9.17. GUI.PSOK_BTN**
+![](https://preview.ibb.co/gSNcL7/30.jpg)
 
 ## **9.18. GUI.PSCANCEL_BTN**
+![](https://preview.ibb.co/cGp2nn/31.jpg)
 
 ## **9.19. GUI.PSAVE_BTN**
+![](https://preview.ibb.co/fr0gf7/32.jpg)
 
 ## **9.20. GUI.PHCHOOSE_BTN**
+![](https://preview.ibb.co/huXitS/33.jpg)
 
 ## **9.21. GUI.PHUPLOAD_BTN**
+![](https://preview.ibb.co/g23Z07/34.jpg)
 
 ## **9.22. GUI.REQEXAM_BTN**
+![](https://preview.ibb.co/iCmySn/35.jpg)
 
 ## **9.23. GUI.CANEXAM_BTN**
+![](https://preview.ibb.co/mTWXnn/36.jpg)
 
 ## **9.24. GUI.ANN_BTN**
+![](https://preview.ibb.co/gMRbDS/37.jpg)
 
 ## **9.25. GUI.SORT_BTN**
+![](https://preview.ibb.co/gWX57n/38.jpg)
 
 ## **9.26. GUI.STARTSYS_BTN**
+![](https://preview.ibb.co/eNuJSn/39.jpg)
 
 ## **9.27. GUI.CREEX _BTN**
+![](https://preview.ibb.co/dJsitS/40.jpg)
