@@ -138,10 +138,14 @@ Admin or main user can start the system by selecting “Start System” button.
 Admin can make an exam calendar (by teachers’ chosen properties) for all users by selecting “Create Exam Calendar” button.
 
 # **8.TEST CASES**
+![](https://image.ibb.co/iH9eYS/2.jpg)
+![](https://image.ibb.co/jDhzYS/3.jpg)
+![](https://image.ibb.co/g8CYtS/4.jpg)
+![](https://preview.ibb.co/kntOtS/5.jpg)
 
 # **9.DETAILED TEST CASES**
 ## **9.1. GUI.LOGIN_BTN**
-![](https://image.ibb.co/iH9eYS/2.jpg)
+
 ## **9.2. GUI.PSENDCODE_BTN**
 
 ## **9.3. GUI.ACT_BTN**
