@@ -1,5 +1,41 @@
 ## TABLE OF CONTENTS
 
+1. [INTRODUCTION](#1-introduction)
+
+1.1. [Version Control](#11-version-control)
+
+1.2. [Overview](#12-overview)
+
+1.3. [Scope](#13-scope)
+
+1.4. [Terminology](#14-terminology)
+
+2. [FEATURES TO BE TESTED](#2-features-to-be-tested)
+
+2.1. [Graphical User Interface(GUI)](#21-graphical-user-interface(GUI))
+
+3. [ITEM PASS/FAIL CRITERIA](#3-item-pass/fail-criteria)
+
+3.1. [Exit Criteria](#31-exit-criteria)
+
+3.2. [Suspension Criteria](#32-suspension-criteria)
+
+3.3. [Resumption Criteria](#33-resumption-criteria)
+
+4. [RISKS](#4-risks)
+
+5. [TEST APPROACH](#5-test-approach)
+
+6. [REFERENCES](#6-references)
+
+7. [TEST DESIGN SPECIFICATION](#7-test-design-specification)
+
+7.1. [Graphical User Interface](#71-graphical-user-interface)
+
+
+
+
+
 # **1. INTRODUCTION**
  ## **1.1. Version Control**
 | Version No | Description of Changes | Date |
