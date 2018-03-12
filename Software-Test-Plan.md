@@ -34,7 +34,7 @@
 
 7.1.1. [Subfeatures to be tested for all user types](#711-subfeatures-to-be-tested-for-all-user-types)
 
-7.1.2. [Subfeatures to be tested for teachers, department chair and dean](#712-subfeatures-to-be-tested-for-teachers,-department-chair-and-dean)
+7.1.2. [Subfeatures to be tested for teachers, department chair and dean](#712-subfeatures-to-be-tested-for-teachers,,-department-chair-and-dean)
 
 7.1.3. [Subfeatures to be tested for admin](#713-subfeatures-to-be-tested-for-admin)
 
