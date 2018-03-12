@@ -34,15 +34,13 @@
 
 7.1.1. [Subfeatures to be tested for all user types](#711-subfeatures-to-be-tested-for-all-user-types)
 
-7.1.2. [Subfeatures to be tested for teachers, department chair and dean](#712-subfeatures-to-be-tested-for-teachers,,-department-chair-and-dean)
+7.1.2. [Subfeatures to be tested for teachers department chair and dean](#712-subfeatures-to-be-tested-for-teachers-department-chair-and-dean)
 
 7.1.3. [Subfeatures to be tested for admin](#713-subfeatures-to-be-tested-for-admin)
 
 8. [TEST CASES](#8-test-cases)
 
 9. [DETAILED TEST CASES](#9-detailed-test-cases)
-
-9.1. [GUI.LOGIN_BTN](#91-gui.login_btn)
 
 
 # **1. INTRODUCTION**
@@ -162,7 +160,7 @@ Users can select “Choose File” button to upload a new photo of them if photo
 #### **7.1.1.21. Change Photo Upload Button(GUI.PHUPLOAD_BTN)**
 Users can select “Upload” button to save their new photo in Change Photo pages.
 
-### **7.1.2. Subfeatures to be tested for teachers, department chair and dean**
+### **7.1.2. Subfeatures to be tested for teachers department chair and dean**
 #### **7.1.2.1. Request an Exam Button(GUI.REQEXAM_BTN)**
 Teachers, department chair and dean (if department chair and dean also give lecture/lecturers) can make an exam request depending on their choices (starting, duration, assistant, class type and etc.) by selecting “Request Exam” button.
 
