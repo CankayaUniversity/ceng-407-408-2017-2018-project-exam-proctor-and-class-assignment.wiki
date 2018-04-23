@@ -275,7 +275,7 @@ _**Flow of Events:**_
 
 ## **3.2. Work Plan**
 
-![](https://image.ibb.co/msrHtS/1_vert.jpg)
+![](https://image.ibb.co/deXogx/plan.jpg)
 
 _**Figure 3:**_  Work Plan
 
