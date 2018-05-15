@@ -57,7 +57,7 @@
 
 3.2.1.3. [View the Exam Calendar](#3213-view-the-exam-calendar)
 
-3.2.1.. [Set the Personal Information](#3216-set-the-personal-information)
+3.2.1.4. [View the Personal Information](#3214-view-the-personal-information)
 
 3.2.2. [Teacher Use Case](#322-teacher-use-case)
 		
@@ -67,9 +67,9 @@
 	
 3.2.2.3. [View the Exam Calendar](#3223-view-the-exam-calendar)	
 
-3.2.2.4. [Set the Personal Information](#3226-set-the-personal-information)
+3.2.2.4. [View the Personal Information](#3224-view-the-personal-information)
 
-3.2.2.5. [Request for an Exam](#3228-request-for-an-exam)
+3.2.2.5. [Request for an Exam](#3225-request-for-an-exam)
 
 3.2.3. [Assistant Use Case](#323-assistant-use-case)
 
@@ -79,7 +79,7 @@
 
 3.2.3.3. [View the Assigned Exam Calendar](#3233-view-the-exam-calendar)
 
-3.2.3.4. [View the Personal Information](#3235-view-the-personal-information)
+3.2.3.4. [View the Personal Information](#3234-view-the-personal-information)
 
 3.2.4. [Department Chair, Dean, and Rector Use Cases](#324-department-chair,-dean,-and-rector-use-cases)
 
@@ -89,7 +89,7 @@
 
 3.2.4.3. [View the Exam Calendar Specifically](#3243-view-the-exam-calendar-specifically)
 
-3.2.4.4. [View the Personal Information](#3245-view-the-personal-information)
+3.2.4.4. [View the Personal Information](#3244-view-the-personal-information)
 
 3.2.5. [Main User Use Case](#325-main-user-use-case)
 
@@ -99,11 +99,11 @@
 
 3.2.5.3. [View the Whole Exam Calendar](#3253-view-the-whole-exam-calendar)
 
-3.2.5.4. [View the Personal Information](#3255-view-the-personal-information)
+3.2.5.4. [View the Personal Information](#3254-view-the-personal-information)
 
-3.2.5.5. [Give Authorizations to Any User](#3256-give-authorizations-to-any-user)
+3.2.5.5. [Give Authorizations to Any User](#3255-give-authorizations-to-any-user)
 
-3.2.5.6. [Start the Exam Proctor and Class Assignment System](#3257-start-the-exam-proctor-and-class-assignment-system)
+3.2.5.6. [Start the Exam Proctor and Class Assignment System](#3256-start-the-exam-proctor-and-class-assignment-system)
 
 3.3. [Non-functional Requirements](#33-non-functional-requirements)
 
