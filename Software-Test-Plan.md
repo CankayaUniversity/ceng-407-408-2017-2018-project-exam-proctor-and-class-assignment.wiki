@@ -100,77 +100,51 @@ Iterative development methodology is used in the system so at the end of each it
 #### **7.1.1.1. Login Button(GUI.LOGIN_BTN)**
 After filling the T.C. ID and password boxes users enter the system and directed to Login Access Page with selecting Login Button.
 
-#### **7.1.1.2. Send Activation Code by Phone Number Button(GUI.PSENDCODE_BTN)**
-After selecting phone number from the dropdown list to get activation code by message, users click to “Send” button to receive a code.
-
-#### **7.1.1.3. Activation Button(GUI.ACT_BTN)**
-After receiving an activation code by chosen phone number, users click to “Activate” button to activate their account.
-
-#### **7.1.1.4. Send Activation Code by E-Mail Address Button(GUI.ESENDCODE_BTN)**
-If users enter the activation code wrong for three times, user have to choose E-Mail Address from the dropdown list to get activation code by e-mail. All users click to “Send” button to receive a code.
-
-#### **7.1.1.5. Day Button(GUI.DAY_BTN)**
+#### **7.1.1.2. Day Button(GUI.DAY_BTN)**
 When users select the “DAY” button, which is on the top of calendar, calendar is viewed as day by day in homepage.
 
-#### **7.1.1.6. Week Button(GUI.WEEK_BTN)**
+#### **7.1.1.3. Week Button(GUI.WEEK_BTN)**
 When users select the “WEEK” button, which is on the top of calendar, calendar is viewed as week by week in homepage.
 
-#### **7.1.1.7. Month Button(GUI.MONTH_BTN)**
+#### **7.1.1.4. Month Button(GUI.MONTH_BTN)**
 When users select the “MONTH” button, which is on the top of calendar, calendar is viewed as month by month in Homepage.
 
-#### **7.1.1.8. Export PDF Button(GUI.PDF_BTN)**
+#### **7.1.1.5. Export PDF Button(GUI.PDF_BTN)**
 Users can select “PDF” button to export his or her exam calendar into PDF.
 
-#### **7.1.1.9. Export EXCEL Button(GUI.EXCEL_BTN)**
+#### **7.1.1.6. Export EXCEL Button(GUI.EXCEL_BTN)**
 Users can select “EXCEL” button to export his or her exam calendar into EXCEL.
 
-#### **7.1.1.10. Delete First Phone Number Button(GUI.FPDELETE_BTN)**
-When users select the “DELETE GSM1” button, the first phone number of user can be deleted and the second phone number can be selected as first in Contact Settings Page.
 
-#### **7.1.1.11. Delete Second Phone Number Button(GUI.SPDELETE_BTN)**
-When users select the “DELETE GSM2” button, the second phone number of user can be deleted in Contact Settings Page.
+#### **7.1.1.7. My Profile Save Button (GUI.CISAVE_BTN)**
+When users select the “SAVE” button, the changes about contacting which is made with checkboxes, textboxes in My Profile Page can be saved.
 
-#### **7.1.1.12. Delete First E-Mail Address Button(GUI.FEDELETE_BTN)**
-When users select the “DELETE E-MAIL1” button, the first E-Mail address of user can be deleted and the second E-Mail address can be selected as first in Contact Settings Page.
-
-#### **7.1.1.13. Delete Second E-Mail Address Button(GUI.SEDELETE_BTN)**
-When users select the “DELETE E-MAIL2” button, the second E-Mail address of user can be deleted in Contact Settings Page.
-
-#### **7.1.1.14. Contact Information Save Button(GUI.CISAVE_BTN)**
-When users select the “SAVE” button, the changes about contacting which is made with checkboxes, textboxes in Contact Settings Page can be saved.
-
-#### **7.1.1.15. Notification Settings Save Button(GUI.NSSAVE_BTN)**
+#### **7.1.1.8. Notification Settings Save Button(GUI.NSSAVE_BTN)**
 When users select the “SAVE” button, the changes about getting notification which is made with radio buttons, dropdown lists and checkboxes in Notification Settings Page can be saved.
 
-#### **7.1.1.16. Password Settings Control Button(GUI.PCONTROL_BTN)**
+#### **7.1.1.9. Password Settings Control Button(GUI.PCONTROL_BTN)**
 When users change his/her password, “Control Information” is used for checking if new password is written true for two times in Password Settings Page.
 
-#### **7.1.1.17. Password Settings Popup Okay Button(GUI.PSOK_BTN)**
+#### **7.1.1.10. Password Settings Popup Okay Button(GUI.PSOK_BTN)**
 When users want to save their new password, they have to write activation code true. After selecting Control Information button, a popup comes out. When users write to activation code they can click to “Okay” button to save activation code.
 
-#### **7.1.1.18. Password Settings Popup Cancel Button(GUI.PSCANCEL_BTN)**
+#### **7.1.1.11. Password Settings Popup Cancel Button(GUI.PSCANCEL_BTN)**
 When users want to save their new password, they have to write activation code true. After selecting Control Information button, a popup comes out. When users write to activation code they can click to “Cancel” button to cancel to save changes.
 
-#### **7.1.1.19. Password Settings Save Button(GUI.PSAVE_BTN)**
+#### **7.1.1.12. Password Settings Save Button(GUI.PSAVE_BTN)**
 After users complete Control Information and Popup checking, they can save their new password by selecting “SAVE” button in Password Settings Page.
 
-#### **7.1.1.20. Change Photo Choose File Button(GUI.PHCHOOSE_BTN)**
+#### **7.1.1.13. Change Photo Choose File Button(GUI.PHCHOOSE_BTN)**
 Users can select “Choose File” button to upload a new photo of them if photo’s format is JPG, PNG, GIF OR BMP in Change Photo pages.
 
-#### **7.1.1.21. Change Photo Upload Button(GUI.PHUPLOAD_BTN)**
+#### **7.1.1.14. Change Photo Upload Button(GUI.PHUPLOAD_BTN)**
 Users can select “Upload” button to save their new photo in Change Photo pages.
 
 ### **7.1.2. Subfeatures to be tested for teachers department chair and dean**
 #### **7.1.2.1. Request an Exam Button(GUI.REQEXAM_BTN)**
 Teachers, department chair and dean (if department chair and dean also give lecture/lecturers) can make an exam request depending on their choices (starting, duration, assistant, class type and etc.) by selecting “Request Exam” button.
 
-#### **7.1.2.2. Cancel an Exam Request(GUI.CANEXAM_BTN)**
-Teachers, department chair and dean can cancel their exam request by selecting “Cancel Request” button.
-
-#### **7.1.2.3. Make an Announcement(GUI.ANN_BTN)**
-Teachers, department chair and dean can make an announcement by selecting “Make an Announcement” button.
-
-#### **7.1.2.4. Sort Exams(GUI.SORT_BTN)**
+#### **7.1.2.2. Sort Exams(GUI.SORT_BTN)**
 Teachers, department chair and dean can sort the exams (by course code, course name, date of exam etc.) by selecting “Sort Exams” button.
 
 ### **7.1.3. Subfeatures to be tested for admin**
@@ -179,6 +153,20 @@ Admin or main user can start the system by selecting “Start System” button.
 
 #### **7.1.3.2. Create Exam Calendar Button(GUI.CREEX _BTN)**
 Admin can make an exam calendar (by teachers’ chosen properties) for all users by selecting “Create Exam Calendar” button.
+
+
+    #### **7.1.3.3. Save Department Button (GUI.SDEP_BTN)**
+
+	Admin can add new department to the university by “Save Department Button” button.
+
+    #### **7.1.3.4. Save  Faculty Button (GUI.SFAC_BTN)**
+
+Admin can add new faculty to the university by “Save  Faculty Button” button.
+
+    #### **7.1.3.5. Save  Class Button (GUI.SCLASS_BTN)**
+
+Admin can add new class to the university by “Save  Class Button” button.
+
 
 # **8. TEST CASES**
 ![](https://image.ibb.co/iH9eYS/2.jpg)
