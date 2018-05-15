@@ -230,10 +230,8 @@ Admin can add new class to the university by “Save  Class Button” button.
 ## **9.17. GUI.STARTSYS_BTN**
 ![](https://preview.ibb.co/eNuJSn/39.jpg)
 
-
 ## **9.18. GUI.CREEX _BTN**
 ![](https://preview.ibb.co/dJsitS/40.jpg)
-
 
 ## **9.19. GUI.SDEP _BTN**
 ![](https://preview.ibb.co/jOm0Jy/dep.jpg)
@@ -243,4 +241,3 @@ Admin can add new class to the university by “Save  Class Button” button.
 
 ## **9.21. GUI.SCLASS _BTN**
 ![](https://preview.ibb.co/bQ9brJ/class.jpg)
-
