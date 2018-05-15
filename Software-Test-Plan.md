@@ -166,7 +166,7 @@ Admin can add new class to the university by “Save  Class Button” button.
 
 # **8. TEST CASES**
 ![](https://image.ibb.co/iH9eYS/2.jpg)
-![](https://image.ibb.co/jDhzYS/3.jpg)
+
 ![](https://image.ibb.co/g8CYtS/4.jpg)
 ![](https://preview.ibb.co/kntOtS/5.jpg)
 ![](https://image.ibb.co/nr757n/6.jpg)
