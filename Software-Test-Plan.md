@@ -154,17 +154,13 @@ Admin or main user can start the system by selecting “Start System” button.
 #### **7.1.3.2. Create Exam Calendar Button(GUI.CREEX _BTN)**
 Admin can make an exam calendar (by teachers’ chosen properties) for all users by selecting “Create Exam Calendar” button.
 
+#### **7.1.3.3. Save Department Button (GUI.SDEP_BTN)**
+Admin can add new department to the university by “Save Department Button” button.
 
-    #### **7.1.3.3. Save Department Button (GUI.SDEP_BTN)**
-
-	Admin can add new department to the university by “Save Department Button” button.
-
-    #### **7.1.3.4. Save  Faculty Button (GUI.SFAC_BTN)**
-
+#### **7.1.3.4. Save  Faculty Button (GUI.SFAC_BTN)**
 Admin can add new faculty to the university by “Save  Faculty Button” button.
 
-    #### **7.1.3.5. Save  Class Button (GUI.SCLASS_BTN)**
-
+#### **7.1.3.5. Save  Class Button (GUI.SCLASS_BTN)**
 Admin can add new class to the university by “Save  Class Button” button.
 
 
