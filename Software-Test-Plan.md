@@ -222,7 +222,7 @@ Admin can add new class to the university by “Save  Class Button” button.
 ![](https://preview.ibb.co/g23Z07/34.jpg)
 
 ## **9.15. GUI.REQEXAM_BTN**
-![](https://preview.ibb.co/iCmySn/35.jpg)
+![](https://preview.ibb.co/crkD5d/reqexam.jpg)
 
 ## **9.16. GUI.SORT_BTN**
 ![](https://preview.ibb.co/gWX57n/38.jpg)
@@ -231,7 +231,7 @@ Admin can add new class to the university by “Save  Class Button” button.
 ![](https://preview.ibb.co/eNuJSn/39.jpg)
 
 ## **9.18. GUI.CREEX _BTN**
-![](https://preview.ibb.co/dJsitS/40.jpg)
+![](https://image.ibb.co/ePJBrJ/creex.jpg)
 
 ## **9.19. GUI.SDEP _BTN**
 ![](https://preview.ibb.co/jOm0Jy/dep.jpg)
