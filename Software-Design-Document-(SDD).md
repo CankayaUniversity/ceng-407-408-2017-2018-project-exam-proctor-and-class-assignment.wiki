@@ -287,27 +287,27 @@ The workload schedule of the project can be seen in gantt chart in Figure 3. In 
 
 ### **4.1.1. Tables**
 
-#### **4.1.1.1. Announcement Table**
+#### **4.1.1.1. Class Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| announcementId (PK)  | int  |   |
-| announcementTitle  | nvarchar  | 50 |
-| announcementStartDate | date  |   |
-| announcementEndDate | date  |   |
-| userCourseReferenceId (FK)  | int  |   |
+| Id (PK) | int |  |
+| className | varchar |  |
+| classCapacity | int |  |
+| ipAddress | nvarchar |  |
+| classTypeId (FK) | int |  |
+| classStatus | bit |  |
 
-**TABLE 1: ANNOUNCEMENT**
+**TABLE 1: CLASS**
 
-### **4.1.1.2. Class Table**
+### **4.1.1.2. Class Type Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| classId (PK)  | int  |   |
-| className  | nvarchar  | 10 |
-| classCapacity | int  |   |
-| facultyReferenceId (FK) | int  |   |
-| classTypeId (FK)  | int  |   |
+| Id (PK)	| int	|  |
+| classTypeName	| nvarchar	| 100 |
+| ipAddress	| nvarchar	| 16 |
+| classTypeStatus	| bit	| |
 
-**TABLE 2: CLASS**
+**TABLE 2: CLASS TYPE**
 
 ### **4.1.1.3. Class Type Table**
 | Attribute Name  | Attribute Type | Attribute Type |
