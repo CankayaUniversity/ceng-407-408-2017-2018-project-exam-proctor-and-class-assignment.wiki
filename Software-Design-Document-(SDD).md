@@ -424,7 +424,7 @@ The workload schedule of the project can be seen in gantt chart in Figure 3. In 
 
 **TABLE 10: FACULTY**
 
-### **4.1.1.11. Class Department Index **
+### **4.1.1.11. Class Department Index Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
 | Id (PK)  | int  |   |
