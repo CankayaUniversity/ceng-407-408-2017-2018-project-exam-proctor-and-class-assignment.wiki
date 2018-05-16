@@ -309,140 +309,221 @@ The workload schedule of the project can be seen in gantt chart in Figure 3. In 
 
 **TABLE 2: CLASS TYPE**
 
-### **4.1.1.3. Class Type Table**
+### **4.1.1.3. Course Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| classTypeId (PK)  | int  |   |
-| classTypeName  | nvarchar  | 30 |
+| Id (PK)	| int | | 	
+| courseName	| nvarchar	| 100 |
+| ipAddress	| nvarchar	| 16 |
+| courseStatus | bit	| | 
+| courseClassDegree	| int	| |
+| courseIsActive	| bit	| |
 
-**TABLE 3: CLASS TYPE**
+**TABLE 3: COURSE**
 
-### **4.1.1.4. Course Table**
+### **4.1.1.4. Department Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| courseId (PK)  | int  |   |
-| courseName  | nvarchar  | 50 |
-| courseNoteLink | nvarchar  | 100 |
-| courseQuota | int  |   |
-| courseClassDegree (FK)  | int  |   |
-| courseIsActive | bit  |   |
-| examReferenceId (FK) | int  |   |
+| Id (PK)	| int | |	
+| departmentName	| varchar | 100 |
+| refFacultyId (FK)	| int	| |
+|totalAssistantNumber	| int	| |
+| yearNumber	| int	| |
+| isPrepSchool	| bit	| |
+| ipAddress	| varchar | 16 |
+| departmentStatus | bit | |	
 
-**TABLE 4: COURSE**
+**TABLE 4: DEPARTMENT**
 
-### **4.1.1.5. Department Table**
+### **4.1.1.5. Admin Calendar Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| departmentId (PK)  | int  |   |
-| departmentName  | nvarchar  | 50 |
-| facultyReferenceId (FK) | int  |   |
+| Id (PK)	| int	|  |
+| examStartDate	| int	|  |
+| examFinishDate	| datetime |  |	
+| requestStartDate	| datetime | | 	
+| requestFinishDate	| datetime | |	
+| refFacultyId (FK)	| int	| |
+| refDepartmentId (FK)	| int	| |
+| durationBetweenExams	| int | |	
+| userCount	| int	| |
+| selectedAssistantNumberbyUserCount	| int	| |
+| selectedAssistantNumberbyClassCount	| int	| |
+| ipAddress	| varchar | 16 |
+| adminCalendarStatus | bit | |	
 
-**TABLE 5: DEPARTMENT**
+**TABLE 5: ADMIN CALENDAR**
 
-### **4.1.1.6. Exam Table**
+### **4.1.1.6. Capacity Assistant Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| examId (PK)  | int  |   |
-| examDuration  | int  |  |
-| examDate | date  |  |
-| examStartingTime | time  | 7  |
-| userReferenceId (FK)  | int  |   |
-| courseReferenceId (FK) | int  |   |
-| isCourseSelected  | bit  |   |
-| examSubject | nvarchar  | 70  |
+| Id (PK)	| int	| | 
+| refDepartmentId (FK)	| int | |
+| refFacultyId (FK)	| int | |
+| selectedAssistantNumber	| int	| |
+| ipAddress	| nvarchar	| 16 |
+| capacityAssistantStatus	| bit	| |
 
-**TABLE 6: EXAM**
+**TABLE 6: CAPACITY ASSISTANT**
 
-### **4.1.1.7. Reference Table**
+### **4.1.1.7. User Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| referenceDoubleIndexId (PK)  | int  |   |
-| departmentId (FK)  | int  |  |
-| userId (FK) | int  |  |
+| Id (PK)	| int	| |
+| userName	| nvarchar	| 100 |
+| userSurname	| nvarchar	| 100 |
+| userTC	| bigint	| int |
+| userStudentNo	| int	| |
+| userEmail	| nvarchar	| 100 |
+| userPassword	| nvarchar	| 20 |
+| refDepartmentId (FK)	| int	
+| refFacultyId (FK)	| int | |	
+| userStatus	| bit	| |
+| userTypeId (FK)	| int | |	
+| userTitle	| nvarchar	| 30 |
+| userClassDegree	| int | |	
+| userPhoneNumber	| varchar	| 12 |
+| userPhoneNumber2	| varchar	| 12 |
+| userEmail2	| nvarchar	| 100 |
+| userSelectedApprovalPlatformValue	| nvarchar	| 100 |
+| userApprovalDay	| int | | 	
+| userApprovalTime	| varchar	| 10 |
+| isInformedChecked	| bit	
+| ipAddress	| varchar |	16 |
 
-**TABLE 7: REFERENCE**
+**TABLE 7: USER**
 
-### **4.1.1.8. User Table**
+### **4.1.1.8. User Type Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| userId (PK)  | int  |   |
-| userName  | nvarchar  | 30 |
-| userSurname | nvarchar  | 30 |
-| userTcID | bigint |  |
-| userStudentNo  | int  |   |
-| userEmail  | nvarchar  |  30 |
-| userPassword  | varchar  | 50  |
-| userDepartmentId (FK)  | int  |   |
-| userFacultyId (FK) | int  |  |
-| userIsActive | bit  |  |
-| userTypeId (FK) | int  |  |
-| userTitle | nvarchar  | 30 |
-| userIsDouble | int  |  |
-| userClassDegree | int  |  |
-| userRemainingCourseHour | int  |  |
-| userPhoneNumber | varchar  | 15 |
-| userPhoneNumber2 | varchar  | 15 |
-| userEmail2 | nvarchar  | 30 |
-| userApprovalPlatform | varchar  | 10 |
-| userApprovalDay | int  |  |
-| userApprovalTime | varchar  | 10 |
-| userIsInformedChecked | bit  |  |
-| usernewPassword | nvarchar | 7 |
+| Id (PK)	| int	| |
+| userTypeName	| nvarchar	| 30 | 
+| ipAddress	| varchar	| 16 |
+| userTypeStatus	| bit | |	
 
-**TABLE 8: USER**
+**TABLE 8: USER TYPE**
 
 ### **4.1.1.9. User Course Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| userCourseId (PK)  | int  |   |
-| userId (FK)  | int  |  |
-| courseId (FK) | int  |   |
-| userAttedance | int  |   |
+| Id (PK)	| int	| |
+| refUserId	| int	| |
+| refCourseId	| int	| |
+| ipAddress	| varchar	| 16 |
+| userCourseStatus	| bit	|  |
+  	 	 	
+**TABLE 9: USER COURSE**
 
-**TABLE 9: USERCOURSE**
-
-### **4.1.1.10. User Type Table**
+### **4.1.1.10. Faculty Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| userTypeId (PK)  | int  |   |
-| userTypeName  | nvarchar  | 20 |
+| Id (PK)	| int	| |
+| facultyName	| varchar	| 100 |
+| ipAddress	| varchar	| 16 |
+| facultyStatus	| bit	| |
 
-**TABLE 10: USERTYPE**
+**TABLE 10: FACULTY**
 
-### **4.1.1.11. Faculty Table**
+### **4.1.1.11. Class Department Index **
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| facultyId (PK)  | int  |   |
-| facultyName  | nvarchar  | 70 |
+| Id (PK)  | int  |   |
+| refDepartmentId (FK)  | int| |
+| refClassId (FK)  | int| |
 
-**TABLE 11: FACULTY**
+**TABLE 11: CLASS DEPARTMENT INDEX**
 
-### **4.1.1.12. Is Double Table**
+### **4.1.1.12. Exam Calendar Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| isDoubleId (PK)  | int  |   |
-| minorMajor  | bit  |  |
-| doubleMajor | bit  |   |
-| noMajor | bit  |   |
+| Id (PK)	| int	| |
+| refAdminCalendarId (FK)	| int | 	
+| refDepartmentId (FK)	| int | | 	
+| refCourseId (FK)	| int | |
+| examStartDate	| datetime | |	
+| examEndDate	| datetime | |	
 
-**TABLE 12: ISDOUBLE**
+**TABLE 12: EXAM CALENDAR**
 
-### **4.1.1.13. Calendar Table**
+### **4.1.1.13. Course Faculty Department Class Index Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| calendarId(PK)  | int  |   |
-| calendarName | nvarchar | 150 |
-| calendarStart | datetime |   |
-| calendarEnd | datetime|   |
-| userId(FK) | bigint |   |
+| Id (PK)	| int	| |
+| courseClassDegree	| int	| |
+| refDepartmentId (FK)	| int	| |
+| refCourseId (FK)	| int	| |
+| ipAddress	| nvarchar | 16 |
+| indexStatus	| bit | |	
 
-**TABLE 13: CALENDAR**
+**TABLE 13: COURSE FACULTY DEPARTMENT CLASS INDEX**
+
+### **4.1.1.14. Exam Class List Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| Id (PK)	| int	| |
+| refExamCalendarId (FK) | int	| |
+| refClassId (FK)	| int | |	
+
+**TABLE 14: EXAM CLASS LIST**
+
+### **4.1.1.15. Exam Request Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| Id (PK)	| int	| |
+| refClassTypeId (FK)	| int	|  |
+| refCourseId (FK)	| int	| |
+| refUserId (FK)	| int	 | |
+| capacity	| int	| |
+| numOfAssistant	| int	| |
+| examDuration	| int	| | 
+| requestDate	| datetime | |	
+| isOptionalClassType	| bit	| |
+|isOnlyAssistant	| bit	| |
+| ipAddress	| varchar	 | 16 |
+| examRequestStatus	| bit | |	
+
+**TABLE 15: EXAM REQUEST**
+
+### **4.1.1.16. Except This Department Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| Id (PK)	| int |  |
+| refDepatmentId (FK)	| int |  |
+| refCourseId (FK)	| int |  |
+| userClassDegree	| int |  |
+| totalCount	| int |  |
+
+**TABLE 16: EXCEPT THIS DEPARTMENT**
+
+### **4.1.1.17. Same Department Different Degree Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| Id (PK)	| int |  |
+| refDepatmentId (FK)	| int |  |
+| refCourseId (FK)	| int |  |
+| userClassDegree	| int |  |
+| totalCount	| int |  |
+
+**TABLE 17: SAME DEPARTMENT DIFFERENT DEGREE**
+
+### **4.1.1.18. Activation Code Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| Id (PK)	| int	| |
+| refUserId (FK)	| int |  |	
+| activationCode	| nvarchar	| 10 |
+| smsMessageId	| varchar	| 30 |
+| ipAddress	| nvarchar	| 16 |
+| activationDate	| datetime |  |	
+|activationCodeStatus	| bit	|  |
+
+**TABLE 18: ACTIVATION CODE**
 
 ## **4.2. Exam Database 2**
 
 ### **4.2.1. Tables**
 
-#### **4.2.1.1. Image Table**
+#### **4.2.1.1. Photo Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
 | imageId (PK)  | int  |   |
@@ -451,7 +532,7 @@ The workload schedule of the project can be seen in gantt chart in Figure 3. In 
 | userImageData | varbinary | MAX  |
 | userReferenceId (FK)  | bigint |   |
 
-**TABLE 14: IMAGE**
+**TABLE 14: PHOTO**
 
 ## **4.3. Database Diagram**
 
@@ -471,7 +552,7 @@ _**Figure 4:**_ ER Diagram of Exam Database 1
 
 _**Figure 5:**_ ER Diagram of Exam Database 2
 
-ER diagrams show the database tables in the system and the relationships between them. There are tables in the system. These are announcement, class, class type, course, calendar, department, exam, reference, user, user-course, user type, faculty, isdouble and also image . Attributes of the tables can be seen in the diagrams. The types of relationships between tables are shown in the diagram
+ER diagram shows the database tables in the system and the relationships between them. There are twelve tables in the system. These are activation code, admin calendar, capacity assistant, class, class department index, class type, course, course faculty department index, department, exam calendar, exam class list, exam request, except this department, faculty, same department different degree, user, user course and user type. Attributes of the tables can be seen in the diagram. The types of relationships between tables are shown in the diagram.
 
 ## **4.5. UML Class Diagram**
 
