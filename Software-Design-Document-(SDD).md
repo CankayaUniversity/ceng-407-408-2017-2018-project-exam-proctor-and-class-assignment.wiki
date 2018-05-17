@@ -536,7 +536,7 @@ The workload schedule of the project can be seen in gantt chart in Figure 3. In 
 
 ## **4.3. Database Diagram**
 
-![](https://image.ibb.co/hXkCiS/dbDesign.png)
+![](https://image.ibb.co/iobRdy/UML.png)
 
 _**Figure 3:**_ Database Diagram
 The database diagram is required to specify the primary and foreign keys in the database tables.
