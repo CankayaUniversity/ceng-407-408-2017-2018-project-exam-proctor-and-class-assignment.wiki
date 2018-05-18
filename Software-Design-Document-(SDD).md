@@ -544,7 +544,7 @@ The database diagram is required to specify the primary and foreign keys in the 
 
 ## **4.4. ER Diagram**
 
-![](https://pasteboard.co/HlIzaoD.png)
+![](https://serving.photos.photobox.com/140823784ccb6699626387cdbefda13a2cd3db210e97888e3f23d5b5120bf43c8270c045.jpg)
 
 _**Figure 4:**_ ER Diagram of Exam Database 1
 
