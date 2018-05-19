@@ -139,7 +139,7 @@ This document has three main parts. The first part, “Introduction” explains 
 The following part of the project involves the overall description of the Exam Proctor and Class Assignment Project. It elaborates on a system environment of the project as a use case diagram, all functional requirements of the eight users of the project, user characteristics, and product perspective. 
 
  ## **2.1. System Environment**
-
+![](https://image.ibb.co/fHLe1T/use_case.jpg)
 ![](https://image.ibb.co/dXmp2n/newsystemusecase.jpg)
 
 _**Figure 1:**_ System Environment
