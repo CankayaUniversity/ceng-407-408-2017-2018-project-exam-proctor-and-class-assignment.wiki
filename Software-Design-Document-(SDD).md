@@ -31,9 +31,7 @@
 
 3.1.1. [User](#311-user)
 
-3.1.2. [Student](#312-student)
-
-3.1.3. [Teacher](#313-teacher)
+3.1.2. [Teacher](#312-teacher)
 
 3.2. [Work Plan](#32-work-plan)
 
@@ -64,7 +62,7 @@
 The purpose of this document is to represent the design of Exam Proctor and Class Assignment System. Detailed description of software design of the system is explained with diagrammatic representations. The purpose of this system is to distribute exams performed at an educational organization to the classes correctly by arranging suitable proctors. The main goal of this project is to prevent overlaps and conflicts between any exam dates, classrooms, and proctor at the exam. This software design document includes deployment diagram, system architecture, database design, and motivation of the project. 
  
  ## **1.2. Scope of Project**
-In system’s requirement specification document, how system would behave and its interaction with users were explained in detail. In order to solve the exam conflict problem, the proctor and class assignment system is necessary that would provide efficient exam arrangement in higher education institutions. The aim of this project is to develop a system that distributes exams, classes, and proctors without conflicts and overlaps which we and many students need in real life. This project will use database of a college which includes all necessary information such as tables of users, courses, classes, etc. details of the database tables and diagrams are explained in this document. System will ask authorization to reach to certain functions. This system also considers users’ security by letting users logging in to the system with their TC ID numbers. However, users can only access to their personal accounts with the password which is sent to their GSM numbers or emails. When users reach to their personal page, they can view exam calendar which courses they are related; courses that are taken by students and given by teachers. Students can only view the exams but teachers can also make changes about exam date, exam time and exam place. This project aims to prevent exam assignment mistakes when performed manually.
+In system’s requirement specification document, how the system would behave and its interaction with users were explained in detail. In order to solve the exam conflict problem, the proctor and class assignment system is necessary that would provide efficient exam arrangement in higher education institutions. The aim of this project is to develop a system that distributes exams, classes, and proctors without conflicts and overlaps which we and many students need in real life. This project will use database of a college which includes all necessary information such as tables of users, courses, classes, etc. details of the database tables and diagrams are explained in this document. The system will ask authorization to reach to certain functions. This system also considers users’ security by letting users logging in to the system with their TC ID numbers. However, users can only access their personal accounts with the password which is sent to their GSM numbers or emails. When users reach their personal page, they can view exam calendar which courses they are related; courses that are taken by students and given by teachers. Students can only view the exams but teachers can also make changes about exam date, exam time and exam place. This project aims to prevent exam assignment mistakes when performed manually.
  
  ## **1.3. Glossary**
 | TERM  | DEFINITION |
@@ -78,7 +76,7 @@ In system’s requirement specification document, how system would behave and it
 This document has 5 sections. First one is introduction section which includes purpose, scope, glossary, overview of document and motivation of the project. The second one is deployment diagram. By using this diagram hardware parts of the system can be seen. The third one is that system's architecture. The fourth section is database design which includes database tables, tables' attributes, attribute types and their sizes. The last section is references.
  
  ## **1.5. Motivation**
-In many colleges, exam date planning process is performed manually which creates errors like overlaps and conflicts in exam dates, classes and even proctors. This causes waste of time and stress before the exams and as a result it takes too much time to plan the exam calendars. Hence this project we aim to develop an exam proctor and class assignment system. The exam proctor and class assignment system is necessary not only for students but also for teachers to plan the exams with less conflicts and workforce.
+In many colleges, exam date planning process is performed manually which creates errors like overlaps and conflicts in exam dates, classes, and even proctors. This causes waste of time and stress before the exams and as a result, it takes too much time to plan the exam calendars. Hence this project we aim to develop an exam proctor and class assignment system. The exam proctor and class assignment system is necessary not only for students but also for teachers to plan the exams with fewer conflicts and workforce.
  
 We use iterative development method. Owing to iterative development, life cycle of the software product divide into many parts. It facilitates the control of the processes. That's why we prefer iterative development in the project. When using this methodology, our priority is meeting the expectation of the company. In order to be able to do this, we get feedback after each resulting software product. Thanks to cyclical nature of the project timeline, we will be able to apply the necessary rework and improvements to the project.
 
@@ -91,7 +89,7 @@ _**Figure 1:**_ Iterative Development System Architecture[1]
 # **2. DEPLOYMENT DIAGRAM**
 The purpose of the deployment diagram is to explain the working principles of Exam Proctor and Class Assignment System of the website. The main 3 submodules of the system:
 1. Client: Has only web browser. Makes a connection between a system and user/main user.
-2. Web server: Has web application. In web application development, Html, JavaScript and CSS will be used in the project.
+2. Web server: Has web application. In web application development, Html, JavaScript, and CSS will be used in the project.
 3. Database server: Stores the university information; classes, class types, courses, departments, faculties and user information. MsSQL is used to accumulate all this information.
 
 ![](https://image.ibb.co/hpCq4m/deployment.png)
@@ -100,22 +98,22 @@ _**Figure 2:**_ Deployment Diagram
 
 
  ## **2.1. Client**
-The client sends requests to connect the server to accomplish their operations. After connection is established, result can be seen on the web browser.
+The client sends requests to connect the server to accomplish their operations. After the connection is established, the result can be seen on the web browser.
  
  ## **2.2. Server**
 The system has 6 different interfaces for ASP.NET users. There are many fundamentals like email forms, SMS forms, database list.
  
  ## **2.3. MS-SQL**
-Ms – SQL is a relational web hosting database that is used to store web site information. It is capable to update the data, and delete the records.
+Ms – SQL is a relational web hosting database that is used to store website information. It is capable to update the data, and delete the records.
  
  ## **2.4. ASP.NET**
-An open source, server-side web application framework which is a subset of the .NET Framework that focuses specifically on building web application, web sites, and web services-[2]-
+An open source, server-side web application framework which is a subset of the .NET Framework that focuses specifically on building the web application, websites, and web services-[2]-
  
  ## **2.5. C#**
 C# is an object-oriented programming language from Microsoft that aims to combine the computing power of C++ -[3]-
  
 ## **2.5. HTML-CSS-JS**
-HTML is used to design contents. CSS is used to determine style of the ASP.NET page. JavaScript is used for behavior such as timer to provide security.
+HTML is used to design contents. CSS is used to determine the style of the ASP.NET page. JavaScript is used for behavior such as a timer to provide security.
 
 # **3. SYSTEM ARCHITECTURE**
 
@@ -128,20 +126,20 @@ _**Name:**_ All Users: Student, Teacher, Assistant, Department Chair, Dean, Rect
 
 _**Type:**_ Web Page
 
-_**Description:**_ User should login to the system to reach the personal home page. The user can enter the system with her/his TC id and random password sent her/his telephone number by the system for the first entry. The system also sends a random security code to the user for each entry. The user can view announcements on her/his main page. In the main page, user’s personal information is seen in the middle of the screen. At top of the main page, there is a header navigation that includes Settings and Exam Calendar buttons. When the user clicks Settings button, settings page is divided into 4 parts; contact information settings, notification settings, password settings and change photo. After clicking Contact Information Settings button, the user can add or delete a new GSM or e-mail address. There is a Save button which saves the chosen information to the database. After clicking Notification Settings button, the user can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago). After clicking Password Settings button, the user can change his/her own password. When user wants to change the password, a confirmation code is sent and popup screen is opened on the website. By approving the confirmation code truly, the password is changed successfully. After clicking Change Photo buttons, user can change the photo if the photo format is correct (.jpg, .png etc.)When clicking Exam Calendar button, an exam calendar can be seen. Below the calendar, there are 2 buttons which are export in pdf, and export in the word. 
+_**Description:**_ User should login to the system to reach the personal home page. The user can enter the system with her/his TC id and password. In my profile page, user’s personal information is seen in the middle of the screen. At top of the main page, there is a header navigation that includes Settings and Exam Calendar buttons. When the user clicks Settings button, settings page is divided into 2 parts; notification settings, and password setting. After clicking Notification Settings button, the user can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago). After clicking Password Settings button, the user can change his/her own password. When the user wants to change the password, a confirmation code is sent and popup screen is opened on the website. By approving the confirmation code truly, the password is changed successfully. When clicking Exam Calendar button, an exam calendar can be seen on the homepage. Below the calendar, there are 2 buttons which are export in pdf, and export in the word. 
 
 _**Operations:**_ 
 
-These 4 operations which are Login(), Set personal information(), view personal information(), view announcement() are common for other user types.
+These 4 operations which are Login(), Set personal information(), view personal information(), view exam calendar() are common for other user types.
 
 
 _**Name:**_ Login()
 
 _**Pre-condition:**_ All information comes from the Exam Proctor and Class Assignment database about users
 
-_**Post-condition:**_ User can be able to view exam calendar, taken/given/assigned courses by him/her, the announcement of his/her courses, and personal information. It can be able to set the personal information
+_**Post-condition:**_ User can be able to view exam calendar, and personal information. It can be able to set the personal information
 
-_**Exception Path:**_ If the all written information, TC no and password, security code is not true, or click on the Logout button
+_**Exception Path:**_ If the all written information, TC no and password or click on the Logout button
 
 _**Flow of Events:**_ 
 
@@ -151,20 +149,6 @@ _**Flow of Events:**_
 
 **3.** The system displays textboxes for login. The user enters his/her TC id and password which is given by university for the first time and clicks Login buttons.
 
-**4.** A random confirmation code is sent to the user’s phone/e-mail address. If the user correctly enters this code, s/he can access the personal home page. If the user does not enter the code 6 times truly, s/he will be on the blacklist of the system.
-
-
-
-_**Name:**_ View Announcements()
-
-_**Pre-condition:**_ Login to the system
-
-_**Post-condition:**_ User can be able to view the announcements about her/his taken/given/assigned courses
-
-_**Exception Path:**_ If there are no announcements
-
-_**Flow of Events:**_ 
-When the user enters to the main page of the system, he/she can view announcements which are located on the right side of the website.
 
 
 
@@ -178,7 +162,7 @@ _**Exception Path:**_ None
 
 _**Flow of Events:**_ 
 
-When user logins to the system, her/his personal information can be seen at the left side of the website.
+When user logins to the system, her/his personal information can be seen on the my profile page.
 
 
 
@@ -192,70 +176,16 @@ _**Exception Path:**_ The attempt may be abandoned at anytime
 
 _**Flow of Events:**_ 
 
-**1.** When the user clicks Settings button which is on the menu, he/she can change the personal information.
+**1.** When the user clicks my profile button which is on the menu.
 
-**2.** After clicking Contact Information Settings button, the user can add or delete a new GSM or e-mail address. There is a Save button which saves the chosen information to the database. 
+**2.** The user can add or delete a new GSM or e-mail address. There is a Save button which saves the chosen information to the database. 
 
 **3.** After clicking Notification Settings button, the user can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago). 
 
 **4.** After clicking Password Settings button, the user can change his/her own password. When user wants to change the password, a confirmation code is sent and popup screen is opened on the website. By approving the confirmation code truly, the password is changed successfully.
 
-**5.** After clicking Change Photo button, the user can change his/her own photo. If format of the photo is available, user can save the photo.
 
-
-### **3.1.2. Student**
-
-_**Name:**_ View the taken courses()
-
-_**Pre-condition:**_ Login to the system
-
-_**Post-condition:**_ Student reaches the taken courses information that are course name, course code, course’s teacher name
-
-_**Exception Path:**_ If the student does not take any lessons
-
-_**Flow of Events:**_ 
-
-**1.** In the student’s menu, there is a button whose name is View taken courses. 
-
-**2.** When the student clicks this button, he/she can view taken courses.
-
-
-### **3.1.3. Teacher**
-
-_**Name:**_ View the given courses()
-
-_**Pre-condition:**_ Login to the system
-
-_**Post-condition:**_ Teacher reaches the given courses information
-
-_**Exception Path:**_ If the teacher does not give any lessons
-
-_**Flow of Events:**_ 
-
-
-**1.** In the teacher’s menu, there is a button whose name is View given courses. 
-
-**2.** When teacher clicks this button, he/she can view given courses.
-
-
-
-_**Name:**_ Make an announcement()
-
-_**Pre-condition:**_ Click on the Given Courses section, and fill all necessary information about an announcement
-
-_**Post-condition:**_ Teacher’s announcement can be seen
-
-_**Exception Path:**_ Clicks to the Cancel button
-
-_**Flow of Events:**_ 
-
-**1.** In the teacher’s menu, there is a button whose name is Add an announcement.
-
-**2.** When teacher clicks this button, he/she can add an announcement. 
-
-**3.** An announcement has announcement name, start and end date, title.
-
-
+### **3.1.2. Teacher**
 
 _**Name:**_ Request for an exam()
 
@@ -267,7 +197,7 @@ _**Exception Path:**_ If the teacher has already been requested for this exam, o
 
 _**Flow of Events:**_ 
 
-**1.** In the teacher’s menu, there is a button whose name is Request for an exam.
+**1.** In the teacher’s menu, there is a button whose name is Make Exam Request.
 
 **2.** When teacher clicks this button, he/she can request an exam.
 
@@ -279,7 +209,7 @@ _**Flow of Events:**_
 
 _**Figure 3:**_  Work Plan
 
-The workload schedule of the project can be seen in gantt chart in Figure 3. In each week of the month, it is able to seen that the workload will be done by who. Workload description is detailed explanation also can be found. There are some time periods worked together on the task. The time periods which have different tasks for each team member are performed by the assigned team member.
+The workload schedule of the project can be seen in Gantt chart in Figure 3. In each week of the month, it is able to see that the workload will be done by who. Workload description is detailed explanation also can be found. There are some time periods worked together on the task. The time periods which have different tasks for each team member are performed by the assigned team member.
 
 # **4. DATABASE DESIGN**
 
@@ -564,21 +494,13 @@ _**Figure 6:**_ UML CLASS Diagram
 
 **-Logout():** User can logout from the system.
 
-**-ViewAnnouncements():** User can view announcements.
-
-**-ViewTakenCourses():** User can view courses which are taken by his or her.
-
 **-ViewExamCalendar():** User can view her/his exam calendar.
 
 **-ViewPersonalInformation():** User can view her/his personal information.
 
 **-SetPersonalInformation():** User can update her/his personal information.
 
-**-MakeAnnouncement():** User can make an announcement.
-
 **-MakeExamRequest():** User can request for an exam.
-
-**-ViewGivenCourses():** User can view courses which are given by his or her.
 
 **-ViewAssignedCourses():** User can view courses which are assigned to him or her.
 
@@ -591,39 +513,27 @@ In this section, forms pages that user will use in the system are given in modul
 
 _**Figure 7:**_ Login Page
 
-After login page, user has to enter confirmation code correct in Login Access page to access his or her home page. Confirmation code is sent to user’s GSM by system.
+If the user correctly enters the necessary information in the login page, the new page will become the home page.
 
-![](https://image.ibb.co/nzkonn/sendmsg.jpg)
-
-_**Figure 8:**_ Login Access Page - First Part
-
-![](https://preview.ibb.co/ceJ8nn/sendmsg2.jpg)
-
-_**Figure 9:**_ Login Access Page - Second Part
-
-After login into system and access to homepage, user can change his or her contact information in Contact Information Settings.
+After login into system and access to the homepage, the user can change his or her contact information in My Profile Page.
 
 ![](https://preview.ibb.co/hcmsf7/contactinfo.png)
 
-_**Figure 10:**_ Contact Information Page
+_**Figure 8:**_ My Profile Page
 
 User can change his or her exam notification settings in Notification Settings. 
 
 ![](https://preview.ibb.co/ismsf7/notification.png)
 
-_**Figure 11:**_ Notification Settings Page
+_**Figure 9:**_ Notification Settings Page
 
 User can change his or her password in Password Settings.
 
 ![](https://preview.ibb.co/kDjCf7/change_Password.png)
 
-_**Figure 12:**_ Password Settings Page
+_**Figure 10:**_ Password Settings Page
 
-User has to enter confirmation code correct in popup box to change his or her password.
-
-![](https://preview.ibb.co/i4FtL7/changephoto.png)
-
-_**Figure 13:**_ Change Photo Page 
+The user has to enter confirmation code correct in popup box to change his or her password.
 
 
 # **6. REFERENCES**
