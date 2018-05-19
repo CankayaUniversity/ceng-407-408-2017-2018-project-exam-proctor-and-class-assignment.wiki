@@ -509,7 +509,7 @@ _**Figure 6:**_ UML CLASS Diagram
 
 In this section, forms pages that user will use in the system are given in modules and objects basically to show main functionality of pages. Design of form pages will be developed in next stages of the project.
 
-![](https://preview.ibb.co/e8rdnn/login.jpg)
+![](https://image.ibb.co/d4Ve1T/login.pngg)
 
 _**Figure 7:**_ Login Page
 
@@ -517,19 +517,19 @@ If the user correctly enters the necessary information in the login page, the ne
 
 After login into system and access to the homepage, the user can change his or her contact information in My Profile Page.
 
-![](https://preview.ibb.co/hcmsf7/contactinfo.png)
+![](https://image.ibb.co/c24Ho8/my_profile_1.png)
 
 _**Figure 8:**_ My Profile Page
 
 User can change his or her exam notification settings in Notification Settings. 
 
-![](https://preview.ibb.co/ismsf7/notification.png)
+![](https://image.ibb.co/bYWK1T/notification_settings.png)
 
 _**Figure 9:**_ Notification Settings Page
 
 User can change his or her password in Password Settings.
 
-![](https://preview.ibb.co/kDjCf7/change_Password.png)
+![](https://image.ibb.co/eH68vo/password_settings.png)
 
 _**Figure 10:**_ Password Settings Page
 
