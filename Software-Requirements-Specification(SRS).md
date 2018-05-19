@@ -444,7 +444,7 @@ The main user can be able to login to the system, and view the whole exam calend
 
 ## 2.4. Product Perspective
 
-Exam Proctor and Class Assignment Project is a project developed by the support of the firm that is also the stakeholder of this project, GES TELEKOM. This project aims to the schedule the exams in any university with less conflict, and to help the people who arrange the planning of the exams. 
+Exam Proctor and Class Assignment Project is a project developed with the support of the firm that is also the stakeholder of this project, GES TELEKOM. This project aims to the schedule the exams in any university with less conflict, and to help the people who arrange the planning of the exams. 
 
 ### 2.4.1. Development Methodology
 
