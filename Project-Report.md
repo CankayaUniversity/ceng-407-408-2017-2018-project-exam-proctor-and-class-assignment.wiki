@@ -84,11 +84,7 @@
 
 4.3.2.1.3. [View the Exam Calendar](#43213-view-the-exam-calendar)
 
-4.3.2.1.4. [View the Taken Courses](#43214-view-the-taken-courses)
-
-4.3.2.1.5. [View the Announcements](#43215-view-the-announcements)
-
-4.3.2.1.6. [View the Personal Information](#43216-view-the-personal-information)
+4.3.2.1.4. [View the Personal Information](#43214-view-the-personal-information)
 
 4.3.2.2. [Teacher Use Case](#4322-teacher-use-case)
 		
@@ -98,15 +94,9 @@
 	
 4.3.2.2.3. [View the Exam Calendar](#43223-view-the-exam-calendar)	
 
-4.3.2.2.4. [View the Given Courses](#43224-view-the-given-courses)
+4.3.2.2.4. [View the Personal Information](#43224-view-the-personal-information)
 
-4.3.2.2.5. [View the Announcements](#43225-view-the-announcements)
-
-4.3.2.2.6. [View the Personal Information](#43226-view-the-personal-information)
-
-4.3.2.2.7. [Make an Announcement](#43227-make-an-announcement)
-
-4.3.2.2.8. [Request for an Exam](#43228-request-for-an-exam)
+4.3.2.2.5. [Request for an Exam](#43225-request-for-an-exam)
 
 4.3.2.3. [Assistant Use Case](#4323-assistant-use-case)
 
@@ -116,9 +106,7 @@
 
 4.3.2.3.3. [View the Assigned Exam Calendar](#43233-view-the-exam-calendar)
 
-4.3.2.3.4. [View the Announcements](#43234-view-the-announcements)
-
-4.3.2.3.5. [View the Personal Information](#43235-view-the-personal-information)
+4.3.2.3.4. [View the Personal Information](#43234-view-the-personal-information)
 
 4.3.2.4. [Department Chair, Dean, and Rector Use Cases](#4324-department-chair,-dean,-and-rector-use-cases)
 
@@ -128,9 +116,7 @@
 
 4.3.2.4.3. [View the Exam Calendar Specifically](#43243-view-the-exam-calendar-specifically)
 
-4.3.2.4.4. [View the Announcements](#43244-view-the-announcements)
-
-4.3.2.4.5. [View the Personal Information](#43245-view-the-personal-information)
+4.3.2.4.4. [View the Personal Information](#43244-view-the-personal-information)
 
 4.3.2.5. [Main User Use Case](#4325-main-user-use-case)
 
@@ -140,13 +126,11 @@
 
 4.3.2.5.3. [View the Whole Exam Calendar](#43253-view-the-whole-exam-calendar)
 
-4.3.2.5.4. [View the Announcements](#43254-view-the-announcements)
+4.3.2.5.4. [View the Personal Information](#43254-view-the-personal-information)
 
-4.3.2.5.5. [View the Personal Information](#43255-view-the-personal-information)
+4.3.2.5.5. [Give Authorizations to Any User](#43255-give-authorizations-to-any-user)
 
-4.3.2.5.6. [Give Authorizations to Any User](#43256-give-authorizations-to-any-user)
-
-4.3.2.5.7. [Start the Exam Proctor and Class Assignment System](#43257-start-the-exam-proctor-and-class-assignment-system)
+4.3.2.5.6. [Start the Exam Proctor and Class Assignment System](#43256-start-the-exam-proctor-and-class-assignment-system)
 
 4.3.3. [Non-functional Requirements](#33-non-functional-requirements)
 
@@ -312,7 +296,7 @@ The following part of the project involves the overall description of the Exam P
 
 ### **4.2.1. System Environment**
 
-![](https://image.ibb.co/dXmp2n/newsystemusecase.jpg)
+![](https://image.ibb.co/fHLe1T/use_case.jpg)
 
 _**Figure 1:**_ System Environment
 
@@ -328,19 +312,7 @@ The login page is used as a common page for all users in this system.
 
 **1.** When a user enters to the system, s/he sees the login page.
 
-**2.** The user can enter the system with her/his TC id and random password is sent to her/his telephone number by the system for the first entry.
-
-**3.** The system also sent a random security code to the user for each entry.
-
-**3.1.** The user may enter the security code 3 times wrong. 
-
-**3.2.** There are 3 minutes to write one security code.
-
-**3.2.1.** If the user does not write the correct code, there is an email choice to send the code.
-
-**3.2.2.** If the user does not write the correct code 3 times in 3 minutes for each, the user will be on the blacklist. 
-
-**3.3.** If all inputted information is true, the user can enter the Exam Proctor and Class Assignment System.
+**2.** If all inputted information(TC no and password) is true, the user can enter the Exam Proctor and Class Assignment System.
 
 #### **4.2.2.1. Student Use Case**
 
@@ -348,73 +320,61 @@ The login page is used as a common page for all users in this system.
 * Login to the system
 * View the exam calendar
 * Set the personal information
-* View the taken courses
-* View the announcements
 * View the personal information
 
 **Diagram:**
 
-![](https://image.ibb.co/fih5cR/student.jpg)
+![](https://image.ibb.co/dfnbTy/student.jpg)
 
 _**Figure 2:**_ Student Use Case
 
 **Brief Description:** 
 
-A student can be able to login to the system, view his/her exam calendar and announcements. In addition, the student shall be able to set, update and view the personal information and view the taken courses.
+A student can be able to login to the system, and view his/her exam calendar. In addition, the student shall be able to set, update and view the personal information.
 
 **Initial Step-by-Step Description:**
 
-**1.** When a student enters to the system, s/he views the login page.
+**1.** When a student enters the system, s/he views the login page.
 
-**2.** Student can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
+**2.** In Settings part, the student can change her/his password.
 
-**3.** In Settings part, the student can change her/his password.
+**3.** In Settings part, the student can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
 
-**4.** In Settings part, the student can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
+**4.** Student can view exam calendar of the courses which s/he takes in the semester in gridview. 
 
-**5.** Student can view exam calendar of the courses which s/he takes in the semester in gridview. 
+**5.** Student can sort the exams, which are in gridview, by properties such as course code, course name, date of the exam etc.
 
-**6.** Student can sort the exams, which are in gridview, by properties such as course code, course name, date of the exam etc.
+**6.** In exam calendar, there are course code, course name, exam’s date, class, time, duration, additional notes. For these additional notes, there is alert. When the student clicks the alert link, this course’s notes will be opened as the popup.
 
-**7.** In exam calendar, there are course code, course name, exam’s date, class, time, duration, additional notes. For these additional notes, there is alert. When the student clicks the alert link, this course’s notes will be opened as the popup.
+**7.** There are some options under exam calendar to print out the calendar.
 
-**8.** There are some options under exam calendar to print out the calendar.
-
-**9.** The student can view courses that s/he takes in the semester with course name, course code and lecturer of the course.
-
-**10.** The student can view announcements on her/his main page.
-
-**11.** In Setting part, the student can choose “I want to be notified” choice to get to be notified when the teacher assigns an exam on a certain day in the system.
+**8.** In Setting part, if the student wants to be notified when the teacher assigns an exam in a certain day in the system, s/he can choose “I want to be notified” choice to get to be notified at that moment.
 
 #### **4.2.2.2. Teacher Use Case**
 
 **Use Case:**
 
-* Login to the system.
+* Login to the system
 * View the exam calendar
 * Set the personal information
-* View the given courses
-* View the announcements
 * View the personal information
-* Make an announcement
 * Request for an exam
-* Cancel the request for an exam
 
 **Diagram:**
 
-![](https://image.ibb.co/kFsjzb/teacher.jpg)
+![](https://image.ibb.co/dZZegJ/teacher.jpg)
 
 _**Figure 3:**_ Teacher Use Case
 
 **Brief Description:**
 
-A teacher can be able to login to the system, view the own exam calendar and announcements. In addition, the teacher shall be able to set and view the personal information and view the taken courses. Also, the teacher can be able to make an announcement for the courses given by him/her. An exam request can be done by the teacher.
+A teacher can be able to login to the system, and view the own exam calendar. In addition, the teacher shall be able to set and view the personal information. An exam request can be done by the teacher.
 
 **Initial Step-by-Step Description:**
 
 **1.** The teacher can log in to the system.
 
-**2.** He/she will be able to view the exam schedule and announcements on his / her page.
+**2.** He/she will be able to view the exam schedule on his / her page.
 
 **3.** In Settings part, the teacher can choose how to receive messages and how many days before s/he wants to be informed about coming exams which s/he gives as a course by GSM or Email.(Default: GSM, 7 days ago)
 
@@ -424,21 +384,17 @@ A teacher can be able to login to the system, view the own exam calendar and ann
 
 **6.** He/she will be able to view his/her personal information in the about section. (Name, surname, department, faculty, title, address, telephone, email and picture)
 
-**7.** He/she will be able to view courses which are given by him/her.
+**7.** The parts that can be seen in the exam schedule; the code of the course, the name of the course, the date of the exam, the class, the duration of the exam, the time of the examination, approval status, the examiner supervisor in the exam.
 
-**8.** He/she can view his/her own exam calendar.
+**8.** The teacher is able to sort the exams which are in the gridview control according to certain characteristics. (course name, course code, exam date etc.)
 
-**9.** The parts that can be seen in the exam schedule; the code of the course, the name of the course, the date of the exam, the class, the duration of the exam, the time of the examination, approval status, the examiner supervisor in the exam.
+**9.** When teacher requests for an exam; the name of the examination, which department’s, which classroom, daytime interval, time interval, supervisor assistant preference, class type, student absence information can be entered.
 
-**10.** The teacher is able to sort the exams which are in the gridview control according to certain characteristics. (course name, course code, exam date etc.)
+**10.** After teacher clicks on the request button, a pop-up which includes “You requested XXX exam’s time period in between DD-MM-YYYY and DD-MM-YYYY. Do you confirm your request?” will be opened on the screen.
 
-**11.** When teacher requests for an exam; the name of the examination, which department’s, which classroom, daytime interval, time interval, supervisor assistant preference, class type, student absence information can be entered.
+**11.** When the exam is approved, the teacher will receive a confirmation message such as “In DD-MM-YYYY at XX:XX you have XXX’s exam, do you confirm it?” 
 
-**12.** After teacher clicks on the request button, a pop-up which includes “You requested XXX exam’s time period in between DD-MM-YYYY and DD-MM-YYYY. Do you confirm your request?” will be opened on the screen.
-
-**13.** When the exam is approved, the teacher will receive a confirmation message such as “In DD-MM-YYYY at XX:XX you have XXX’s exam, do you confirm it?” 
-
-**14.** When teacher confirms the confirmation message, the exam is set on the exam calendar. If the teacher does not, the teacher should make a new request.
+**12.** When teacher confirms the confirmation message, the exam is set on the exam calendar. If the teacher does not, the teacher should make a new request.
 
 #### **4.2.2.3. Assistant Use Case**
 
@@ -447,41 +403,38 @@ A teacher can be able to login to the system, view the own exam calendar and ann
 * Login to the system
 * View the exam calendar
 * Set the personal information
-* View the announcements
 * View the personal information
 * View the assigned exams
 
 **Diagram:**
 
-![](https://image.ibb.co/erS6Cw/assistant.jpg)
+![](https://image.ibb.co/jvTpgJ/assistant.jpg)
 
 _**Figure 4:**_ Assistant Use Case
 
 **Brief Description:**
 
-An assistant can be able to login to the system, view the own exam calendar and announcements. In addition, the assistant shall be able to set and view the personal information and view the assigned exams.
+An assistant can be able to login to the system, and view the own exam calendar. In addition, the assistant shall be able to set and view the personal information and view the assigned exams.
 
 **Initial Step-by-Step Description:**
 
 **1.** Assistant can login into the system.
 
-**2.** Assistant can view the calendar for exam and announcements.
+**2.** Assistant can view the calendar of exam.
 
-**3.** Assistant can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
+**3.** In Settings part, the assistant can change her/his password.
 
-**4.** In Settings part, the assistant can change her/his password.
+**4.** In Settings part, the assistant can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
 
-**5.** In Settings part, the assistant can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
+**5.** The assistant will be able to get his own exam schedule.
 
-**6.** The assistant will be able to get his own exam schedule.
+**6.** Course code, course name, exam date, exam class, exam duration, exam hour, exam notes and assistant of the exam can be seen in the exam schedule.
 
-**7.** Course code, course name, exam date, exam class, exam duration, exam hour, exam notes and assistant of the exam can be seen in the exam schedule.
+**7.** Assistant can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
 
-**8.** Assistant can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
+**8.** When the exam is approved, the assistant will be informed by the system via Email or GSM. 
 
-**9.** When the exam is approved, the assistant will be informed by the system via Email or GSM. 
-
-**10.** In Setting part, if assistant wants to be notified when the teacher assigns an exam for this assistant in a certain day in the system, s/he can choose “I want to be notified” choice to get to be notified in that moment.
+**9.** In Setting part, if assistant wants to be notified when the teacher assigns an exam for this assistant in a certain day in the system, s/he can choose “I want to be notified” choice to get to be notified in that moment.
 
 
 #### **4.2.2.4. Department Chair Use Case**
@@ -491,36 +444,33 @@ An assistant can be able to login to the system, view the own exam calendar and 
 * Login to the system
 * View the exam calendar
 * Set the personal information
-* View the announcements
 * View the personal information
 
 **Diagram:** 
 
-![](https://image.ibb.co/emyPzb/department_chair.jpg)
+![](https://image.ibb.co/jsbLoy/department_chair.jpg)
 
 _**Figure 5:**_ Department Chair Use Case
 
 **Brief Description:**
 
-A department chair can be able to login to the system, view the whole exam calendar of his/her department and announcements. In addition, the department chair shall be able to set and view the personal information. If s/he also gives courses, s/he has teacher abilities.
+A department chair can be able to login to the system, and view the whole exam calendar of his/her department. In addition, the department chair shall be able to set and view the personal information.
 
 **Initial Step-by-Step Description:**
 
 **1.** Department chair can login into the system.
 
-**2.** Department chair can view the calendar for exam and announcements.
+**2.** Department chair can view the calendar of exam.
 
-**3.** Department chair can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
+**3.** In Settings part, department chair can change her/his password.
 
-**4.** In Settings part, department chair can change her/his password.
+**4.** In Settings part, department chair can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
 
-**5.** In Settings part, department chair can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
+**5.** In exam calendar, department chair can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
 
-**6.** In exam calendar, department chair can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
+**6.** Department chair can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
 
-**7.** Department chair can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
-
-**8.** There are some options under exam calendar to print out the exam calendar of the department.
+**7.** There are some options under exam calendar to print out the exam calendar of the department.
 
 #### **4.2.2.5. Dean Use Case**
 
@@ -529,36 +479,33 @@ A department chair can be able to login to the system, view the whole exam calen
 * Login to the system
 * View the exam calendar
 * Set the personal information
-* View the announcements
 * View the personal information
 
 **Diagram:**
 
-![](https://image.ibb.co/jvODsw/Dean.jpg)
+![](https://image.ibb.co/dd9vMJ/Dean.jpg)
 
 _**Figure 6:**_ Dean Use Case
 
 **Brief Description:**
 
-A chair of a department faculty can be able to login to the system, view the whole exam calendar of his/her faculty and announcements. In addition, the chair of the faculty shall be able to set and view the personal information. If s/he also gives courses, s/he has teacher abilities.
+A chair of a department faculty can be able to login to the system, and view the whole exam calendar of his/her faculty. In addition, the chair of the faculty shall be able to set and view the personal information.
 
 **Initial Step-by-Step Description:**
 
 **1.** Dean can login into the system.
 
-**2.** Dean can view the calendar for exam and announcements.
+**2.** Dean can view the calendar of the exam.
 
-**3.** Dean can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
+**3.** In Settings part, the dean can change her/his password.
 
-**4.** In Settings part, the dean can change her/his password.
+**4.** In Settings part, chair of the faculty can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email. (Default: GSM, 7 days ago)
 
-**5.** In Settings part, chair of the faculty can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
+**5.** In exam calendar, chair of the faculty can reach information such as course code, course name, lecturer of the course, Proctor(assistant), exam’s date, class, time, duration, additional notes. 
 
-**6.** In exam calendar, chair of the faculty can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes. 
+**6.** Dean can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
 
-**7.** Dean can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
-
-**8.** There are some options under exam calendar to print out the exam calendar of the faculty.
+**7.** There are some options under exam calendar to print out the exam calendar of the faculty.
 
 #### **4.2.2.6. Rector Use Case**
 
@@ -567,36 +514,33 @@ A chair of a department faculty can be able to login to the system, view the who
 * Login to the system
 * View the exam calendar
 * Set the personal information
-* View the announcements
 * View the personal information
 
 **Diagram:**
 
-![](https://image.ibb.co/fxyeXw/rector.jpg)
+![](https://image.ibb.co/hQB9gJ/rector.jpg)
 
 _**Figure 7:**_ Rector Use Case
 
 **Brief Description:**
 
-A rector can be able to login to the system, view the whole exam calendar of the university and announcements. In addition, the rector shall be able to set and view the personal information. If s/he also gives courses, s/he has teacher abilities.
+A rector can be able to login to the system, and view the whole exam calendar of the university. In addition, the rector shall be able to set and view the personal information.
 
 **Initial Step-by-Step Description:**
 
 **1.** Rector can login into the system.
 
-**2.** In the main page, rector can view the calendar of exam and announcements.
+**2.** In the main page, rector can view the calendar of an exam.
 
-**3.** Rector can choose how to get a random password by GSM or Email to use on the login page.(Default: GSM)
+**3.** In Settings part, rector can change her/his password
 
-**4.** In Settings part, rector can change her/his password
+**4.** In Settings part, chair of the department can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email. (Default: GSM, 7 days ago)
 
-**5.** In Settings part, chair of the department can choose how to receive messages and how many days before s/he wants to be informed about coming exams by GSM or Email.(Default: GSM, 7 days ago)
+**5.** In exam calendar, rector can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes.
 
-**6.** In exam calendar, rector can reach information such as course code, course name, lecturer of the course, proctor(assistant), exam’s date, class, time, duration, additional notes.
+**6.**  Rector can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
 
-**7.**  Rector can sort the exams, which are in gridview, by some properties such as course code, course name, date of the exam etc.
-
-**8.** There are some options under exam calendar to print out the exam calendar of the faculty.
+**7.** There are some options under exam calendar to print out the exam calendar of the faculty.
 
 #### **4.2.2.7. Admin or Main User Use Case**
 
@@ -605,26 +549,25 @@ A rector can be able to login to the system, view the whole exam calendar of the
 * Login to the system
 * View the exam calendar
 * Set the personal information
-* View the announcements
 * View the personal information
 * Give authorizations to any user
 * Start the Exam Proctor and Class Assignment System
 
 **Diagram:**
 
-![](https://image.ibb.co/iybcKb/admin.jpg)
+![](https://image.ibb.co/cZHRTy/admin.jpg)
 
 _**Figure 8:**_ Admin Use Case
 
 **Brief Description:**
 
-The main user can be able to login to the system, view the whole exam calendar of the university and announcements. In addition, the main user shall be able to set and view the personal information. The main user starts the system or distribution of exams and can be able to give authorizations to any user s/he wants.
+The main user can be able to login to the system, and view the whole exam calendar of the university. In addition, the main user shall be able to set and view the personal information. The main user starts the system or distribution of exams and can be able to give authorizations to any user s/he wants.
 
 **Initial Step-by-Step Description:**
 
 **1.** Admin can log in to the system.
 
-**2.** Admin can view the exam schedule and announcements.
+**2.** Admin can view the exam schedule.
 
 **3.** In Settings part, admin can change her/his password.
 
@@ -655,7 +598,7 @@ The main user can be able to login to the system, view the whole exam calendar o
 
 ### 4.2.4. Product Perspective
 
-Exam Proctor and Class Assignment Project is a project developed by the support of the firm that is also the stakeholder of this project, GES TELEKOM. This project aims to the schedule the exams in any university with less conflict, and to help the people who arrange the planning of the exams. 
+Exam Proctor and Class Assignment Project is a project developed with the support of the firm that is also the stakeholder of this project, GES TELEKOM. This project aims to the schedule the exams in any university with less conflict, and to help the people who arrange the planning of the exams. 
 
 #### 4.2.4.1. Development Methodology
 
@@ -693,33 +636,34 @@ The main sequential functions of student-side of the system are shown in below t
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Login to the system |
-| Xref: | Section 4.2.2.1, Student Use Case |
+| Xref: | Section 2.2.1, Student Use Case |
 | Trigger: | Click on the Login button |
 | Pre-Condition: | All information comes from the Exam Proctor and Class Assignment database about students |
 | Basic Path: | Student opens the website |
 | Alternative Path: | None |
-| Post-Condition: | Student can be able to view exam calendar, taken courses by him/her, the announcement of his/her courses, and personal information. It can be able to set the personal information |
-| Exception Paths: | If the all written information, TC no and password, security code are not true, or click on the Logout button |
-| Other: | Section 4.2.2.0, General Use Case about Login |
+| Post-Condition: | Student can be able to view exam calendar, taken courses by him/her, and personal information. It can be able to set the personal information |
+| Exception Paths: | If the all written information, TC no and password are not true, or click on the Logout button |
+| Other: | Section 2.2.0, General Use Case about Login |
 
 ##### 4.3.2.1.2. Set the Personal Information
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Set the personal information |
-| Xref: | Section 4.2.2.1, Student Use Case |
+| Xref: | Section 2.2.1, Student Use Case |
 | Trigger: | Click on the Settings button |
 | Pre-Condition: | Access the settings page |
 | Basic Path: | Student opens the settings page |
 | Alternative Path: | None |
-| Post-Condition: | Student can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself |
+| Post-Condition: | Student can be able to change the approval situation about the platform where the random security code comes, password, alert attribute of the system and photo for herself/himself |
 | Exception Paths: | The attempt may be abandoned at anytime |
 | Other: | As a default for approval situation is chosen as GSM, and a default value of an alert attribute is alerting the student 7 days before the exam. |
+
 
 ##### 4.3.2.1.3. View the Exam Calendar
 | Case | Description |
 | --- | --- |
 | Use Case Name: | View the exam calendar |
-| Xref: | Section 4.2.2.1, Student Use Case |
+| Xref: | Section 2.2.1, Student Use Case |
 | Trigger: | Visit the main page of the system |
 | Pre-Condition: | Login to the system |
 | Basic Path: | Student opens the website |
@@ -728,40 +672,15 @@ The main sequential functions of student-side of the system are shown in below t
 | Exception Paths: | If the exam calendar has not created yet  |
 | Other: | Student can be able to print out the exam calendar as pdf export, excel export or word export. |
 
-##### 4.3.2.1.4. View the Taken Courses
-| Case | Description |
-| --- | --- |
-| Use Case Name: | View the taken courses |
-| Xref: | Section 4.2.2.1, Student Use Case |
-| Trigger: | Click on the My Courses button |
-| Pre-Condition: | Login to the system |
-| Basic Path: | Student clicks to the My Courses button which is on the main page of the website |
-| Alternative Path: | None |
-| Post-Condition: | Student reaches the taken courses information that are course name, course code, course’s teacher name |
-| Exception Paths: | If the student does not take any lessons  |
-| Other: | None |
 
-##### 4.3.2.1.5. View the Announcements
-| Case | Description |
-| --- | --- |
-| Use Case Name: | View the announcements |
-| Xref: | Section 4.2.2.1, Student Use Case |
-| Trigger: | Visit the main page of the system |
-| Pre-Condition: | Login to the system |
-| Basic Path: | Student opens the website |
-| Alternative Path: | None |
-| Post-Condition: | Student can be able to view the announcements about her/his taken courses |
-| Exception Paths: | If there are no announcements |
-| Other: | The announcements section will be on the right side of the page |
-
-##### 4.3.2.1.6. View the Personal Information
+##### 4.3.2.1.4. View the Personal Information
 | Case | Description |
 | --- | --- |
 | Use Case Name: | View the Personal Information |
-| Xref: | Section 4.2.2.1, Student Use Case |
-| Trigger: | Click on the Information button |
+| Xref: | Section 2.2.1, Student Use Case |
+| Trigger: | Visit the My Profile page |
 | Pre-Condition: | Login to the system |
-| Basic Path: | Student clicks the Information button on the main page of the website |
+| Basic Path: | Student can view at the left side of My Profile page of the website |
 | Alternative Path: | None |
 | Post-Condition: | Student can be able to view her/his personal information |
 | Exception Paths: | None |
@@ -775,25 +694,25 @@ The main sequential functions of teacher-side of the system are shown in below t
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Login to the system |
-| Xref: | Section 4.2.2.2, Teacher Use Case |
+| Xref: | Section 2.2.2, Teacher Use Case |
 | Trigger: | Click on the Login button |
 | Pre-Condition: | All information comes from the Exam Proctor and Class Assignment database about teachers |
 | Basic Path: | Teacher opens the website |
 | Alternative Path: | None |
-| Post-Condition: | Teacher can be able to view exam calendar, given courses by him/her, the announcement of his/her courses, and personal information. It can be able to set the personal information and make an announcement. Also, a teacher can be able to request for an exam which is given by her/him |
-| Exception Paths: | If the all written information, TC no and password, security code are not true, or click on the Logout button |
-| Other: | Section 4.2.2.0, General Use Case about Login|
+| Post-Condition: | Teacher can be able to view exam calendar, given courses by him/her, and personal information. It can be able to set the personal information. Also, a teacher can be able to request for an exam which is given by her/him |
+| Exception Paths: | If the all written information, TC no and password are not true, or click on the Logout button |
+| Other: | Section 2.2.0, General Use Case about Login|
 
 ##### 4.3.2.2.2. Set the Personal Information
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Set the personal information |
-| Xref: | Section 4.2.2.2, Teacher Use Case |
+| Xref: | Section 2.2.2, Teacher Use Case |
 | Trigger: | Click on the Settings button |
 | Pre-Condition: | Access the settings page |
 | Basic Path: | Teacher opens the settings page |
 | Alternative Path: | None |
-| Post-Condition: | Teacher can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself |
+| Post-Condition: | Teacher can be able to change the approval situation about the platform where the random security code comes, password, alert attribute of the system and photo for herself/himself |
 | Exception Paths: | The attempt may be abandoned at anytime |
 | Other: | As a default for approval situation is chosen as GSM, and default value of alert attribute is alerting the student 7 days before the exam |
 
@@ -801,7 +720,7 @@ The main sequential functions of teacher-side of the system are shown in below t
 | Case | Description |
 | --- | --- |
 | Use Case Name: | View the exam calendar |
-| Xref: | Section 4.2.2.2, Teacher Use Case |
+| Xref: | Section 2.2.2, Teacher Use Case |
 | Trigger: | Visit the main page of the system |
 | Pre-Condition: | Login to the system |
 | Basic Path: | Teacher opens the website |
@@ -810,63 +729,25 @@ The main sequential functions of teacher-side of the system are shown in below t
 | Exception Paths: | If the exam calendar has not created yet |
 | Other: | Teacher can be able to print out the exam calendar as pdf export, excel export or word export |
 
-##### 4.3.2.2.4. View the Given Courses
-| Case | Description |
-| --- | --- |
-| Use Case Name: | View the taken courses |
-| Xref: | Section 4.2.2.2, Teacher Use Case |
-| Trigger: | Click on the My Courses button |
-| Pre-Condition: | Login to the system |
-| Basic Path: | Teacher clicks to the My Courses button which is on the main page of the website |
-| Alternative Path: | None |
-| Post-Condition: | Teacher reaches the given courses information |
-| Exception Paths: | If the teacher does not give any lessons |
-| Other: | None |
-
-##### 4.3.2.2.5. View the Announcements
-| Case | Description |
-| --- | --- |
-| Use Case Name: | View the announcements |
-| Xref: | Section 4.2.2.2, Teacher Use Case |
-| Trigger: | Visit the main page of the system |
-| Pre-Condition: | Login to the system |
-| Basic Path: | Teacher opens the website |
-| Alternative Path: | None |
-| Post-Condition: | Teacher can be able to view the announcements about her/his given courses |
-| Exception Paths: | If there are no announcements |
-| Other: | The announcements section will be on the right side of the page |
-
-##### 4.3.2.2.6. View the Personal Information
+##### 4.3.2.2.4. View the Personal Information
 | Case | Description |
 | --- | --- |
 | Use Case Name: | View the Personal Information |
-| Xref: | Section 4.2.2.2, Teacher Use Case |
-| Trigger: | Click on the Information button |
+| Xref: | Section 2.2.2, Teacher Use Case |
+| Trigger: | Visit the My Profile page |
 | Pre-Condition: | Login to the system |
-| Basic Path: | Teacher clicks the Information button on the main page of the website |
+| Basic Path: | Teacher can view at the left side of My Profile page of the website |
 | Alternative Path: | None |
 | Post-Condition: | Teacher can be able to view her/his personal information |
 | Exception Paths: | None |
 | Other: | None |
 
-##### 4.3.2.2.7. Make an Announcement
-| Case | Description |
-| --- | --- |
-| Use Case Name: | Make an Announcement |
-| Xref: | Section 4.2.2.2, Teacher Use Case |
-| Trigger: | Click on the Add Announcement button |
-| Pre-Condition: | Click to the Given Courses section, and fill all necessary information about an announcement |
-| Basic Path: | Teacher clicks to the Given Courses button on the main page, and clicks the add announcement button |
-| Alternative Path: | None |
-| Post-Condition: | Teacher’s announcement can be seen |
-| Exception Paths: | Clicks to the Cancel button |
-| Other: | None |
 
-##### 4.3.2.2.8. Request for an Exam
+##### 4.3.2.2.5. Request for an Exam
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Request for an Exam |
-| Xref: | Section 4.2.2.2, Teacher Use Case |
+| Xref: | Section 2.2.2, Teacher Use Case |
 | Trigger: | Click on the Request Exam button |
 | Pre-Condition: | Login to the system, and fill all necessary information about the exam |
 | Basic Path: | Teacher clicks to the Request Exam button on the main page |
@@ -876,32 +757,30 @@ The main sequential functions of teacher-side of the system are shown in below t
 | Other: | None |
 
 #### 4.3.2.3. Assistant Use Case
-
 The main sequential functions of assistant-side of the system are shown in below tables.
-
 ##### 4.3.2.3.1. Login to the System
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Login to the system |
-| Xref: | Section 4.2.2.3, Assistant Use Case |
+| Xref: | Section 2.2.3, Assistant Use Case |
 | Trigger: | Click on the Login button |
 | Pre-Condition: | All information comes from the Exam Proctor and Class Assignment database about assistants |
 | Basic Path: | Assistant opens the website |
 | Alternative Path: | None |
-| Post-Condition: | Assistant can be able to view exam calendar, announcement, and personal information. It can be able to set the personal information. |
-| Exception Paths: | If the all written information, TC no and password, security code are not true, or click on the Logout button |
-| Other: | Section 4.2.2.0, General Use Case about Login |
+| Post-Condition: | Assistant can be able to view exam calendar, and personal information. It can be able to set the personal information. |
+| Exception Paths: | If the all written information, TC no and password are not true, or click on the Logout button |
+| Other: | Section 2.2.0, General Use Case about Login |
 
 ##### 4.3.2.3.2. Set the Personal Information
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Set the personal information |
-| Xref: | Section 4.2.2.3, Assistant Use Case |
+| Xref: | Section 2.2.3, Assistant Use Case |
 | Trigger: | Click on the Setting button |
 | Pre-Condition: | Access the settings page |
 | Basic Path: | Assistant opens the settings page |
 | Alternative Path: | None |
-| Post-Condition: | Assistant can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself |
+| Post-Condition: | Assistant can be able to change the approval situation about the platform where the random security code comes, password, alert attribute of the system and photo for herself/himself |
 | Exception Paths: | The attempt may be abandoned at anytime |
 | Other: | As a default for approval situation is chosen as GSM, and a default value of an alert attribute is alerting the student 7 days before the exam. |
 
@@ -909,7 +788,7 @@ The main sequential functions of assistant-side of the system are shown in below
 | Case | Description |
 | --- | --- |
 | Use Case Name: | View the exam calendar |
-| Xref: | Section 4.2.2.3, Assistant Use Case |
+| Xref: | Section 2.2.3, Assistant Use Case |
 | Trigger: | Visit the main page of the system |
 | Pre-Condition: | Login to the system |
 | Basic Path: | Assistant opens the settings page |
@@ -918,59 +797,45 @@ The main sequential functions of assistant-side of the system are shown in below
 | Exception Paths: | If the exam calendar has not created yet |
 | Other: | Assistant can be able to print out the exam calendar as pdf export, excel export or word export. |
 
-##### 4.3.2.3.4. View the Announcements
-| Case | Description |
-| --- | --- |
-| Use Case Name: | View the announcements |
-| Xref: | Section 4.2.2.3, Assistant Use Case |
-| Trigger: | Visit the main page of the system |
-| Pre-Condition: | Login to the system |
-| Basic Path: | Assistant opens the settings page |
-| Alternative Path: | None |
-| Post-Condition: | Assistant can be able to view the announcements about her/his given courses |
-| Exception Paths: | If there are no announcements |
-| Other: | The announcements section will be on the right side of the page |
 
-##### 4.3.2.3.5. View the Personal Information
+##### 4.3.2.3.4. View the Personal Information
 | Case | Description |
 | --- | --- |
 | Use Case Name: | View the Personal Information |
-| Xref: | Section 4.2.2.3, Assistant Use Case |
-| Trigger: | Click on the Information button |
+| Xref: | Section 2.2.3, Assistant Use Case |
+| Trigger: | Visit the My Profile page |
 | Pre-Condition: | Login to the system |
-| Basic Path: | Assistant clicks the About button on the main page of the website |
+| Basic Path: | Assistant can view at the left side of My Profile page of the website |
 | Alternative Path: | None |
 | Post-Condition: | Assistant can be able to view her/his personal information |
 | Exception Paths: | None |
 | Other: | None |
 
 #### 4.3.2.4. Department Chair, Dean, and Rector Use Cases
-
 The main sequential functions of the chair of the department, chair of the faculty and rector-sides of the system are shown in below tables. These 3 users’ use case tables are nearly same with each other, so the common use case tables are used in this section.
-
 ##### 4.3.2.4.1. Login to the System
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Login to the system |
-| Xref: |Section 4.2.2.4, Department Chair Use Case , Section 4.2.2.5, Dean Use Case ,Section 4.2.2.6, Rector Use Case |
+| Xref: |Section 2.2.4, Department Chair Use Case , Section 2.2.5, Dean Use Case ,Section 2.2.6, Rector Use Case |
 | Trigger: | Click on the Login button |
 | Pre-Condition: | All information comes from the Exam Proctor and Class Assignment database about the department chair, dean, and rector. |
 | Basic Path: | User opens the website |
 | Alternative Path: | None |
-| Post-Condition: | User can be able to view exam calendar, announcement, and personal information. It can be able to set the personal information |
-| Exception Paths: | If the all written information, TC no and password, security code are not true, or click on the Logout button |
-| Other: | Section 4.2.2.0, General Use Case about Login |
+| Post-Condition: | User can be able to view exam calendar and personal information. It can be able to set the personal information |
+| Exception Paths: | If the all written information, TC no and password are not true, or click on the Logout button |
+| Other: | Section 2.2.0, General Use Case about Login |
 
 ##### 4.3.2.4.2. Set the Personal Information
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Set the personal information |
-| Xref: |Section 4.2.2.4, Department Chair Use Case , Section 4.2.2.5, Dean Use Case ,Section 4.2.2.6, Rector Use Case |
+| Xref: |Section 2.2.4, Department Chair Use Case , Section 2.2.5, Dean Use Case ,Section 2.2.6, Rector Use Case |
 | Trigger: | Click on the Setting button |
 | Pre-Condition: | Access the settings page |
 | Basic Path: | User opens the settings page |
 | Alternative Path: | None |
-| Post-Condition: | User can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself |
+| Post-Condition: | User can be able to change the approval situation about the platform where the random security code comes, password, alert attribute of the system and for herself/himself |
 | Exception Paths: | The attempt may be abandoned at anytime |
 | Other: | As a default for approval situation is chosen as GSM, and a default value of an alert attribute is alerting the student 7 days before the exam. |
 
@@ -978,7 +843,7 @@ The main sequential functions of the chair of the department, chair of the facul
 | Case | Description |
 | --- | --- |
 | Use Case Name: | View the exam calendar |
-| Xref: |Section 4.2.2.4, Department Chair Use Case , Section 4.2.2.5, Dean Use Case ,Section 4.2.2.6, Rector Use Case |
+| Xref: |Section 2.2.4, Department Chair Use Case , Section 2.2.5, Dean Use Case ,Section 2.2.6, Rector Use Case |
 | Trigger: | Visit the main page of the system |
 | Pre-Condition: | Login to the system |
 | Basic Path: | User opens the website |
@@ -987,59 +852,44 @@ The main sequential functions of the chair of the department, chair of the facul
 | Exception Paths: | If the exam calendar has not been created yet |
 | Other: | User can be able to print out the exam calendar as pdf export, excel export or word export. |
 
-##### 4.3.2.4.4. View the Announcements
-| Case | Description |
-| --- | --- |
-| Use Case Name: | View the announcements |
-| Xref: |Section 4.2.2.4, Department Chair Use Case , Section 4.2.2.5, Dean Use Case ,Section 4.2.2.6, Rector Use Case |
-| Trigger: | Visit the main page of the system |
-| Pre-Condition: | Login to the system |
-| Basic Path: | User opens the website |
-| Alternative Path: | None |
-| Post-Condition: | Chair of the department can be able to view the announcements about own department. Chair of the faculty can be able to view the announcements about own faculty. Rector can be able to view the announcements about the whole university.|
-| Exception Paths: | If there are no announcements |
-| Other: | The announcements section will be on the right side of the page |
-
-##### 4.3.2.4.5. View the Personal Information
+##### 4.3.2.4.4. View the Personal Information
 | Case | Description |
 | --- | --- |
 | Use Case Name: | View the Personal Information |
-| Xref: |Section 4.2.2.4, Department Chair Use Case , Section 4.2.2.5, Dean Use Case ,Section 4.2.2.6, Rector Use Case |
-| Trigger: | Click on the Information button |
+| Xref: |Section 2.2.4, Department Chair Use Case , Section 2.2.5, Dean Use Case ,Section 2.2.6, Rector Use Case |
+| Trigger: | Visit the My Profile page  |
 | Pre-Condition: | Login to the system |
-| Basic Path: | User clicks the About button on the main page of the website |
+| Basic Path: | User can view at the left side of My Profile page of the website |
 | Alternative Path: | None |
 | Post-Condition: | User can be able to view her/his personal information|
 | Exception Paths: | None |
 | Other: | None |
 
 #### 4.3.2.5. Main User Use Case
-
 The main sequential functions of the main user-side of the system are shown in below tables.
-
 ##### 4.3.2.5.1. Login to the System
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Login to the system |
-| Xref: | Section 4.2.2.7, Main User Use Case |
+| Xref: | Section 2.2.7, Main User Use Case |
 | Trigger: | Click on the Login button |
 | Pre-Condition: | Login to the system |
 | Basic Path: | Main user opens the website |
 | Alternative Path: | None |
-| Post-Condition: | Main user can be able to view the whole exam calendar, announcement, and personal information. It can be able to set the personal information. The main user shall be able to give authorizations to any user s/he wants and starts the Exam Proctor and Class Assignment System |
-| Exception Paths: | If the all written information, TC no and password, security code are not true, or click on the Logout button |
-| Other: | Section 4.2.2.0, General Use Case about Login |
+| Post-Condition: | Main user can be able to view the whole exam calendar, and personal information. It can be able to set the personal information. The main user shall be able to give authorizations to any user s/he wants and starts the Exam Proctor and Class Assignment System |
+| Exception Paths: | If the all written information, TC no and password are not true, or click on the Logout button |
+| Other: | Section 2.2.0, General Use Case about Login |
 
 ##### 4.3.2.5.2. Set the Personal Information
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Set the personal information |
-| Xref: | Section 4.2.2.7, Main User Use Case |
+| Xref: | Section 2.2.7, Main User Use Case |
 | Trigger: | Click on the Setting button |
 | Pre-Condition: | Access the settings page |
 | Basic Path: | Main user opens the settings page |
 | Alternative Path: | None |
-| Post-Condition: | Main user can be able to change password |
+| Post-Condition: | Main user can be able to change password and photo |
 | Exception Paths: | The attempt may be abandoned at anytime |
 | Other: | None |
 
@@ -1047,7 +897,7 @@ The main sequential functions of the main user-side of the system are shown in b
 | Case | Description |
 | --- | --- |
 | Use Case Name: | View the exam calendar |
-| Xref: | Section 4.2.2.7, Main User Use Case |
+| Xref: | Section 2.2.7, Main User Use Case |
 | Trigger: | Visit the main page of the system |
 | Pre-Condition: | Login to the system |
 | Basic Path: | Main user opens the website |
@@ -1056,37 +906,24 @@ The main sequential functions of the main user-side of the system are shown in b
 | Exception Paths: | If the exam calendar has not created yet |
 | Other: | Main user can be able to print out the exam calendar as pdf export, excel export or word export. |
 
-##### 4.3.2.5.4. View the Announcements
-| Case | Description |
-| --- | --- |
-| Use Case Name: | View the announcements |
-| Xref: | Section 4.2.2.7, Main User Use Case |
-| Trigger: | Visit the main page of the system |
-| Pre-Condition: | Login to the system |
-| Basic Path: | Main user opens the website |
-| Alternative Path: | None |
-| Post-Condition: | Main user can be able to view the whole announcements |
-| Exception Paths: | If there are no announcements |
-| Other: | The announcements section will be on the right side of the page |
-
-##### 4.3.2.5.5. View the Personal Information
+##### 4.3.2.5.4. View the Personal Information
 | Case | Description |
 | --- | --- |
 | Use Case Name: | View the Personal Information |
-| Xref: | Section 4.2.2.7, Main User Use Case |
-| Trigger: | Click on the Information button |
+| Xref: | Section 2.2.7, Main User Use Case |
+| Trigger: | Visit the My Profile page |
 | Pre-Condition: | Login to the system |
-| Basic Path: | Main user clicks the About button on the main page of the website |
+| Basic Path: | Main user can view at the left side of My Profile page of the website |
 | Alternative Path: | None |
 | Post-Condition: | Main user can be able to view her/his personal information |
 | Exception Paths: | None |
 | Other: | None |
 
-##### 4.3.2.5.6. Give Authorizations to Any User
+##### 4.3.2.5.5. Give Authorizations to Any User
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Give authorizations to any user |
-| Xref: | Section 4.2.2.7, Main User Use Case |
+| Xref: | Section 2.2.7, Main User Use Case |
 | Trigger: | Click on the Give Authorization button |
 | Pre-Condition: | Enters the random security code which comes to the main user’s phone truly |
 | Basic Path: | Main user clicks the Give authorizations button on the main page |
@@ -1095,11 +932,11 @@ The main sequential functions of the main user-side of the system are shown in b
 | Exception Paths: | If the main user cannot enter the true random security code 3 times, Give Authorizations button will not be enabled for an hour |
 | Other: | None |
 
-##### 4.3.2.5.7. Start the Exam Proctor and Class Assignment System
+##### 4.3.2.5.6. Start the Exam Proctor and Class Assignment System
 | Case | Description |
 | --- | --- |
 | Use Case Name: | Start the Exam Proctor and Class Assignment System |
-| Xref: | Section 4.2.2.7, Main User Use Case |
+| Xref: | Section 2.2.7, Main User Use Case |
 | Trigger: | Click on the Create Exam Calendar button |
 | Pre-Condition: | It should be a list of requested exams |
 | Basic Path: | Main user clicks the Exam Requests button on the main page, and then clicks Create Exam Calendar button |
@@ -1144,13 +981,13 @@ This document has 6 sections. First one is introduction section which includes p
 ### **5.1.5. Motivation**
 In many colleges, exam date planning process is performed manually which creates errors like overlaps and conflicts in exam dates, classes, and even proctors. This causes waste of time and stress before the exams and as a result, it takes too much time to plan the exam calendars. Hence this project we aim to develop an exam proctor and class assignment system. The exam proctor and class assignment system is necessary not only for students but also for teachers to plan the exams with fewer conflicts and workforce.
  
-Scrum, the agile project management methodology has motivated us to support production and feedback in short cycles. That's why we prefer scrum methodology in the project. When using this methodology, our priority is meeting the expectation of the company. In order to be able to do this, we are holding regular meetings. With feedbacks that we received, we have taken into consideration the satisfaction of the customer by completing the functions and features that must be completed in each sprint
+We use iterative development method. Owing to iterative development, life cycle of the software product divide into many parts. It facilitates the control of the processes. That's why we prefer iterative development in the project. When using this methodology, our priority is meeting the expectation of the company. In order to be able to do this, we get feedback after each resulting software product. Thanks to cyclical nature of the project timeline, we will be able to apply the necessary rework and improvements to the project.
 
 The interfaces of the pages that can be accessed by users with different authorities are designed. System’s architecture is composed. Deployment diagram and Entity relationship diagram are illustrated in this SDD document.
 
-![](https://image.ibb.co/gGLXH6/SCRUM.png)
+![](https://image.ibb.co/gv2ucn/iterate_UP.gif)
 
-_**Figure 9:**_ Scrum System Architecture[8]
+_**Figure 9:**_ Iterative Development System Architecture[1]
 
 ## **5.2. Deployment Diagram**
 
@@ -1200,20 +1037,20 @@ _**Name:**_ All Users: Student, Teacher, Assistant, Department Chair, Dean, Rect
 
 _**Type:**_ Web Page
 
-_**Description:**_ User should login to the system to reach the personal home page. The user can enter the system with her/his TC id and random password sent her/his telephone number by the system for the first entry. The system also sends a random security code to the user for each entry. The user can view announcements on her/his main page. In the main page, user’s personal information is seen in the middle of the screen. At top of the main page, there is a header navigation that includes Settings and Exam Calendar buttons. When the user clicks Settings button, settings page is divided into 3 parts; contact information settings, notification settings, and password settings. After clicking Contact Information Settings button, the user can add or delete a new GSM or e-mail address. There is a Save button which saves the chosen information to the database. After clicking Notification Settings button, the user can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago). After clicking Password Settings button, the user can change his/her own password. When the user wants to change the password, a confirmation code is sent and popup screen is opened on the website. By approving the confirmation code truly, the password is changed successfully. When clicking Exam Calendar button, an exam calendar can be seen. Below the calendar, there are 2 buttons which are export in pdf, and export in the word. 
+_**Description:**_ User should login to the system to reach the personal home page. The user can enter the system with her/his TC id and password. In my profile page, user’s personal information is seen in the middle of the screen. At top of the main page, there is a header navigation that includes Settings and Exam Calendar buttons. When the user clicks Settings button, settings page is divided into 2 parts; notification settings, and password setting. After clicking Notification Settings button, the user can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago). After clicking Password Settings button, the user can change his/her own password. When the user wants to change the password, a confirmation code is sent and popup screen is opened on the website. By approving the confirmation code truly, the password is changed successfully. When clicking Exam Calendar button, an exam calendar can be seen on the homepage. Below the calendar, there are 2 buttons which are export in pdf, and export in the word. 
 
 _**Operations:**_ 
 
-These 4 operations which are Login(), Set personal information(), view personal information(), view announcement() are common for other user types.
+These 4 operations which are Login(), Set personal information(), view personal information(), view exam calendar() are common for other user types.
 
 
 _**Name:**_ Login()
 
 _**Pre-condition:**_ All information comes from the Exam Proctor and Class Assignment database about users
 
-_**Post-condition:**_ User can be able to view exam calendar, taken/given/assigned courses by him/her, the announcement of his/her courses, and personal information. It can be able to set the personal information
+_**Post-condition:**_ User can be able to view exam calendar, and personal information. It can be able to set the personal information
 
-_**Exception Path:**_ If the all written information, TC no and password, security code is not true, or click on the Logout button
+_**Exception Path:**_ If the all written information, TC no and password or click on the Logout button
 
 _**Flow of Events:**_ 
 
@@ -1223,20 +1060,6 @@ _**Flow of Events:**_
 
 **3.** The system displays textboxes for login. The user enters his/her TC id and password which is given by university for the first time and clicks Login buttons.
 
-**4.** A random confirmation code is sent to the user’s phone/e-mail address. If the user correctly enters this code, s/he can access the personal home page. If the user does not enter the code 6 times truly, s/he will be on the blacklist of the system.
-
-
-
-_**Name:**_ View Announcements()
-
-_**Pre-condition:**_ Login to the system
-
-_**Post-condition:**_ User can be able to view the announcements about her/his taken/given/assigned courses
-
-_**Exception Path:**_ If there are no announcements
-
-_**Flow of Events:**_ 
-When the user enters to the main page of the system, he/she can view announcements which are located on the right side of the website.
 
 
 
@@ -1250,7 +1073,7 @@ _**Exception Path:**_ None
 
 _**Flow of Events:**_ 
 
-When user logins to the system, her/his personal information can be seen in the middle of the website.
+When user logins to the system, her/his personal information can be seen on the my profile page.
 
 
 
@@ -1258,75 +1081,22 @@ _**Name:**_ Set the personal information()
 
 _**Pre-condition:**_ Access the settings page
 
-_**Post-condition:**_ User can be able to change the approval situation about the platform where the random security code comes, password and alert attribute of the system for herself/himself
+_**Post-condition:**_ User can be able to change the approval situation about the platform where the random security code comes, password, alert attribute of the system and photo for herself/himself
 
 _**Exception Path:**_ The attempt may be abandoned at anytime
 
 _**Flow of Events:**_ 
 
-**1.** When the user clicks Settings button which is on the menu, he/she can change the personal information.
+**1.** When the user clicks my profile button which is on the menu.
 
-**2.** After clicking Contact Information Settings button, the user can add or delete a new GSM or e-mail address. There is a Save button which saves the chosen information to the database. 
+**2.** The user can add or delete a new GSM or e-mail address. There is a Save button which saves the chosen information to the database. 
 
 **3.** After clicking Notification Settings button, the user can choose the way(by GSM or Email) of receiving messages and how many days before s/he wants to be informed about coming exams.(Default: GSM, 7 days ago). 
 
 **4.** After clicking Password Settings button, the user can change his/her own password. When user wants to change the password, a confirmation code is sent and popup screen is opened on the website. By approving the confirmation code truly, the password is changed successfully.
 
 
-
-#### **5.3.1.2. Student**
-
-_**Name:**_ View the taken courses()
-
-_**Pre-condition:**_ Login to the system
-
-_**Post-condition:**_ Student reaches the taken courses information that are course name, course code, course’s teacher name
-
-_**Exception Path:**_ If the student does not take any lessons
-
-_**Flow of Events:**_ 
-
-**1.** In the student’s menu, there is a button whose name is View taken courses. 
-
-**2.** When the student clicks this button, he/she can view taken courses.
-
-
-#### **5.3.1.3. Teacher**
-
-_**Name:**_ View the given courses()
-
-_**Pre-condition:**_ Login to the system
-
-_**Post-condition:**_ Teacher reaches the given courses information
-
-_**Exception Path:**_ If the teacher does not give any lessons
-
-_**Flow of Events:**_ 
-
-
-**1.** In the teacher’s menu, there is a button whose name is View given courses. 
-
-**2.** When teacher clicks this button, he/she can view given courses.
-
-
-
-_**Name:**_ Make an announcement()
-
-_**Pre-condition:**_ Click on the Given Courses section, and fill all necessary information about an announcement
-
-_**Post-condition:**_ Teacher’s announcement can be seen
-
-_**Exception Path:**_ Clicks to the Cancel button
-
-_**Flow of Events:**_ 
-
-**1.** In the teacher’s menu, there is a button whose name is Add an announcement.
-
-**2.** When teacher clicks this button, he/she can add an announcement. 
-
-**3.** An announcement has announcement name, start and end date, title.
-
-
+#### **5.3.1.2. Teacher**
 
 _**Name:**_ Request for an exam()
 
@@ -1338,187 +1108,302 @@ _**Exception Path:**_ If the teacher has already been requested for this exam, o
 
 _**Flow of Events:**_ 
 
-**1.** In the teacher’s menu, there is a button whose name is Request for an exam.
+**1.** In the teacher’s menu, there is a button whose name is Make Exam Request.
 
 **2.** When teacher clicks this button, he/she can request an exam.
 
 **3.** An exam has the class capacity, type, exam duration, assigned assistant, exam subject, exam starting time.
 
+### **5.3.2. Work Plan**
 
+![](https://image.ibb.co/deXogx/plan.jpg)
 
-## **5.4. Database Design**
+_**Figure 11:**_  Work Plan
 
-### **5.4.1. Tables**
+The workload schedule of the project can be seen in Gantt chart in Figure 3. In each week of the month, it is able to see that the workload will be done by who. Workload description is detailed explanation also can be found. There are some time periods worked together on the task. The time periods which have different tasks for each team member are performed by the assigned team member.
 
-#### **5.4.1.1. Announcement Table**
+## **5.4. DATABASE DESIGN**
+
+### **5.4.1. Exam Database 1**
+
+#### **5.4.1.1. Tables**
+
+##### **5.4.1.1.1. Class Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| announcementId (PK)  | int  |   |
-| announcementTitle  | nvarchar  | 50 |
-| announcementStartDate | date  |   |
-| announcementEndDate | date  |   |
-| userCourseReferenceId (FK)  | int  |   |
+| Id (PK) | int |  |
+| className | varchar |  |
+| classCapacity | int |  |
+| ipAddress | nvarchar |  |
+| classTypeId (FK) | int |  |
+| classStatus | bit |  |
 
-**TABLE 1: ANNOUNCEMENT**
+**TABLE 1: CLASS**
 
-#### **5.4.1.2. Class Table**
+#### **5.4.1.1.2. Class Type Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| classId (PK)  | int  |   |
-| className  | nvarchar  | 10 |
-| classCapacity | int  |   |
-| facultyReferenceId (FK) | int  |   |
-| classTypeId (FK)  | int  |   |
+| Id (PK)	| int	|  |
+| classTypeName	| nvarchar	| 100 |
+| ipAddress	| nvarchar	| 16 |
+| classTypeStatus	| bit	| |
 
-**TABLE 2: CLASS**
+**TABLE 2: CLASS TYPE**
 
-#### **5.4.1.3. Class Type Table**
+#### **5.4.1.1.3. Course Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| classTypeId (PK)  | int  |   |
-| classTypeName  | nvarchar  | 30 |
+| Id (PK)	| int | | 	
+| courseName	| nvarchar	| 100 |
+| ipAddress	| nvarchar	| 16 |
+| courseStatus | bit	| | 
+| courseClassDegree	| int	| |
+| courseIsActive	| bit	| |
 
-**TABLE 3: CLASS TYPE**
+**TABLE 3: COURSE**
 
-#### **5.4.1.4. Course Table**
+#### **5.4.1.1.4. Department Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| courseId (PK)  | int  |   |
-| courseName  | nvarchar  | 50 |
-| courseNoteLink | nvarchar  | 100 |
-| courseQuota | int  |   |
-| courseClassDegree (FK)  | int  |   |
-| courseIsActive | bit  |   |
-| examReferenceId (FK) | int  |   |
+| Id (PK)	| int | |	
+| departmentName	| varchar | 100 |
+| refFacultyId (FK)	| int	| |
+|totalAssistantNumber	| int	| |
+| yearNumber	| int	| |
+| isPrepSchool	| bit	| |
+| ipAddress	| varchar | 16 |
+| departmentStatus | bit | |	
 
-**TABLE 4: COURSE**
+**TABLE 4: DEPARTMENT**
 
-#### **5.4.1.5. Department Table**
+#### **5.4.1.1.5. Admin Calendar Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| departmentId (PK)  | int  |   |
-| departmentName  | nvarchar  | 50 |
-| facultyReferenceId (FK) | int  |   |
+| Id (PK)	| int	|  |
+| examStartDate	| int	|  |
+| examFinishDate	| datetime |  |	
+| requestStartDate	| datetime | | 	
+| requestFinishDate	| datetime | |	
+| refFacultyId (FK)	| int	| |
+| refDepartmentId (FK)	| int	| |
+| durationBetweenExams	| int | |	
+| userCount	| int	| |
+| selectedAssistantNumberbyUserCount	| int	| |
+| selectedAssistantNumberbyClassCount	| int	| |
+| ipAddress	| varchar | 16 |
+| adminCalendarStatus | bit | |	
 
-**TABLE 5: DEPARTMENT**
+**TABLE 5: ADMIN CALENDAR**
 
-#### **5.4.1.6. Exam Table**
+#### **5.4.1.1.6. Capacity Assistant Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| examId (PK)  | int  |   |
-| examDuration  | int  |  |
-| examDate | date  |  |
-| examStartingTime | time  | 7  |
-| userReferenceId (FK)  | int  |   |
-| courseReferenceId (FK) | int  |   |
-| isCourseSelected  | bit  |   |
-| examSubject | nvarchar  | 70  |
+| Id (PK)	| int	| | 
+| refDepartmentId (FK)	| int | |
+| refFacultyId (FK)	| int | |
+| selectedAssistantNumber	| int	| |
+| ipAddress	| nvarchar	| 16 |
+| capacityAssistantStatus	| bit	| |
 
-**TABLE 6: EXAM**
+**TABLE 6: CAPACITY ASSISTANT**
 
-#### **5.4.1.7. Reference Table**
+#### **5.4.1.1.7. User Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| referenceDoubleIndexId (PK)  | int  |   |
-| departmentId (FK)  | int  |  |
-| userId (FK) | int  |  |
+| Id (PK)	| int	| |
+| userName	| nvarchar	| 100 |
+| userSurname	| nvarchar	| 100 |
+| userTC	| bigint	| int |
+| userStudentNo	| int	| |
+| userEmail	| nvarchar	| 100 |
+| userPassword	| nvarchar	| 20 |
+| refDepartmentId (FK)	| int	
+| refFacultyId (FK)	| int | |	
+| userStatus	| bit	| |
+| userTypeId (FK)	| int | |	
+| userTitle	| nvarchar	| 30 |
+| userClassDegree	| int | |	
+| userPhoneNumber	| varchar	| 12 |
+| userPhoneNumber2	| varchar	| 12 |
+| userEmail2	| nvarchar	| 100 |
+| userSelectedApprovalPlatformValue	| nvarchar	| 100 |
+| userApprovalDay	| int | | 	
+| userApprovalTime	| varchar	| 10 |
+| isInformedChecked	| bit	
+| ipAddress	| varchar |	16 |
 
-**TABLE 7: REFERENCE**
+**TABLE 7: USER**
 
-#### **5.4.1.8. User Table**
+#### **5.4.1.1.8. User Type Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| userId (PK)  | int  |   |
-| userName  | nvarchar  | 30 |
-| userSurname | nvarchar  | 30 |
-| userTcID | varchar  | 11  |
-| userStudentNo  | int  |   |
-| userEmail  | nvarchar  |  30 |
-| userPassword  | varchar  | 50  |
-| userDepartmentId (FK)  | int  |   |
-| userFacultyId (FK) | int  |  |
-| userIsActive | bit  |  |
-| userTypeId (FK) | int  |  |
-| userTitle | nvarchar  | 30 |
-| userIsDouble | int  |  |
-| userClassDegree | int  |  |
-| userRemainingCourseHour | int  |  |
-| userPhoneNumber | varchar  | 15 |
-| userPhoneNumber2 | varchar  | 15 |
-| userEmail2 | nvarchar  | 30 |
-| userApprovalPlatform | varchar  | 10 |
-| userApprovalDay | int  |  |
-| userApprovalTime | varchar  | 10 |
-| userIsInformedChecked | bit  |  |
+| Id (PK)	| int	| |
+| userTypeName	| nvarchar	| 30 | 
+| ipAddress	| varchar	| 16 |
+| userTypeStatus	| bit | |	
 
-**TABLE 8: USER**
+**TABLE 8: USER TYPE**
 
-#### **5.4.1.9. User Course Table**
+#### **5.4.1.1.9. User Course Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| userCourseId (PK)  | int  |   |
-| userId (FK)  | int  |  |
-| courseId (FK) | int  |   |
-| userAttedance | int  |   |
+| Id (PK)	| int	| |
+| refUserId	| int	| |
+| refCourseId	| int	| |
+| ipAddress	| varchar	| 16 |
+| userCourseStatus	| bit	|  |
+  	 	 	
+**TABLE 9: USER COURSE**
 
-**TABLE 9: USERCOURSE**
-
-#### **5.4.1.10. User Type Table**
+#### **5.4.1.1.10. Faculty Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| userTypeId (PK)  | int  |   |
-| userTypeName  | nvarchar  | 20 |
+| Id (PK)	| int	| |
+| facultyName	| varchar	| 100 |
+| ipAddress	| varchar	| 16 |
+| facultyStatus	| bit	| |
 
-**TABLE 10: USERTYPE**
+**TABLE 10: FACULTY**
 
-#### **5.4.1.11. Faculty Table**
+#### **5.4.1.1.11. Class Department Index Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| facultyId (PK)  | int  |   |
-| facultyName  | nvarchar  | 70 |
+| Id (PK)  | int  |   |
+| refDepartmentId (FK)  | int| |
+| refClassId (FK)  | int| |
 
-**TABLE 11: FACULTY**
+**TABLE 11: CLASS DEPARTMENT INDEX**
 
-#### **5.4.1.12. Is Double Table**
+#### **5.4.1.1.12. Exam Calendar Table**
 | Attribute Name  | Attribute Type | Attribute Type |
 | ------------- | ------------- | ------------- |
-| isDoubleId (PK)  | int  |   |
-| minorMajor  | bit  |  |
-| doubleMajor | bit  |   |
-| noMajor | bit  |   |
+| Id (PK)	| int	| |
+| refAdminCalendarId (FK)	| int | 	
+| refDepartmentId (FK)	| int | | 	
+| refCourseId (FK)	| int | |
+| examStartDate	| datetime | |	
+| examEndDate	| datetime | |	
 
-**TABLE 12: ISDOUBLE**
+**TABLE 12: EXAM CALENDAR**
 
-### **5.4.2. Database Diagram**
+#### **5.4.1.1.13. Course Faculty Department Class Index Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| Id (PK)	| int	| |
+| courseClassDegree	| int	| |
+| refDepartmentId (FK)	| int	| |
+| refCourseId (FK)	| int	| |
+| ipAddress	| nvarchar | 16 |
+| indexStatus	| bit | |	
 
-![](https://image.ibb.co/kHhtqR/db.png)
+**TABLE 13: COURSE FACULTY DEPARTMENT CLASS INDEX**
 
-_**Figure 10:**_ Database Diagram
+#### **5.4.1.1.14. Exam Class List Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| Id (PK)	| int	| |
+| refExamCalendarId (FK) | int	| |
+| refClassId (FK)	| int | |	
 
+**TABLE 14: EXAM CLASS LIST**
+
+#### **5.4.1.1.15. Exam Request Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| Id (PK)	| int	| |
+| refClassTypeId (FK)	| int	|  |
+| refCourseId (FK)	| int	| |
+| refUserId (FK)	| int	 | |
+| capacity	| int	| |
+| numOfAssistant	| int	| |
+| examDuration	| int	| | 
+| requestDate	| datetime | |	
+| isOptionalClassType	| bit	| |
+|isOnlyAssistant	| bit	| |
+| ipAddress	| varchar	 | 16 |
+| examRequestStatus	| bit | |	
+
+**TABLE 15: EXAM REQUEST**
+
+#### **5.4.1.1.16. Except This Department Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| Id (PK)	| int |  |
+| refDepatmentId (FK)	| int |  |
+| refCourseId (FK)	| int |  |
+| userClassDegree	| int |  |
+| totalCount	| int |  |
+
+**TABLE 16: EXCEPT THIS DEPARTMENT**
+
+#### **5.4.1.1.17. Same Department Different Degree Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| Id (PK)	| int |  |
+| refDepatmentId (FK)	| int |  |
+| refCourseId (FK)	| int |  |
+| userClassDegree	| int |  |
+| totalCount	| int |  |
+
+**TABLE 17: SAME DEPARTMENT DIFFERENT DEGREE**
+
+#### **5.4.1.1.18. Activation Code Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| Id (PK)	| int	| |
+| refUserId (FK)	| int |  |	
+| activationCode	| nvarchar	| 10 |
+| smsMessageId	| varchar	| 30 |
+| ipAddress	| nvarchar	| 16 |
+| activationDate	| datetime |  |	
+|activationCodeStatus	| bit	|  |
+
+**TABLE 18: ACTIVATION CODE**
+
+### **5.4.2. Exam Database 2**
+
+#### **5.4.2.1. Tables**
+
+##### **5.4.2.1.1. Photo Table**
+| Attribute Name  | Attribute Type | Attribute Type |
+| ------------- | ------------- | ------------- |
+| imageId (PK)  | int  |   |
+| userPhoto  | nvarchar  | 400 |
+| userPhotoSize | int |   |
+| userImageData | varbinary | MAX  |
+| userReferenceId (FK)  | bigint |   |
+
+**TABLE 14: PHOTO**
+
+### **5.4.3. Database Diagram**
+
+![](https://image.ibb.co/iobRdy/UML.png)
+
+_**Figure 12:**_ Database Diagram
 The database diagram is required to specify the primary and foreign keys in the database tables.
 
 
-### **5.4.3. ER Diagram**
+### **5.4.4. ER Diagram**
 
-![](http://image.ibb.co/cNomjw/diagram_3.png)
+![](https://serving.photos.photobox.com/140823784ccb6699626387cdbefda13a2cd3db210e97888e3f23d5b5120bf43c8270c045.jpg)
 
-_**Figure 11:**_ ER Diagram
+_**Figure 13:**_ ER Diagram of Exam Database 1
 
-ER diagram shows the database tables in the system and the relationships between them. There are twelve tables in the system. These are announcement, class, class type, course, department, exam, reference, user, user-course, user type, faculty, and isdouble. Attributes of the tables can be seen in the diagram. The types of relationships between tables are shown in the diagram
+![](https://image.ibb.co/npaKsn/database2_7.png)
 
-### **5.4.4. UML Class Diagram**
+_**Figure 14:**_ ER Diagram of Exam Database 2
 
-![](http://image.ibb.co/mov2Uw/Exam_4.png)
+ER diagram shows the database tables in the system and the relationships between them. There are twelve tables in the system. These are activation code, admin calendar, capacity assistant, class, class department index, class type, course, course faculty department index, department, exam calendar, exam class list, exam request, except this department, faculty, same department different degree, user, user course and user type. Attributes of the tables can be seen in the diagram. The types of relationships between tables are shown in the diagram.
 
-_**Figure 12:**_ UML CLASS Diagram
+### **5.4.5. UML Class Diagram**
+
+![](https://preview.ibb.co/c2Q1cn/UML_Diagram.png)
+
+_**Figure 15:**_ UML CLASS Diagram
 
 **-Login():** User can login into the system.
 
 **-Logout():** User can logout from the system.
-
-**-ViewAnnouncements():** User can view announcements.
-
-**-ViewTakenCourses():** User can view courses which are taken by his or her.
 
 **-ViewExamCalendar():** User can view her/his exam calendar.
 
@@ -1526,56 +1411,40 @@ _**Figure 12:**_ UML CLASS Diagram
 
 **-SetPersonalInformation():** User can update her/his personal information.
 
-**-MakeAnnouncement():** User can make an announcement.
-
 **-MakeExamRequest():** User can request for an exam.
-
-**-ViewGivenCourses():** User can view courses which are given by his or her.
 
 **-ViewAssignedCourses():** User can view courses which are assigned to him or her.
 
 
-## **5.5. Interface Design**
+# **5. INTERFACE DESIGN**
 
 In this section, forms pages that user will use in the system are given in modules and objects basically to show the main functionality of pages. Design of form pages will be developed in next stages of the project.
 
-![](http://image.ibb.co/gMoacG/loginpage.jpg)
+![](https://preview.ibb.co/e8rdnn/login.jpg)
 
-_**Figure 13:**_ Login Page
+_**Figure 16:**_ Login Page
 
-After login page, the user has to enter confirmation code correct in Login Access page to access his or her home page. The confirmation code is sent to user’s GSM by the system.
+If the user correctly enters the necessary information in the login page, the new page will become the home page.
 
-![](http://image.ibb.co/gWpRjw/page2.jpg)
+After login into system and access to the homepage, the user can change his or her contact information in My Profile Page.
 
-_**Figure 14:**_ Login Access Page - First Part
+![](https://preview.ibb.co/hcmsf7/contactinfo.png)
 
-![](http://image.ibb.co/jpwTxG/page3.jpg)
-
-_**Figure 15:**_ Login Access Page - Second Part
-
-After login into system and access to the homepage, the user can change his or her contact information in Contact Information Settings.
-
-![](http://image.ibb.co/cnx1HG/page4.jpg)
-
-_**Figure 16:**_ Contact Information Page
+_**Figure 17:**_ My Profile Page
 
 The user can change his or her exam notification settings in Notification Settings. 
 
-![](http://image.ibb.co/c043Wb/page5.jpg)
+![](https://preview.ibb.co/ismsf7/notification.png)
 
-_**Figure 17:**_ Notification Settings Page
+_**Figure 18:**_ Notification Settings Page
 
 The user can change his or her password in Password Settings.
 
-![](http://image.ibb.co/bY4gHG/page6.jpg)
+![](https://preview.ibb.co/kDjCf7/change_Password.png)
 
-_**Figure 18:**_ Password Settings Page
+_**Figure 19:**_ Password Settings Page
 
 The user has to enter confirmation code correct in popup box to change his or her password.
-
-![](http://image.ibb.co/gpE3Wb/sonsayfa.jpg)
-
-_**Figure 19:**_ Password Settings Page - Second Part
 
 # **6.CONCLUSION**
 
