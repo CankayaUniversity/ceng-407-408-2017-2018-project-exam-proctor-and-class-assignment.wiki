@@ -1116,7 +1116,7 @@ _**Flow of Events:**_
 
 ### **5.3.2. Work Plan**
 
-![](https://image.ibb.co/diCF88/plan.jpg)
+![](https://image.ibb.co/c3sEvo/graph.jpg)
 
 _**Figure 11:**_  Work Plan
 
