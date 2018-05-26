@@ -44,9 +44,9 @@
 
 10. [TEST RESULTS](#10)
 
-10.1. [INDIVIDUAL TEST RESULT](#101-individual-test-result)
+10.1. [Individual Test Result](#101-individual-test-result)
 
-10.2. [SUMMARY OF TEST RESULTS](#102-summary-of-test-results)
+10.2. [Summary Of Test Results](#102-summary-of-test-results)
 
 # **1. INTRODUCTION**
  ## **1.1. Version Control**
