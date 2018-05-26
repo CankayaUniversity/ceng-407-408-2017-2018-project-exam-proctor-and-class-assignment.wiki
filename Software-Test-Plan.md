@@ -41,9 +41,12 @@
 8. [TEST CASES](#8-test-cases)
 
 9. [DETAILED TEST CASES](#9-detailed-test-cases)
-10.TEST RESULTS
-10.1. INDIVIDUAL TEST RESULT
-10.2. **SUMMARY OF TEST RESULTS**
+
+10. [TEST RESULTS](#10)
+
+10.1. [INDIVIDUAL TEST RESULT](#101-individual-test-result)
+
+10.2. [SUMMARY OF TEST RESULTS](#102-summary-of-test-results)
 
 # **1. INTRODUCTION**
  ## **1.1. Version Control**
