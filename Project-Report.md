@@ -228,7 +228,7 @@
 
 6.9. [TEST RESULTS](#69-test-results)
 
-6.10. [Summary of Test Resultts](#610-summary-of-test-results)
+6.10. [Summary of Test Results](#610-summary-of-test-results)
 
 7. [CONCLUSION](#7-conclusion)
 
@@ -1696,7 +1696,6 @@ Admin can add new class to the university by “Save  Class Button” button.
 ![](https://preview.ibb.co/bQ9brJ/class.jpg)
 
 
-
 ## 6.9. **TEST RESULTS**
 
 ### 6.9.1. **INDIVIDUAL TEST RESULT**
@@ -1705,9 +1704,10 @@ Admin can add new class to the university by “Save  Class Button” button.
 ![](https://image.ibb.co/m27gBT/2general.jpg)
 ![](https://image.ibb.co/dTdA5o/3general.jpg)
 
-### 6.10. **SUMMARY**
+### 6.10. **SUMMARY OF TEST RESULTS**
 
 ![](https://image.ibb.co/fE2yrT/recent.jpg)
+We have executed 21 test cases and 18 of them are passed. 86% of test cases are passed.
 
 # **7.CONCLUSION**
 
