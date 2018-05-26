@@ -1707,6 +1707,7 @@ Admin can add new class to the university by “Save  Class Button” button.
 ### 6.10. **SUMMARY OF TEST RESULTS**
 
 ![](https://image.ibb.co/fE2yrT/recent.jpg)
+
 We have executed 21 test cases and 18 of them are passed. 86% of test cases are passed.
 
 # **7.CONCLUSION**
