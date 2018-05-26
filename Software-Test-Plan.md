@@ -251,17 +251,17 @@ Admin can add new class to the university by “Save  Class Button” button.
 
 
 
-# 10. TEST RESULTS
+# 10. **TEST RESULTS**
 
 
 
 
-## 10.1. INDIVIDUAL TEST RESULT
+## 10.1. **INDIVIDUAL TEST RESULT**
 
 ![](https://image.ibb.co/hgJXJ8/1general.jpg)
 ![](https://image.ibb.co/m27gBT/2general.jpg)
 ![](https://image.ibb.co/dTdA5o/3general.jpg)
 
-## 10.2. SUMMARY
+## 10.2. **SUMMARY OF TEST RESULTS**
 
 ![](https://image.ibb.co/fE2yrT/recent.jpg)
